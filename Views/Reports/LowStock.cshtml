@@ -1,0 +1,757 @@
+@model DoAnCoSo.Models.ViewModels.LowStockReportViewModel
+
+@{
+    ViewData["Title"] = "Cảnh báo tồn kho thấp";
+}
+
+<style>
+    .lowstock-header {
+        background: linear-gradient(135deg, #f56565 0%, #e53e3e 100%);
+        color: white;
+        padding: 2rem 0;
+        margin: -1.5rem -1.5rem 2rem -1.5rem;
+        border-radius: 0 0 20px 20px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .lowstock-header::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="warning-pattern" width="30" height="30" patternUnits="userSpaceOnUse"><rect width="30" height="30" fill="none"/><polygon points="15,5 25,20 5,20" fill="white" opacity="0.1"/><circle cx="15" cy="16" r="1" fill="white" opacity="0.2"/><rect x="14" y="10" width="2" height="4" fill="white" opacity="0.2"/></pattern></defs><rect width="100" height="100" fill="url(%23warning-pattern)"/></svg>');
+        opacity: 0.3;
+    }
+
+    .lowstock-header .container {
+        position: relative;
+        z-index: 1;
+    }
+
+    .filter-card {
+        background: linear-gradient(135deg, #fed7d7 0%, #feb2b2 100%);
+        border: none;
+        border-radius: 20px;
+        box-shadow: 0 8px 25px rgba(245, 101, 101, 0.15);
+        margin-bottom: 2rem;
+        overflow: hidden;
+    }
+
+    .filter-card .card-header {
+        background: rgba(255,255,255,0.3);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+        font-weight: 600;
+        padding: 1.25rem 1.5rem;
+    }
+
+    .stats-row .stat-card {
+        border: none;
+        border-radius: 15px;
+        overflow: hidden;
+        transition: all 0.3s ease;
+        position: relative;
+    }
+
+    .stats-row .stat-card:hover {
+        transform: translateY(-5px) scale(1.02);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    }
+
+    .lowstock-count-card {
+        background: linear-gradient(135deg, #f56565 0%, #e53e3e 100%);
+        position: relative;
+    }
+
+    .lowstock-count-card::before {
+        content: '⚠️';
+        position: absolute;
+        top: 1rem;
+        right: 1.5rem;
+        font-size: 3rem;
+        opacity: 0.3;
+    }
+
+    .deficit-card {
+        background: linear-gradient(135deg, #ed8936 0%, #dd6b20 100%);
+        position: relative;
+    }
+
+    .deficit-card::before {
+        content: '📉';
+        position: absolute;
+        top: 1rem;
+        right: 1.5rem;
+        font-size: 3rem;
+        opacity: 0.3;
+    }
+
+    .restock-value-card {
+        background: linear-gradient(135deg, #4299e1 0%, #3182ce 100%);
+        position: relative;
+    }
+
+    .restock-value-card::before {
+        content: '💰';
+        position: absolute;
+        top: 1rem;
+        right: 1.5rem;
+        font-size: 3rem;
+        opacity: 0.3;
+    }
+
+    .data-card {
+        background: white;
+        border: none;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .data-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+
+    .data-card .card-header {
+        background: linear-gradient(135deg, #f56565 0%, #e53e3e 100%);
+        color: white;
+        border: none;
+        padding: 1.5rem 2rem;
+        position: relative;
+    }
+
+    .data-card .card-header::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 100px;
+        height: 100%;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" opacity="0.1"><path d="M1 21H23L12 2L1 21ZM13 18H11V16H13V18ZM13 14H11V10H13V14Z"/></svg>') no-repeat center;
+        background-size: 40px;
+    }
+
+    .lowstock-table {
+        margin: 0;
+    }
+
+    .lowstock-table thead th {
+        background: linear-gradient(45deg, #fed7d7, #feb2b2);
+        color: #c53030;
+        border: none;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        letter-spacing: 0.5px;
+        padding: 1rem 0.75rem;
+    }
+
+    .lowstock-table tbody tr {
+        transition: all 0.3s ease;
+        border-bottom: 1px solid #f1f3f4;
+        border-left: 4px solid transparent;
+    }
+
+    .lowstock-table tbody tr:hover {
+        background: linear-gradient(45deg, #fef5e7, #fed7d7);
+        transform: scale(1.01);
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .lowstock-table tbody tr.critical-stock {
+        border-left-color: #f56565;
+        background: linear-gradient(45deg, #fef5e7, #fed7d7);
+    }
+
+    .lowstock-table tbody tr.warning-stock {
+        border-left-color: #ed8936;
+    }
+
+    .lowstock-table tbody td {
+        padding: 1rem 0.75rem;
+        vertical-align: middle;
+        border: none;
+    }
+
+    .product-link {
+        color: #2d3748;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s ease;
+    }
+
+    .product-link:hover {
+        color: #f56565;
+        text-decoration: underline;
+    }
+
+    .stock-status {
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .status-critical {
+        background: linear-gradient(45deg, #f56565, #e53e3e);
+        color: white;
+        animation: pulse 2s infinite;
+    }
+
+    .status-warning {
+        background: linear-gradient(45deg, #ed8936, #dd6b20);
+        color: white;
+    }
+
+    .status-low {
+        background: linear-gradient(45deg, #ecc94b, #d69e2e);
+        color: white;
+    }
+
+    @@keyframes pulse {
+        0% { box-shadow: 0 0 0 0 rgba(245, 101, 101, 0.7); }
+        70% { box-shadow: 0 0 0 10px rgba(245, 101, 101, 0); }
+        100% { box-shadow: 0 0 0 0 rgba(245, 101, 101, 0); }
+    }
+
+    .filter-input {
+        border-radius: 12px;
+        border: 2px solid transparent;
+        padding: 0.75rem 1rem;
+        transition: all 0.3s ease;
+        background: rgba(255,255,255,0.9);
+    }
+
+    .filter-input:focus {
+        border-color: #f56565;
+        box-shadow: 0 0 0 3px rgba(245, 101, 101, 0.1);
+        background: white;
+    }
+
+    .filter-btn {
+        background: linear-gradient(45deg, #f56565, #e53e3e);
+        border: none;
+        border-radius: 12px;
+        color: white;
+        font-weight: 600;
+        padding: 0.75rem 1.5rem;
+        transition: all 0.3s ease;
+    }
+
+    .filter-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(245, 101, 101, 0.4);
+        color: white;
+    }
+
+    .back-btn {
+        background: linear-gradient(45deg, #718096, #4a5568);
+        border: none;
+        border-radius: 12px;
+        color: white;
+        font-weight: 600;
+        padding: 0.75rem 1.5rem;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .back-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(113, 128, 150, 0.4);
+        color: white;
+    }
+
+    .print-btn {
+        background: linear-gradient(45deg, #2d3748, #1a202c);
+        border: 1px solid rgba(255,255,255,0.2);
+        border-radius: 12px;
+        color: white;
+        font-weight: 600;
+        padding: 0.75rem 1.5rem;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .print-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(45, 55, 72, 0.4);
+        color: white;
+    }
+
+    .action-card {
+        background: white;
+        border: none;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        overflow: hidden;
+        margin-top: 2rem;
+    }
+
+    .action-card .card-header {
+        background: linear-gradient(135deg, #4299e1 0%, #3182ce 100%);
+        color: white;
+        border: none;
+        padding: 1.5rem 2rem;
+    }
+
+    .action-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .action-item {
+        padding: 1rem 1.5rem;
+        border-bottom: 1px solid #f1f3f4;
+        display: flex;
+        justify-content: between;
+        align-items: center;
+        transition: all 0.3s ease;
+    }
+
+    .action-item:hover {
+        background: linear-gradient(45deg, #f7fafc, #edf2f7);
+    }
+
+    .action-item:last-child {
+        border-bottom: none;
+    }
+
+    .action-btn {
+        background: linear-gradient(45deg, #4299e1, #3182ce);
+        border: none;
+        border-radius: 8px;
+        color: white;
+        font-weight: 500;
+        padding: 0.5rem 1rem;
+        font-size: 0.85rem;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .action-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(66, 153, 225, 0.4);
+        color: white;
+    }
+
+    .success-message {
+        background: linear-gradient(45deg, #48bb78, #38a169);
+        color: white;
+        border: none;
+        border-radius: 15px;
+        padding: 1.5rem;
+        text-align: center;
+    }
+
+    .no-data-message {
+        text-align: center;
+        padding: 3rem 2rem;
+        background: linear-gradient(135deg, #f0fff4 0%, #c6f6d5 100%);
+        border-radius: 15px;
+        margin: 2rem 0;
+    }
+
+    .no-data-icon {
+        font-size: 3rem;
+        color: #48bb78;
+        margin-bottom: 1rem;
+    }
+
+    @@keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .lowstock-row {
+        animation: fadeInUp 0.6s ease forwards;
+    }
+
+    @@media (max-width: 768px) {
+        .lowstock-header {
+            padding: 1.5rem 0;
+            margin: -1rem -1rem 1.5rem -1rem;
+        }
+        
+        .stats-row .col-md-4 {
+            margin-bottom: 1rem;
+        }
+        
+        .filter-card .card-body {
+            padding: 1.5rem;
+        }
+        
+        .action-item {
+            flex-direction: column;
+            gap: 1rem;
+            text-align: center;
+        }
+    }
+</style>
+
+<div class="lowstock-header">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center">
+            <div>
+                <h1 class="mb-2"><i class="fas fa-exclamation-triangle me-3"></i>Cảnh báo tồn kho thấp</h1>
+                <p class="mb-0 opacity-75">Theo dõi và cảnh báo sản phẩm cần nhập kho</p>
+            </div>
+            <div class="d-none d-md-block">
+                <div class="d-flex gap-2">
+                    <a asp-action="Index" class="back-btn">
+                        <i class="fas fa-arrow-left"></i> Quay lại
+                    </a>
+                    <a href="javascript:window.print();" class="print-btn">
+                        <i class="fas fa-print"></i> In báo cáo
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="d-md-none mt-3">
+            <div class="d-flex gap-2">
+                <a asp-action="Index" class="back-btn flex-fill justify-content-center">
+                    <i class="fas fa-arrow-left"></i> Quay lại
+                </a>
+                <a href="javascript:window.print();" class="print-btn flex-fill justify-content-center">
+                    <i class="fas fa-print"></i> In
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="filter-card">
+    <div class="card-header">
+        <i class="fas fa-filter me-2"></i>Bộ lọc cảnh báo tồn kho
+    </div>
+    <div class="card-body">
+        <form asp-action="LowStock" method="get" class="row g-3">
+            <div class="col-md-4">
+                <label asp-for="CategoryID" class="form-label fw-semibold">Danh mục sản phẩm</label>
+                <select asp-for="CategoryID" class="form-select filter-input" asp-items="@(new SelectList(Model.Categories, "CategoryID", "CategoryName"))">
+                    <option value="">🏷️ Tất cả danh mục</option>
+                </select>
+            </div>
+            <div class="col-md-4">
+                <label asp-for="LowStockThreshold" class="form-label fw-semibold">Ngưỡng cảnh báo</label>
+                <input asp-for="LowStockThreshold" class="form-control filter-input" type="number" min="1" max="1000" placeholder="Nhập ngưỡng cảnh báo..." />
+                <small class="form-text text-muted">Sản phẩm có tồn kho dưới ngưỡng này sẽ được hiển thị</small>
+            </div>
+            <div class="col-md-4 d-flex align-items-end">
+                <button type="submit" class="btn filter-btn w-100">
+                    <i class="fas fa-search me-1"></i> Áp dụng lọc
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="row mb-4 stats-row">
+    <div class="col-md-4">
+        <div class="card stat-card lowstock-count-card text-white h-100">
+            <div class="card-body text-center">
+                <i class="fas fa-exclamation-triangle mb-2" style="font-size: 2.5rem;"></i>
+                <h6 class="card-title">Sản phẩm tồn kho thấp</h6>
+                <h2 class="display-4 mb-2">@Model.Products.Count</h2>
+                <p class="card-text mb-0">Sản phẩm dưới ngưỡng <strong>@Model.LowStockThreshold</strong></p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card stat-card deficit-card text-white h-100">
+            <div class="card-body text-center">
+                <i class="fas fa-chart-line-down mb-2" style="font-size: 2.5rem;"></i>
+                <h6 class="card-title">Lượng thiếu hụt</h6>
+                <h2 class="display-4 mb-2">@Model.Products.Sum(p => p.StockDeficit)</h2>
+                <p class="card-text mb-0">Tổng số đơn vị cần để đạt ngưỡng</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card stat-card restock-value-card text-white h-100">
+            <div class="card-body text-center">
+                <i class="fas fa-dollar-sign mb-2" style="font-size: 2.5rem;"></i>
+                <h6 class="card-title">Chi phí nhập kho ước tính</h6>
+                <h2 class="display-4 mb-2">@Model.Products.Sum(p => p.EstimatedRestockValue).ToString("C0")</h2>
+                <p class="card-text mb-0">Chi phí để bổ sung tồn kho đến ngưỡng</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="data-card">
+    <div class="card-header d-flex justify-content-between align-items-center">
+        <h5 class="mb-0"><i class="fas fa-exclamation-circle me-2"></i>Danh sách sản phẩm cảnh báo</h5>
+        <span class="badge bg-light text-dark fs-6">@Model.Products.Count sản phẩm</span>
+    </div>
+    <div class="card-body p-0">
+        @if (Model.Products.Any())
+        {
+            <div class="table-responsive">
+                <table class="table lowstock-table mb-0">
+                    <thead>
+                        <tr>
+                            <th><i class="fas fa-box me-1"></i>Sản phẩm</th>
+                            <th><i class="fas fa-barcode me-1"></i>Mã SP</th>
+                            <th><i class="fas fa-tags me-1"></i>Danh mục</th>
+                            <th class="text-end"><i class="fas fa-warehouse me-1"></i>Tồn kho</th>
+                            <th class="text-end"><i class="fas fa-chart-line me-1"></i>Ngưỡng</th>
+                            <th class="text-end"><i class="fas fa-minus-circle me-1"></i>Thiếu hụt</th>
+                            <th class="text-end"><i class="fas fa-dollar-sign me-1"></i>Đơn giá</th>
+                            <th class="text-end"><i class="fas fa-calculator me-1"></i>Chi phí nhập</th>
+                            <th><i class="fas fa-info-circle me-1"></i>Mức độ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var product in Model.Products)
+                        {
+                            <tr class="lowstock-row @(product.CurrentStock <= 0 ? "critical-stock" : product.CurrentStock <= product.LowStockThreshold / 3 ? "warning-stock" : "")" 
+                                style="animation-delay: @(Model.Products.ToList().IndexOf(product) * 0.05)s;">
+                                <td>
+                                    <a asp-controller="Inventory" asp-action="ProductHistory" asp-route-id="@product.ProductID" class="product-link">
+                                        @product.ProductName
+                                    </a>
+                                </td>
+                                <td>
+                                    <code class="text-muted">#@product.ProductID</code>
+                                </td>
+                                <td>
+                                    <span class="badge bg-light text-dark">@product.CategoryName</span>
+                                </td>
+                                <td class="text-end">
+                                    <span class="fw-bold @(product.CurrentStock <= 0 ? "text-danger" : "text-warning") fs-5">
+                                        @product.CurrentStock
+                                    </span>
+                                </td>
+                                <td class="text-end">
+                                    <span class="fw-semibold text-muted">@product.LowStockThreshold</span>
+                                </td>
+                                <td class="text-end">
+                                    <span class="fw-bold text-danger fs-5">@product.StockDeficit</span>
+                                </td>
+                                <td class="text-end">
+                                    <span class="fw-semibold">@product.Price.ToString("C")</span>
+                                </td>
+                                <td class="text-end">
+                                    <span class="fw-bold text-primary">@product.EstimatedRestockValue.ToString("C")</span>
+                                </td>
+                                <td>
+                                    @if (product.CurrentStock <= 0)
+                                    {
+                                        <span class="stock-status status-critical">
+                                            <i class="fas fa-times-circle"></i>
+                                            Hết hàng
+                                        </span>
+                                    }
+                                    else if (product.CurrentStock <= product.LowStockThreshold / 3)
+                                    {
+                                        <span class="stock-status status-warning">
+                                            <i class="fas fa-exclamation-triangle"></i>
+                                            Cảnh báo
+                                        </span>
+                                    }
+                                    else
+                                    {
+                                        <span class="stock-status status-low">
+                                            <i class="fas fa-exclamation-circle"></i>
+                                            Tồn kho thấp
+                                        </span>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                    <tfoot class="table-dark">
+                        <tr>
+                            <th colspan="5" class="text-end">Tổng cộng:</th>
+                            <th class="text-end">
+                                <span class="fs-5 fw-bold">@Model.Products.Sum(p => p.StockDeficit)</span>
+                            </th>
+                            <th></th>
+                            <th class="text-end">
+                                <span class="fs-5 fw-bold">@Model.Products.Sum(p => p.EstimatedRestockValue).ToString("C")</span>
+                            </th>
+                            <th></th>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        }
+        else
+        {
+            <div class="no-data-message">
+                <div class="no-data-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div class="success-message">
+                    <h5 class="mb-2">🎉 Tin tốt! Không có sản phẩm nào cần cảnh báo</h5>
+                    <p class="mb-0">Tất cả sản phẩm đều có mức tồn kho trên ngưỡng <strong>@Model.LowStockThreshold</strong>.</p>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+@if (Model.Products.Count > 0)
+{
+    <div class="action-card">
+        <div class="card-header">
+            <h5 class="mb-0"><i class="fas fa-tasks me-2"></i>Đề xuất hành động</h5>
+        </div>
+        <div class="card-body p-0">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card mb-3">
+                        <div class="card-header bg-danger text-white">
+                            <h6 class="mb-0"><i class="fas fa-fire me-2"></i>Cần xử lý ngay</h6>
+                        </div>
+                        <div class="card-body p-0">
+                            <ul class="action-list">
+                                @foreach (var product in Model.Products.Where(p => p.CurrentStock <= 0).Take(5))
+                                {
+                                    <li class="action-item">
+                                        <div>
+                                            <i class="fas fa-exclamation-circle text-danger me-2"></i>
+                                            <strong>@product.ProductName</strong>
+                                            <div class="text-muted small">Hết hàng hoàn toàn</div>
+                                        </div>
+                                        <a asp-controller="ImportReceipt" asp-action="Create" class="action-btn">
+                                            <i class="fas fa-plus"></i> Nhập kho
+                                        </a>
+                                    </li>
+                                }
+                                @if (!Model.Products.Any(p => p.CurrentStock <= 0))
+                                {
+                                    <li class="action-item">
+                                        <div class="text-success">
+                                            <i class="fas fa-check-circle me-2"></i>
+                                            Không có sản phẩm hết hàng
+                                        </div>
+                                    </li>
+                                }
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-header bg-warning text-dark">
+                            <h6 class="mb-0"><i class="fas fa-clock me-2"></i>Cần đặt hàng sớm</h6>
+                        </div>
+                        <div class="card-body p-0">
+                            <ul class="action-list">
+                                @foreach (var product in Model.Products.Where(p => p.CurrentStock > 0 && p.CurrentStock <= p.LowStockThreshold / 2).Take(5))
+                                {
+                                    <li class="action-item">
+                                        <div>
+                                            <i class="fas fa-exclamation-triangle text-warning me-2"></i>
+                                            <strong>@product.ProductName</strong>
+                                            <div class="text-muted small">Còn @product.CurrentStock trong kho</div>
+                                        </div>
+                                        <a asp-controller="ImportReceipt" asp-action="Create" class="action-btn">
+                                            <i class="fas fa-plus"></i> Nhập kho
+                                        </a>
+                                    </li>
+                                }
+                                @if (!Model.Products.Any(p => p.CurrentStock > 0 && p.CurrentStock <= p.LowStockThreshold / 2))
+                                {
+                                    <li class="action-item">
+                                        <div class="text-success">
+                                            <i class="fas fa-check-circle me-2"></i>
+                                            Không có sản phẩm cần nhập kho gấp
+                                        </div>
+                                    </li>
+                                }
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Add loading state to filter button
+        const filterForm = document.querySelector('form[asp-action="LowStock"]');
+        const filterBtn = document.querySelector('.filter-btn');
+        
+        if (filterForm && filterBtn) {
+            filterForm.addEventListener('submit', function() {
+                filterBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-1"></i> Đang lọc...';
+                filterBtn.disabled = true;
+            });
+        }
+        
+        // Animate lowstock rows
+        const rows = document.querySelectorAll('.lowstock-row');
+        rows.forEach((row, index) => {
+            row.style.animationDelay = `${index * 0.05}s`;
+        });
+        
+        // Add hover effects to stat cards
+        const statCards = document.querySelectorAll('.stat-card');
+        statCards.forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px) scale(1.02)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+        
+        // Add special effects for critical items
+        const criticalItems = document.querySelectorAll('.status-critical');
+        criticalItems.forEach(item => {
+            item.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.1)';
+                this.style.animationDuration = '1s';
+            });
+            
+            item.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1)';
+                this.style.animationDuration = '2s';
+            });
+        });
+        
+        // Highlight critical and warning rows
+        const criticalRows = document.querySelectorAll('.critical-stock');
+        const warningRows = document.querySelectorAll('.warning-stock');
+        
+        criticalRows.forEach(row => {
+            row.style.borderLeft = '4px solid #f56565';
+            row.style.background = 'linear-gradient(45deg, #fef5e7, #fed7d7)';
+        });
+        
+        warningRows.forEach(row => {
+            row.style.borderLeft = '4px solid #ed8936';
+        });
+    });
+</script> 

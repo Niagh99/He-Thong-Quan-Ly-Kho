@@ -1,0 +1,513 @@
+@model IEnumerable<DoAnCoSo.Models.Employee>
+
+@{
+    ViewData["Title"] = "Nhân viên";
+}
+
+<style>
+    .employee-header {
+        background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        color: white;
+        padding: 2rem 0;
+        margin: -1.5rem -1.5rem 2rem -1.5rem;
+        border-radius: 0 0 20px 20px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .employee-header::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="white" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="white" opacity="0.1"/><circle cx="50" cy="10" r="0.5" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+        opacity: 0.3;
+    }
+
+    .employee-header .container {
+        position: relative;
+        z-index: 1;
+    }
+
+    .employee-card {
+        border: none;
+        border-radius: 15px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        transition: all 0.3s ease;
+        margin-bottom: 2rem;
+        overflow: hidden;
+    }
+
+    .employee-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    }
+
+    .employee-card .card-header {
+        background: linear-gradient(45deg, #f8f9fa, #e9ecef);
+        border-bottom: 2px solid #dee2e6;
+        font-weight: 600;
+        padding: 1.25rem 1.5rem;
+    }
+
+    .search-card {
+        background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+        border: none;
+    }
+
+    .search-card .card-header {
+        background: rgba(255,255,255,0.2);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255,255,255,0.3);
+    }
+
+    .employee-table {
+        margin: 0;
+    }
+
+    .employee-table thead th {
+        background: linear-gradient(45deg, #4facfe, #00f2fe);
+        color: white;
+        border: none;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        letter-spacing: 0.5px;
+        padding: 1rem 0.75rem;
+    }
+
+    .employee-table tbody tr {
+        transition: all 0.3s ease;
+        border-bottom: 1px solid #f1f3f4;
+    }
+
+    .employee-table tbody tr:hover {
+        background: linear-gradient(45deg, #f0f9ff, #f0fdfa);
+        transform: scale(1.01);
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .employee-table tbody td {
+        padding: 1rem 0.75rem;
+        vertical-align: middle;
+        border: none;
+    }
+
+    .employee-id {
+        font-weight: 700;
+        color: #4facfe;
+        font-size: 0.9rem;
+    }
+
+    .employee-name {
+        font-weight: 600;
+        color: #2d3748;
+    }
+
+    .employee-username {
+        color: #718096;
+        font-size: 0.9rem;
+        font-family: 'Courier New', monospace;
+        background: #f7fafc;
+        padding: 0.25rem 0.5rem;
+        border-radius: 4px;
+    }
+
+    .role-badge {
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    .role-admin {
+        background: linear-gradient(45deg, #e53e3e, #c53030);
+        color: white;
+    }
+
+    .role-employee {
+        background: linear-gradient(45deg, #4299e1, #3182ce);
+        color: white;
+    }
+
+    .btn-action-group {
+        display: flex;
+        gap: 0.5rem;
+        justify-content: center;
+    }
+
+    .btn-action {
+        padding: 0.5rem 1rem;
+        border-radius: 8px;
+        font-size: 0.85rem;
+        font-weight: 500;
+        transition: all 0.3s ease;
+        border: none;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .btn-action:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .btn-details {
+        background: linear-gradient(45deg, #4299e1, #3182ce);
+        color: white;
+    }
+
+    .btn-edit {
+        background: linear-gradient(45deg, #ed8936, #dd6b20);
+        color: white;
+    }
+
+    .btn-delete {
+        background: linear-gradient(45deg, #e53e3e, #c53030);
+        color: white;
+    }
+
+    .floating-add-btn {
+        position: fixed;
+        bottom: 2rem;
+        right: 2rem;
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        border: none;
+        color: white;
+        font-size: 1.5rem;
+        box-shadow: 0 8px 25px rgba(79, 172, 254, 0.4);
+        transition: all 0.3s ease;
+        z-index: 1000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+    }
+
+    .floating-add-btn:hover {
+        transform: scale(1.1) rotate(90deg);
+        box-shadow: 0 12px 35px rgba(79, 172, 254, 0.6);
+        color: white;
+    }
+
+    .header-actions {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+
+    .header-btn {
+        padding: 0.75rem 1.5rem;
+        border-radius: 12px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .header-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .btn-register {
+        background: linear-gradient(45deg, #48bb78, #38a169);
+        color: white;
+        border: 2px solid rgba(255,255,255,0.2);
+    }
+
+    .btn-create {
+        background: rgba(255,255,255,0.2);
+        color: white;
+        border: 2px solid rgba(255,255,255,0.3);
+        backdrop-filter: blur(10px);
+    }
+
+    .success-message {
+        background: linear-gradient(45deg, #48bb78, #38a169);
+        border: none;
+        color: white;
+        border-radius: 12px;
+        padding: 1rem 1.5rem;
+        margin-bottom: 2rem;
+        box-shadow: 0 4px 15px rgba(72, 187, 120, 0.3);
+    }
+
+    .no-data-message {
+        text-align: center;
+        padding: 3rem 2rem;
+        background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+        border-radius: 15px;
+        margin: 2rem 0;
+    }
+
+    .no-data-icon {
+        font-size: 3rem;
+        color: #a0aec0;
+        margin-bottom: 1rem;
+    }
+
+    .search-input {
+        border-radius: 12px;
+        border: 2px solid transparent;
+        padding: 0.75rem 1rem;
+        transition: all 0.3s ease;
+        background: rgba(255,255,255,0.9);
+    }
+
+    .search-input:focus {
+        border-color: #4facfe;
+        box-shadow: 0 0 0 3px rgba(79, 172, 254, 0.1);
+        background: white;
+    }
+
+    .search-btn {
+        border-radius: 12px;
+        padding: 0.75rem 1.5rem;
+        font-weight: 600;
+        transition: all 0.3s ease;
+    }
+
+    .search-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    @@keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .employee-row {
+        animation: fadeInUp 0.6s ease forwards;
+    }
+
+    @@media (max-width: 768px) {
+        .employee-header {
+            padding: 1.5rem 0;
+            margin: -1rem -1rem 1.5rem -1rem;
+        }
+        
+        .header-actions {
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+        
+        .btn-action-group {
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+        
+        .floating-add-btn {
+            bottom: 1rem;
+            right: 1rem;
+            width: 50px;
+            height: 50px;
+            font-size: 1.25rem;
+        }
+    }
+</style>
+
+<div class="employee-header">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center">
+            <div>
+                <h1 class="mb-2"><i class="fas fa-users-cog me-3"></i>Quản lý nhân viên</h1>
+                <p class="mb-0 opacity-75">Quản lý thông tin nhân viên và tài khoản hệ thống</p>
+            </div>
+            <div class="d-none d-md-block">
+                <i class="fas fa-id-card" style="font-size: 4rem; opacity: 0.2;"></i>
+            </div>
+        </div>
+        <div class="header-actions mt-4">
+            <a asp-controller="Account" asp-action="Register" class="header-btn btn-register">
+                <i class="fas fa-user-plus"></i> Đăng ký người dùng mới
+            </a>
+            <a asp-action="Create" class="header-btn btn-create">
+                <i class="fas fa-plus-circle"></i> Tạo nhân viên
+            </a>
+        </div>
+    </div>
+</div>
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="success-message alert alert-dismissible fade show" role="alert">
+        <i class="fas fa-check-circle me-2"></i>
+        <strong>Thành công!</strong> @TempData["SuccessMessage"]
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+<div class="employee-card search-card">
+    <div class="card-header">
+        <i class="fas fa-search me-2"></i>Tìm kiếm nhân viên
+    </div>
+    <div class="card-body">
+        <form asp-action="Index" method="get" class="row g-3">
+            <div class="col-md-9">
+                <div class="position-relative">
+                    <input type="text" name="searchString" class="form-control search-input" 
+                           value="@ViewData["CurrentFilter"]" 
+                           placeholder="🔍 Tìm theo tên hoặc tên đăng nhập..." 
+                           autofocus />
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="d-flex gap-2">
+                    <button type="submit" class="btn btn-primary search-btn flex-fill">
+                        <i class="fas fa-search me-1"></i> Tìm kiếm
+                    </button>
+                    <a asp-action="Index" class="btn btn-outline-secondary search-btn">
+                        <i class="fas fa-redo"></i>
+                    </a>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="employee-card">
+    <div class="card-header">
+        <i class="fas fa-users me-2"></i>Danh sách nhân viên
+        <span class="badge bg-primary ms-2">@Model.Count() nhân viên</span>
+    </div>
+    <div class="card-body p-0">
+        @if (Model.Any())
+        {
+            <div class="table-responsive">
+                <table class="table employee-table mb-0">
+                    <thead>
+                        <tr>
+                            <th><i class="fas fa-hashtag me-1"></i>Mã NV</th>
+                            <th><i class="fas fa-user me-1"></i>Tên nhân viên</th>
+                            <th><i class="fas fa-at me-1"></i>Tên đăng nhập</th>
+                            <th><i class="fas fa-shield-alt me-1"></i>Vai trò</th>
+                            <th><i class="fas fa-cogs me-1"></i>Thao tác</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            <tr class="employee-row">
+                                <td>
+                                    <span class="employee-id">#@item.EmployeeID</span>
+                                </td>
+                                <td>
+                                    <div class="employee-name">@item.Name</div>
+                                </td>
+                                <td>
+                                    @if (!string.IsNullOrEmpty(item.User?.Username))
+                                    {
+                                        <span class="employee-username">@@(@item.User.Username)</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-muted">Chưa có tài khoản</span>
+                                    }
+                                </td>
+                                <td>
+                                    @if (item.User?.Role.ToLower() == "admin")
+                                    {
+                                        <span class="role-badge role-admin">
+                                            <i class="fas fa-crown me-1"></i>Quản trị viên
+                                        </span>
+                                    }
+                                    else if (item.User?.Role != null)
+                                    {
+                                        <span class="role-badge role-employee">
+                                            <i class="fas fa-user me-1"></i>Nhân viên
+                                        </span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-secondary">
+                                            <i class="fas fa-question me-1"></i>Chưa phân quyền
+                                        </span>
+                                    }
+                                </td>
+                                <td>
+                                    <div class="btn-action-group">
+                                        <a asp-action="Details" asp-route-id="@item.EmployeeID" class="btn-action btn-details">
+                                            <i class="fas fa-info-circle"></i>
+                                            <span class="d-none d-lg-inline">Chi tiết</span>
+                                        </a>
+                                        <a asp-action="Edit" asp-route-id="@item.EmployeeID" class="btn-action btn-edit">
+                                            <i class="fas fa-edit"></i>
+                                            <span class="d-none d-lg-inline">Sửa</span>
+                                        </a>
+                                        <a asp-action="Delete" asp-route-id="@item.EmployeeID" class="btn-action btn-delete">
+                                            <i class="fas fa-trash"></i>
+                                            <span class="d-none d-lg-inline">Xóa</span>
+                                        </a>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+        else
+        {
+            <div class="no-data-message">
+                <div class="no-data-icon">
+                    <i class="fas fa-users-slash"></i>
+                </div>
+                <h5 class="text-muted">Không tìm thấy nhân viên nào</h5>
+                <p class="text-muted mb-3">Không có nhân viên nào phù hợp với điều kiện tìm kiếm của bạn.</p>
+                <a asp-action="Create" class="btn btn-primary">
+                    <i class="fas fa-plus-circle me-2"></i>Thêm nhân viên đầu tiên
+                </a>
+            </div>
+        }
+    </div>
+</div>
+
+<a asp-action="Create" class="floating-add-btn" title="Thêm nhân viên mới">
+    <i class="fas fa-plus"></i>
+</a>
+
+<script>
+    // Auto-focus search input
+    document.addEventListener('DOMContentLoaded', function() {
+        const searchInput = document.querySelector('.search-input');
+        if (searchInput && !searchInput.value) {
+            searchInput.focus();
+        }
+        
+        // Add loading state to search button
+        const searchForm = document.querySelector('form[asp-action="Index"]');
+        const searchBtn = document.querySelector('.search-btn[type="submit"]');
+        
+        if (searchForm && searchBtn) {
+            searchForm.addEventListener('submit', function() {
+                searchBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-1"></i> Đang tìm...';
+                searchBtn.disabled = true;
+            });
+        }
+        
+        // Animate rows on load
+        const rows = document.querySelectorAll('.employee-row');
+        rows.forEach((row, index) => {
+            row.style.animationDelay = `${index * 0.1}s`;
+        });
+    });
+</script> 

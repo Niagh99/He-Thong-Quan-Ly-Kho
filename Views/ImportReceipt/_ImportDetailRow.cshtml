@@ -1,0 +1,36 @@
+@model DoAnCoSo.Models.ImportDetail
+
+<div class="row product-row mb-3">
+    <div class="col-md-5">
+        <select name="productId" class="form-select product-select" required>
+            <option value="">-- Select Product --</option>
+            @foreach (var item in (SelectList)ViewData["Products"])
+            {
+                @if (Model != null && Model.ProductID.ToString() == item.Value)
+                {
+                    <option value="@item.Value" data-product-id="@item.Value" selected>@item.Text</option>
+                }
+                else
+                {
+                    <option value="@item.Value" data-product-id="@item.Value">@item.Text</option>
+                }
+            }
+        </select>
+    </div>
+    <div class="col-md-2">
+        <input type="number" name="quantity" class="form-control" placeholder="Quantity" min="1" 
+               value="@(Model?.Quantity ?? 1)" required />
+    </div>
+    <div class="col-md-3">
+        <div class="input-group">
+            <span class="input-group-text">$</span>
+            <input type="number" name="price" class="form-control" placeholder="Price" step="0.01" min="0.01" 
+                   value="@(Model?.Price ?? 0)" required />
+        </div>
+    </div>
+    <div class="col-md-2">
+        <button type="button" class="btn btn-danger remove-row">
+            <i class="fas fa-trash"></i> Remove
+        </button>
+    </div>
+</div> 

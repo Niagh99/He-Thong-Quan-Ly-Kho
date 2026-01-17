@@ -1,0 +1,60 @@
+[
+  {
+    "ContainingType": "DoAnCoSo.Controllers.Api.WarehouseController",
+    "Method": "AddProduct",
+    "RelativePath": "api/Warehouse/add-product",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "DoAnCoSo.Controllers.Api.WarehouseController\u002BAddToPositionRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DoAnCoSo.Controllers.Api.WarehouseController",
+    "Method": "FindProduct",
+    "RelativePath": "api/Warehouse/find-product",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "keyword",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DoAnCoSo.Controllers.Api.WarehouseController",
+    "Method": "GetWarehouseMap",
+    "RelativePath": "api/Warehouse/map",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DoAnCoSo.Controllers.Api.WarehouseController",
+    "Method": "GetPosition",
+    "RelativePath": "api/Warehouse/position/{code}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "code",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

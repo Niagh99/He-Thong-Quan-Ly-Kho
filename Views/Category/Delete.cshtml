@@ -1,0 +1,59 @@
+﻿@model DoAnCoSo.Models.Category
+
+@{
+    ViewData["Title"] = "Xóa Danh Mục";
+}
+
+<h1>Xóa Danh Mục</h1>
+
+<div class="card border-danger">
+    <div class="card-header bg-danger text-white">
+        <i class="fas fa-exclamation-triangle"></i>
+        Xác Nhận Xóa
+    </div>
+    <div class="card-body">
+        <h3 class="text-danger mb-4">Bạn có chắc chắn muốn xóa danh mục này không?</h3>
+
+        <div asp-validation-summary="All" class="text-danger"></div>
+
+        <div class="row">
+            <div class="col-md-6">
+                <dl class="row">
+                    <dt class="col-sm-4">
+                        @Html.DisplayNameFor(model => model.CategoryID)
+                    </dt>
+                    <dd class="col-sm-8">
+                        @Html.DisplayFor(model => model.CategoryID)
+                    </dd>
+
+                    <dt class="col-sm-4">
+                        Tên Danh Mục
+                    </dt>
+                    <dd class="col-sm-8">
+                        @Html.DisplayFor(model => model.CategoryName)
+                    </dd>
+                </dl>
+            </div>
+            <div class="col-md-6">
+                <div class="alert alert-warning">
+                    <h5><i class="fas fa-exclamation-circle"></i> Cảnh Báo</h5>
+                    <p>Việc xóa danh mục này sẽ xóa vĩnh viễn khỏi cơ sở dữ liệu. Hành động này không thể hoàn tác.</p>
+
+                    @if (Model.Products != null && Model.Products.Any())
+                    {
+                        <div class="alert alert-danger mt-3">
+                            <strong>Quan trọng!</strong> Danh mục này có chứa <strong>@Model.Products.Count sản phẩm</strong>.
+                            <p>Bạn cần chuyển hoặc xóa các sản phẩm này trước khi xóa danh mục.</p>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <form asp-action="Delete" class="mt-4">
+            <input type="hidden" asp-for="CategoryID" />
+            <button type="submit" class="btn btn-danger" @(Model.Products != null && Model.Products.Any() ? "disabled" : "")>Xóa</button>
+            <a asp-action="Index" class="btn btn-secondary">Hủy</a>
+        </form>
+    </div>
+</div>

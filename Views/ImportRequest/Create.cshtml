@@ -1,0 +1,40 @@
+﻿@model DoAnCoSo.Models.ImportRequestViewModel
+
+@{
+    ViewData["Title"] = "Gửi yêu cầu nhập hàng";
+}
+
+<h2>Gửi yêu cầu nhập hàng</h2>
+
+@if (TempData["Message"] != null)
+{
+    <div class="alert alert-success">@TempData["Message"]</div>
+}
+
+<form asp-action="Create" method="post">
+    <div class="mb-3">
+        <label class="form-label">Họ tên</label>
+        <input asp-for="CustomerName" class="form-control" required />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Địa chỉ</label>
+        <input asp-for="CustomerAddress" class="form-control" required />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Số điện thoại</label>
+        <input asp-for="CustomerPhone" class="form-control" required />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input asp-for="CustomerEmail" class="form-control" required />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Sản phẩm</label>
+        <select asp-for="ProductID" class="form-select" asp-items="ViewBag.Products" required></select>
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Số lượng</label>
+        <input asp-for="Quantity" type="number" min="1" class="form-control" required />
+    </div>
+    <button type="submit" class="btn btn-primary">Gửi yêu cầu</button>
+</form>

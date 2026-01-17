@@ -1,0 +1,539 @@
+@model DoAnCoSo.Models.Product
+
+@{
+    ViewData["Title"] = "Xóa sản phẩm";
+}
+
+<style>
+    /* Modern Delete Product Page Styles */
+    .delete-page {
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        min-height: 100vh;
+        padding: 2rem 0;
+    }
+    
+    .page-header-delete {
+        background: linear-gradient(135deg, #ff7675 0%, #fd79a8 100%);
+        border-radius: 20px;
+        padding: 2rem;
+        margin-bottom: 2rem;
+        color: white;
+        box-shadow: 0 10px 30px rgba(255, 118, 117, 0.3);
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .page-header-delete::before {
+        content: '';
+        position: absolute;
+        top: -30%;
+        right: -20%;
+        width: 150px;
+        height: 150px;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="white" opacity="0.1"><path d="M25 25 L75 75 M75 25 L25 75" stroke="white" stroke-width="8" stroke-linecap="round"/></svg>') no-repeat;
+        background-size: contain;
+    }
+    
+    .page-title-delete {
+        font-size: 2.2rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        position: relative;
+        z-index: 2;
+    }
+    
+    .page-subtitle-delete {
+        opacity: 0.9;
+        font-size: 1rem;
+        position: relative;
+        z-index: 2;
+    }
+    
+    .delete-card {
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        border: none;
+        overflow: hidden;
+        margin-bottom: 2rem;
+    }
+    
+    .delete-card-header {
+        background: linear-gradient(135deg, #ff7675 0%, #fd79a8 100%);
+        color: white;
+        padding: 1.5rem 2rem;
+        border: none;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+    
+    .delete-card-header i {
+        font-size: 1.5rem;
+        opacity: 0.9;
+    }
+    
+    .delete-card-header h4 {
+        margin: 0;
+        font-weight: 600;
+    }
+    
+    .delete-content {
+        padding: 2.5rem;
+    }
+    
+    .warning-section {
+        background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+        border-radius: 15px;
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+        border-left: 4px solid #fdcb6e;
+    }
+    
+    .warning-title {
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: #856404;
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    .warning-text {
+        color: #856404;
+        font-weight: 500;
+        line-height: 1.6;
+        margin-bottom: 0;
+    }
+    
+    .danger-section {
+        background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+        border-radius: 15px;
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+        border-left: 4px solid #ff7675;
+    }
+    
+    .danger-title {
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: #721c24;
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    .danger-text {
+        color: #721c24;
+        font-weight: 600;
+        line-height: 1.6;
+        margin-bottom: 0;
+    }
+    
+    .product-info-section {
+        background: #f8f9ff;
+        border-radius: 15px;
+        padding: 2rem;
+        margin-bottom: 2rem;
+    }
+    
+    .product-info-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .info-item-delete {
+        background: white;
+        border-radius: 12px;
+        padding: 1.2rem;
+        border-left: 4px solid #667eea;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        transition: all 0.3s ease;
+    }
+    
+    .info-item-delete:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    
+    .info-label-delete {
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: #636e72;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        margin-bottom: 0.5rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    .info-label-delete i {
+        color: #667eea;
+    }
+    
+    .info-value-delete {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: #2d3436;
+        word-break: break-word;
+    }
+    
+    .stock-warning {
+        background: linear-gradient(135deg, #ff7675 0%, #fd79a8 100%);
+        color: white;
+        border-radius: 12px;
+        padding: 1rem 1.5rem;
+        margin-top: 1rem;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+    
+    .stock-warning i {
+        font-size: 1.5rem;
+    }
+    
+    .action-buttons-delete {
+        display: flex;
+        gap: 1rem;
+        padding-top: 2rem;
+        border-top: 2px solid #f1f3f4;
+        margin-top: 2rem;
+    }
+    
+    .btn-delete-modern {
+        border-radius: 12px;
+        font-weight: 600;
+        padding: 0.8rem 2rem;
+        font-size: 1rem;
+        transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        border: none;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .btn-delete-modern::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+        transition: left 0.5s;
+    }
+    
+    .btn-delete-modern:hover::before {
+        left: 100%;
+    }
+    
+    .btn-delete-modern:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    
+    .btn-danger-delete {
+        background: linear-gradient(135deg, #ff7675 0%, #fd79a8 100%);
+        color: white;
+    }
+    
+    .btn-secondary-delete {
+        background: linear-gradient(135deg, #95a5a6 0%, #bdc3c7 100%);
+        color: white;
+    }
+    
+    .product-id-badge-delete {
+        background: rgba(255, 118, 117, 0.2);
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        color: #d63031;
+    }
+    
+    .countdown-timer {
+        background: #ff7675;
+        color: white;
+        padding: 0.5rem 1rem;
+        border-radius: 10px;
+        font-weight: 600;
+        text-align: center;
+        margin-top: 1rem;
+        display: none;
+    }
+    
+    .pulse {
+        animation: pulse 2s infinite;
+    }
+    
+    @@keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.05); }
+        100% { transform: scale(1); }
+    }
+    
+    @@media (max-width: 768px) {
+        .delete-content {
+            padding: 1.5rem;
+        }
+        
+        .page-title-delete {
+            font-size: 1.8rem;
+        }
+        
+        .action-buttons-delete {
+            flex-direction: column;
+        }
+        
+        .btn-delete-modern {
+            width: 100%;
+        }
+        
+        .product-info-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+
+<div class="delete-page">
+    <div class="container">
+        <!-- Page Header -->
+        <div class="page-header-delete">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="page-title-delete">
+                        <i class="fas fa-exclamation-triangle me-3"></i>
+                        Xóa sản phẩm
+                    </h1>
+                    <p class="page-subtitle-delete mb-0">Xác nhận xóa sản phẩm khỏi hệ thống</p>
+                </div>
+                <div class="col-lg-4 text-end">
+                    <span class="product-id-badge-delete">
+                        <i class="fas fa-hashtag me-2"></i>
+                        Mã SP: @Model.ProductID
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Delete Confirmation Card -->
+        <div class="delete-card">
+            <div class="delete-card-header">
+                <i class="fas fa-trash-alt"></i>
+                <h4>Xác nhận xóa sản phẩm: @Model.Name</h4>
+            </div>
+            <div class="delete-content">
+                
+                <!-- Warning Section -->
+                <div class="warning-section pulse">
+                    <div class="warning-title">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        Cảnh báo quan trọng!
+                    </div>
+                    <p class="warning-text">
+                        Bạn đang thực hiện thao tác <strong>XÓA VĨNH VIỄN</strong> sản phẩm này khỏi hệ thống. 
+                        Hành động này <strong>KHÔNG THỂ HOÀN TÁC</strong> và sẽ xóa toàn bộ dữ liệu liên quan.
+                    </p>
+                </div>
+
+                <!-- Stock Warning -->
+                @if (Model.StockQty > 0)
+                {
+                    <div class="danger-section">
+                        <div class="danger-title">
+                            <i class="fas fa-exclamation-circle"></i>
+                            Sản phẩm vẫn còn tồn kho!
+                        </div>
+                        <p class="danger-text">
+                            Sản phẩm này vẫn còn <strong>@Model.StockQty @Model.Unit</strong> trong kho. 
+                            Việc xóa sẽ khiến bạn mất dữ liệu về số lượng tồn kho này. 
+                            Hãy cân nhắc kỹ trước khi thực hiện.
+                        </p>
+                    </div>
+                }
+
+                <!-- Product Information -->
+                <div class="product-info-section">
+                    <h5 class="mb-3 d-flex align-items-center">
+                        <i class="fas fa-info-circle me-2 text-primary"></i>
+                        Thông tin sản phẩm sẽ bị xóa
+                    </h5>
+                    
+                    <div class="product-info-grid">
+                        <div class="info-item-delete">
+                            <div class="info-label-delete">
+                                <i class="fas fa-hashtag"></i>
+                                Mã sản phẩm
+                            </div>
+                            <div class="info-value-delete">#@Model.ProductID</div>
+                        </div>
+                        
+                        <div class="info-item-delete">
+                            <div class="info-label-delete">
+                                <i class="fas fa-tag"></i>
+                                Tên sản phẩm
+                            </div>
+                            <div class="info-value-delete">@Model.Name</div>
+                        </div>
+                        
+                        <div class="info-item-delete">
+                            <div class="info-label-delete">
+                                <i class="fas fa-list"></i>
+                                Danh mục
+                            </div>
+                            <div class="info-value-delete">@(Model.Category?.CategoryName ?? "Không có")</div>
+                        </div>
+                        
+                        <div class="info-item-delete">
+                            <div class="info-label-delete">
+                                <i class="fas fa-balance-scale"></i>
+                                Đơn vị tính
+                            </div>
+                            <div class="info-value-delete">@Model.Unit</div>
+                        </div>
+                        
+                        <div class="info-item-delete">
+                            <div class="info-label-delete">
+                                <i class="fas fa-cubes"></i>
+                                Tồn kho
+                            </div>
+                            <div class="info-value-delete">
+                                @Model.StockQty @Model.Unit
+                                @if (Model.StockQty > 0)
+                                {
+                                    <span class="badge bg-danger ms-2">Còn hàng</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-secondary ms-2">Hết hàng</span>
+                                }
+                            </div>
+                        </div>
+                        
+                        <div class="info-item-delete">
+                            <div class="info-label-delete">
+                                <i class="fas fa-dollar-sign"></i>
+                                Giá trị tồn kho
+                            </div>
+                            <div class="info-value-delete">
+                                @{
+                                    var inventoryValue = Model.StockQty * Model.ImportPrice;
+                                }
+                                @inventoryValue.ToString("N0") VNĐ
+                            </div>
+                        </div>
+                    </div>
+                    
+                    @if (!string.IsNullOrEmpty(Model.Description))
+                    {
+                        <div class="info-item-delete mt-3">
+                            <div class="info-label-delete">
+                                <i class="fas fa-align-left"></i>
+                                Mô tả
+                            </div>
+                            <div class="info-value-delete">@Model.Description</div>
+                        </div>
+                    }
+                </div>
+
+                <!-- Confirmation Form -->
+                <form asp-action="Delete" id="deleteForm">
+                    <input type="hidden" asp-for="ProductID" />
+                    
+                    <div class="countdown-timer" id="countdownTimer">
+                        Bạn có thể xóa sau <span id="countdown">5</span> giây...
+                    </div>
+                    
+                    <div class="action-buttons-delete">
+                        <button type="submit" class="btn btn-danger-delete btn-delete-modern" id="deleteBtn" disabled>
+                            <i class="fas fa-trash me-2"></i>Xác nhận xóa
+                        </button>
+                        <a asp-action="Index" class="btn btn-secondary-delete btn-delete-modern">
+                            <i class="fas fa-arrow-left me-2"></i>Hủy bỏ
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Countdown timer before allowing delete
+        let countdown = 5;
+        const countdownTimer = document.getElementById('countdownTimer');
+        const countdownSpan = document.getElementById('countdown');
+        const deleteBtn = document.getElementById('deleteBtn');
+        
+        countdownTimer.style.display = 'block';
+        
+        const timer = setInterval(() => {
+            countdown--;
+            countdownSpan.textContent = countdown;
+            
+            if (countdown <= 0) {
+                clearInterval(timer);
+                countdownTimer.style.display = 'none';
+                deleteBtn.disabled = false;
+                deleteBtn.innerHTML = '<i class="fas fa-trash me-2"></i>Xác nhận xóa';
+            }
+        }, 1000);
+        
+        // Enhanced delete confirmation
+        const deleteForm = document.getElementById('deleteForm');
+        deleteForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const productName = '@Model.Name';
+            const stockQty = @Model.StockQty;
+            
+            let confirmMessage = `Bạn có CHẮC CHẮN muốn xóa sản phẩm "${productName}"?\n\n`;
+            confirmMessage += 'CẢNH BÁO: Hành động này KHÔNG THỂ HOÀN TÁC!\n\n';
+            
+            if (stockQty > 0) {
+                confirmMessage += `Sản phẩm vẫn còn ${stockQty} @Model.Unit trong kho.\n`;
+                confirmMessage += 'Bạn sẽ mất toàn bộ dữ liệu tồn kho này.\n\n';
+            }
+            
+            confirmMessage += 'Nhập "DELETE" để xác nhận:';
+            
+            const userInput = prompt(confirmMessage);
+            
+            if (userInput === 'DELETE') {
+                deleteBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Đang xóa...';
+                deleteBtn.disabled = true;
+                this.submit();
+            }
+        });
+        
+        // Animate elements on load
+        const sections = document.querySelectorAll('.warning-section, .danger-section, .product-info-section');
+        sections.forEach((section, index) => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(20px)';
+            setTimeout(() => {
+                section.style.transition = 'all 0.6s ease';
+                section.style.opacity = '1';
+                section.style.transform = 'translateY(0)';
+            }, index * 200);
+        });
+        
+        // Animate info items
+        const infoItems = document.querySelectorAll('.info-item-delete');
+        infoItems.forEach((item, index) => {
+            item.style.opacity = '0';
+            item.style.transform = 'translateX(-20px)';
+            setTimeout(() => {
+                item.style.transition = 'all 0.4s ease';
+                item.style.opacity = '1';
+                item.style.transform = 'translateX(0)';
+            }, 600 + index * 100);
+        });
+    });
+</script> 

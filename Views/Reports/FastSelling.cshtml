@@ -1,0 +1,619 @@
+@model DoAnCoSo.Models.ViewModels.FastSellingReportViewModel
+
+@{
+    ViewData["Title"] = "Báo cáo sản phẩm bán chạy";
+}
+
+<style>
+    .fastselling-header {
+        background: linear-gradient(135deg, #ed8936 0%, #dd6b20 100%);
+        color: white;
+        padding: 2rem 0;
+        margin: -1.5rem -1.5rem 2rem -1.5rem;
+        border-radius: 0 0 20px 20px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .fastselling-header::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="chart-pattern" width="25" height="25" patternUnits="userSpaceOnUse"><rect width="25" height="25" fill="none"/><path d="M5,20 L10,15 L15,18 L20,10" stroke="white" stroke-width="1" opacity="0.1" fill="none"/><circle cx="5" cy="20" r="1" fill="white" opacity="0.1"/><circle cx="10" cy="15" r="1" fill="white" opacity="0.1"/><circle cx="15" cy="18" r="1" fill="white" opacity="0.1"/><circle cx="20" cy="10" r="1" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23chart-pattern)"/></svg>');
+        opacity: 0.3;
+    }
+
+    .fastselling-header .container {
+        position: relative;
+        z-index: 1;
+    }
+
+    .filter-card {
+        background: linear-gradient(135deg, #fed7aa 0%, #fdba74 100%);
+        border: none;
+        border-radius: 20px;
+        box-shadow: 0 8px 25px rgba(237, 137, 54, 0.15);
+        margin-bottom: 2rem;
+        overflow: hidden;
+    }
+
+    .filter-card .card-header {
+        background: rgba(255,255,255,0.3);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+        font-weight: 600;
+        padding: 1.25rem 1.5rem;
+    }
+
+    .period-info-card {
+        background: linear-gradient(135deg, #ed8936 0%, #dd6b20 100%);
+        border: none;
+        border-radius: 15px;
+        overflow: hidden;
+        transition: all 0.3s ease;
+        position: relative;
+    }
+
+    .period-info-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 35px rgba(237, 137, 54, 0.3);
+    }
+
+    .period-info-card::before {
+        content: '🏆';
+        position: absolute;
+        top: 1rem;
+        right: 1.5rem;
+        font-size: 3rem;
+        opacity: 0.2;
+    }
+
+    .data-card {
+        background: white;
+        border: none;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .data-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+
+    .data-card .card-header {
+        background: linear-gradient(135deg, #ed8936 0%, #dd6b20 100%);
+        color: white;
+        border: none;
+        padding: 1.5rem 2rem;
+        position: relative;
+    }
+
+    .data-card .card-header::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 100px;
+        height: 100%;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" opacity="0.1"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>') no-repeat center;
+        background-size: 40px;
+    }
+
+    .fastselling-table {
+        margin: 0;
+    }
+
+    .fastselling-table thead th {
+        background: linear-gradient(45deg, #fed7aa, #fdba74);
+        color: #9c4221;
+        border: none;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        letter-spacing: 0.5px;
+        padding: 1rem 0.75rem;
+    }
+
+    .fastselling-table tbody tr {
+        transition: all 0.3s ease;
+        border-bottom: 1px solid #f1f3f4;
+    }
+
+    .fastselling-table tbody tr:hover {
+        background: linear-gradient(45deg, #fef3e2, #fed7aa);
+        transform: scale(1.01);
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .fastselling-table tbody td {
+        padding: 1rem 0.75rem;
+        vertical-align: middle;
+        border: none;
+    }
+
+    .rank-badge {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        font-weight: 700;
+        font-size: 1.1rem;
+    }
+
+    .rank-1 {
+        background: linear-gradient(45deg, #ffd700, #ffed4e);
+        color: #744210;
+        box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);
+    }
+
+    .rank-2 {
+        background: linear-gradient(45deg, #c0c0c0, #e5e7eb);
+        color: #374151;
+        box-shadow: 0 4px 15px rgba(192, 192, 192, 0.4);
+    }
+
+    .rank-3 {
+        background: linear-gradient(45deg, #cd7f32, #92400e);
+        color: white;
+        box-shadow: 0 4px 15px rgba(205, 127, 50, 0.4);
+    }
+
+    .rank-other {
+        background: linear-gradient(45deg, #f3f4f6, #e5e7eb);
+        color: #6b7280;
+        font-weight: 600;
+    }
+
+    .product-link {
+        color: #2d3748;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s ease;
+    }
+
+    .product-link:hover {
+        color: #ed8936;
+        text-decoration: underline;
+    }
+
+    .filter-input {
+        border-radius: 12px;
+        border: 2px solid transparent;
+        padding: 0.75rem 1rem;
+        transition: all 0.3s ease;
+        background: rgba(255,255,255,0.9);
+    }
+
+    .filter-input:focus {
+        border-color: #ed8936;
+        box-shadow: 0 0 0 3px rgba(237, 137, 54, 0.1);
+        background: white;
+    }
+
+    .filter-btn {
+        background: linear-gradient(45deg, #ed8936, #dd6b20);
+        border: none;
+        border-radius: 12px;
+        color: white;
+        font-weight: 600;
+        padding: 0.75rem 1.5rem;
+        transition: all 0.3s ease;
+    }
+
+    .filter-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(237, 137, 54, 0.4);
+        color: white;
+    }
+
+    .back-btn {
+        background: linear-gradient(45deg, #718096, #4a5568);
+        border: none;
+        border-radius: 12px;
+        color: white;
+        font-weight: 600;
+        padding: 0.75rem 1.5rem;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .back-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(113, 128, 150, 0.4);
+        color: white;
+    }
+
+    .print-btn {
+        background: linear-gradient(45deg, #2d3748, #1a202c);
+        border: 1px solid rgba(255,255,255,0.2);
+        border-radius: 12px;
+        color: white;
+        font-weight: 600;
+        padding: 0.75rem 1.5rem;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .print-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(45, 55, 72, 0.4);
+        color: white;
+    }
+
+    .chart-card {
+        background: white;
+        border: none;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        overflow: hidden;
+        margin-top: 2rem;
+    }
+
+    .chart-card .card-header {
+        background: linear-gradient(135deg, #4299e1 0%, #3182ce 100%);
+        color: white;
+        border: none;
+        padding: 1.5rem 2rem;
+    }
+
+    .no-data-message {
+        text-align: center;
+        padding: 3rem 2rem;
+        background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+        border-radius: 15px;
+        margin: 2rem 0;
+    }
+
+    .no-data-icon {
+        font-size: 3rem;
+        color: #a0aec0;
+        margin-bottom: 1rem;
+    }
+
+    @@keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .product-row {
+        animation: fadeInUp 0.6s ease forwards;
+    }
+
+    @@media (max-width: 768px) {
+        .fastselling-header {
+            padding: 1.5rem 0;
+            margin: -1rem -1rem 1.5rem -1rem;
+        }
+        
+        .filter-card .card-body {
+            padding: 1.5rem;
+        }
+        
+        .rank-badge {
+            width: 35px;
+            height: 35px;
+            font-size: 1rem;
+        }
+    }
+</style>
+
+<div class="fastselling-header">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center">
+            <div>
+                <h1 class="mb-2"><i class="fas fa-chart-line me-3"></i>Sản phẩm bán chạy</h1>
+                <p class="mb-0 opacity-75">Phân tích và xếp hạng sản phẩm theo doanh số</p>
+            </div>
+            <div class="d-none d-md-block">
+                <div class="d-flex gap-2">
+                    <a asp-action="Index" class="back-btn">
+                        <i class="fas fa-arrow-left"></i> Quay lại
+                    </a>
+                    <a href="javascript:window.print();" class="print-btn">
+                        <i class="fas fa-print"></i> In báo cáo
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="d-md-none mt-3">
+            <div class="d-flex gap-2">
+                <a asp-action="Index" class="back-btn flex-fill justify-content-center">
+                    <i class="fas fa-arrow-left"></i> Quay lại
+                </a>
+                <a href="javascript:window.print();" class="print-btn flex-fill justify-content-center">
+                    <i class="fas fa-print"></i> In
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="filter-card">
+    <div class="card-header">
+        <i class="fas fa-filter me-2"></i>Bộ lọc sản phẩm bán chạy
+    </div>
+    <div class="card-body">
+        <form asp-action="FastSelling" method="get" class="row g-3">
+            <div class="col-md-3">
+                <label asp-for="StartDate" class="form-label fw-semibold">Từ ngày</label>
+                <input asp-for="StartDate" class="form-control filter-input" type="date" />
+            </div>
+            <div class="col-md-3">
+                <label asp-for="EndDate" class="form-label fw-semibold">Đến ngày</label>
+                <input asp-for="EndDate" class="form-control filter-input" type="date" />
+            </div>
+            <div class="col-md-2">
+                <label asp-for="CategoryID" class="form-label fw-semibold">Danh mục</label>
+                <select asp-for="CategoryID" class="form-select filter-input" asp-items="@(new SelectList(Model.Categories, "CategoryID", "CategoryName"))">
+                    <option value="">🏷️ Tất cả danh mục</option>
+                </select>
+            </div>
+            <div class="col-md-2">
+                <label asp-for="TopCount" class="form-label fw-semibold">Xếp hạng</label>
+                <select asp-for="TopCount" class="form-select filter-input">
+                    <option value="5">🏆 Top 5</option>
+                    <option value="10">🥇 Top 10</option>
+                    <option value="20">📊 Top 20</option>
+                    <option value="50">📈 Top 50</option>
+                    <option value="100">📋 Top 100</option>
+                </select>
+            </div>
+            <div class="col-md-2 d-flex align-items-end">
+                <button type="submit" class="btn filter-btn w-100">
+                    <i class="fas fa-search me-1"></i> Lọc
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="row mb-4">
+    <div class="col-md-12">
+        <div class="card period-info-card text-white">
+            <div class="card-body text-center">
+                <i class="fas fa-trophy mb-2" style="font-size: 2.5rem;"></i>
+                <h6 class="card-title">Khoảng thời gian phân tích</h6>
+                <h4 class="mb-2">@Model.StartDate.ToShortDateString() - @Model.EndDate.ToShortDateString()</h4>
+                <p class="card-text mb-0">Hiển thị <strong>top @Model.TopCount</strong> sản phẩm theo số lượng bán ra</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="data-card">
+    <div class="card-header d-flex justify-content-between align-items-center">
+        <h5 class="mb-0"><i class="fas fa-trophy me-2"></i>Bảng xếp hạng sản phẩm</h5>
+        <span class="badge bg-light text-dark fs-6">@Model.Products.Count sản phẩm</span>
+    </div>
+    <div class="card-body p-0">
+        @if (Model.Products.Any())
+        {
+            <div class="table-responsive">
+                <table class="table fastselling-table mb-0">
+                    <thead>
+                        <tr>
+                            <th><i class="fas fa-medal me-1"></i>Hạng</th>
+                            <th><i class="fas fa-box me-1"></i>Sản phẩm</th>
+                            <th><i class="fas fa-barcode me-1"></i>Mã SP</th>
+                            <th><i class="fas fa-tags me-1"></i>Danh mục</th>
+                            <th class="text-end"><i class="fas fa-sort-numeric-up me-1"></i>Số lượng bán</th>
+                            <th class="text-end"><i class="fas fa-dollar-sign me-1"></i>Giá TB</th>
+                            <th class="text-end"><i class="fas fa-chart-line me-1"></i>Doanh thu</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var product in Model.Products)
+                        {
+                            <tr class="product-row" style="animation-delay: @(Model.Products.ToList().IndexOf(product) * 0.1)s;">
+                                <td>
+                                    @if (product.Rank == 1)
+                                    {
+                                        <div class="rank-badge rank-1">
+                                            <i class="fas fa-crown"></i>
+                                        </div>
+                                    }
+                                    else if (product.Rank == 2)
+                                    {
+                                        <div class="rank-badge rank-2">
+                                            2
+                                        </div>
+                                    }
+                                    else if (product.Rank == 3)
+                                    {
+                                        <div class="rank-badge rank-3">
+                                            3
+                                        </div>
+                                    }
+                                    else
+                                    {
+                                        <div class="rank-badge rank-other">
+                                            @product.Rank
+                                        </div>
+                                    }
+                                </td>
+                                <td>
+                                    <a asp-controller="Inventory" asp-action="ProductHistory" asp-route-id="@product.ProductID" class="product-link">
+                                        @product.ProductName
+                                    </a>
+                                </td>
+                                <td>
+                                    <code class="text-muted">#@product.ProductID</code>
+                                </td>
+                                <td>
+                                    <span class="badge bg-light text-dark">@product.CategoryName</span>
+                                </td>
+                                <td class="text-end">
+                                    <span class="fw-bold text-primary fs-5">@product.TotalQuantitySold</span>
+                                </td>
+                                <td class="text-end">
+                                    <span class="fw-semibold">@product.AveragePrice.ToString("C")</span>
+                                </td>
+                                <td class="text-end">
+                                    <span class="fw-bold text-success fs-5">@product.TotalSalesValue.ToString("C")</span>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                    <tfoot class="table-dark">
+                        <tr>
+                            <th colspan="4" class="text-end">Tổng cộng:</th>
+                            <th class="text-end">
+                                <span class="fs-5 fw-bold">@Model.Products.Sum(p => p.TotalQuantitySold)</span>
+                            </th>
+                            <th></th>
+                            <th class="text-end">
+                                <span class="fs-5 fw-bold">@Model.Products.Sum(p => p.TotalSalesValue).ToString("C")</span>
+                            </th>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        }
+        else
+        {
+            <div class="no-data-message">
+                <div class="no-data-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h5 class="text-muted">Không có dữ liệu sản phẩm bán chạy</h5>
+                <p class="text-muted mb-3">Không tìm thấy sản phẩm nào phù hợp với điều kiện lọc.</p>
+                <p class="text-muted">Hãy thử điều chỉnh khoảng thời gian hoặc danh mục sản phẩm.</p>
+            </div>
+        }
+    </div>
+</div>
+
+@if (Model.Products.Count >= 5)
+{
+    <div class="chart-card">
+        <div class="card-header">
+            <h5 class="mb-0"><i class="fas fa-chart-pie me-2"></i>Biểu đồ top 5 sản phẩm</h5>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-6">
+                    <canvas id="quantityChart" height="300"></canvas>
+                </div>
+                <div class="col-md-6">
+                    <canvas id="valueChart" height="300"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    @section Scripts {
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                // Prepare data for top 5 products
+                const top5 = @Json.Serialize(Model.Products.Take(5).ToList());
+                
+                // Quantity chart
+                const quantityCtx = document.getElementById('quantityChart').getContext('2d');
+                new Chart(quantityCtx, {
+                    type: 'pie',
+                    data: {
+                        labels: top5.map(p => p.productName),
+                        datasets: [{
+                            data: top5.map(p => p.totalQuantitySold),
+                            backgroundColor: [
+                                '#FF6384', '#36A2EB', '#FFCE56', '#4BC0C0', '#9966FF'
+                            ]
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        plugins: {
+                            legend: {
+                                position: 'bottom',
+                            },
+                            title: {
+                                display: true,
+                                text: 'Top 5 sản phẩm theo số lượng bán ra'
+                            }
+                        }
+                    }
+                });
+                
+                // Value chart
+                const valueCtx = document.getElementById('valueChart').getContext('2d');
+                new Chart(valueCtx, {
+                    type: 'pie',
+                    data: {
+                        labels: top5.map(p => p.productName),
+                        datasets: [{
+                            data: top5.map(p => p.totalSalesValue),
+                            backgroundColor: [
+                                '#FF6384', '#36A2EB', '#FFCE56', '#4BC0C0', '#9966FF'
+                            ]
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        plugins: {
+                            legend: {
+                                position: 'bottom',
+                            },
+                            title: {
+                                display: true,
+                                text: 'Top 5 sản phẩm theo doanh thu'
+                            }
+                        }
+                    }
+                });
+            });
+        </script>
+    }
+}
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Add loading state to filter button
+        const filterForm = document.querySelector('form[asp-action="FastSelling"]');
+        const filterBtn = document.querySelector('.filter-btn');
+        
+        if (filterForm && filterBtn) {
+            filterForm.addEventListener('submit', function() {
+                filterBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-1"></i> Đang lọc...';
+                filterBtn.disabled = true;
+            });
+        }
+        
+        // Animate product rows
+        const rows = document.querySelectorAll('.product-row');
+        rows.forEach((row, index) => {
+            row.style.animationDelay = `${index * 0.1}s`;
+        });
+        
+        // Add special effects for top 3 ranks
+        const topRanks = document.querySelectorAll('.rank-1, .rank-2, .rank-3');
+        topRanks.forEach(rank => {
+            rank.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.2) rotate(5deg)';
+            });
+            
+            rank.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1) rotate(0deg)';
+            });
+        });
+    });
+</script> 

@@ -1,0 +1,71 @@
+﻿@model DoAnCoSo.Models.Employee
+
+@{
+    ViewData["Title"] = "Tạo Nhân Viên";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h1>Tạo Nhân Viên</h1>
+    <a asp-action="Index" class="btn btn-secondary">
+        <i class="fas fa-arrow-left"></i> Quay lại danh sách
+    </a>
+</div>
+
+<div class="card">
+    <div class="card-header bg-primary text-white">
+        <i class="fas fa-user-plus"></i> Nhân Viên Mới
+    </div>
+    <div class="card-body">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="row mb-3">
+                <div class="col-md-12">
+                    <div class="form-group">
+                        <label asp-for="Name" class="control-label"></label>
+                        <input asp-for="Name" class="form-control" />
+                        <span asp-validation-for="Name" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label for="username" class="control-label">Tên đăng nhập</label>
+                        <input id="username" name="username" class="form-control" required />
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label for="password" class="control-label">Mật khẩu</label>
+                        <input id="password" name="password" type="password" class="form-control" required />
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label for="role" class="control-label">Vai trò</label>
+                        <select id="role" name="role" asp-items="ViewBag.Roles" class="form-select" required>
+                            <option value="">-- Chọn vai trò --</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4">
+                <button type="submit" class="btn btn-primary btn-lg">
+                    <i class="fas fa-save"></i> Tạo Nhân Viên
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

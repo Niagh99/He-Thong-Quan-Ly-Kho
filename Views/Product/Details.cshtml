@@ -1,0 +1,537 @@
+﻿@model DoAnCoSo.Models.Product
+
+@{
+    ViewData["Title"] = "Chi Tiết Sản Phẩm";
+}
+
+<style>
+    /* Modern Details Page Styles */
+    .details-page {
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        min-height: 100vh;
+        padding: 2rem 0;
+    }
+    
+    .page-header-details {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        border-radius: 20px;
+        padding: 2rem;
+        margin-bottom: 2rem;
+        color: white;
+        box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .page-header-details::before {
+        content: '';
+        position: absolute;
+        top: -30%;
+        right: -20%;
+        width: 150px;
+        height: 150px;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="white" opacity="0.1"><rect x="20" y="20" width="60" height="60" rx="10"/></svg>') no-repeat;
+        background-size: contain;
+    }
+    
+    .page-title-details {
+        font-size: 2.2rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        position: relative;
+        z-index: 2;
+    }
+    
+    .page-subtitle-details {
+        opacity: 0.9;
+        font-size: 1rem;
+        position: relative;
+        z-index: 2;
+    }
+    
+    .product-id-badge {
+        background: rgba(255,255,255,0.2);
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 0.9rem;
+    }
+    
+    .details-card {
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        border: none;
+        overflow: hidden;
+        margin-bottom: 2rem;
+        transition: all 0.3s ease;
+    }
+    
+    .details-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 25px 45px rgba(0,0,0,0.15);
+    }
+    
+    .info-section {
+        padding: 2rem;
+    }
+    
+    .info-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .info-item {
+        background: #f8f9ff;
+        border-radius: 15px;
+        padding: 1.5rem;
+        border-left: 4px solid #667eea;
+        transition: all 0.3s ease;
+    }
+    
+    .info-item:hover {
+        transform: translateX(5px);
+        border-left-color: #11998e;
+        background: #f0f8ff;
+    }
+    
+    .info-label {
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: #636e72;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        margin-bottom: 0.5rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    .info-label i {
+        color: #667eea;
+    }
+    
+    .info-value {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: #2d3436;
+        word-break: break-word;
+    }
+    
+    .stats-card {
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        border: none;
+        overflow: hidden;
+        margin-bottom: 1.5rem;
+        transition: all 0.3s ease;
+    }
+    
+    .stats-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    }
+    
+    .stats-header {
+        padding: 1.5rem;
+        border: none;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        color: white;
+        font-weight: 600;
+    }
+    
+    .price-stats {
+        background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+    }
+    
+    .stock-stats {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+    
+    .inventory-stats {
+        background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+        color: #2d3436;
+    }
+    
+    .stats-body {
+        padding: 1.5rem;
+        text-align: center;
+    }
+    
+    .price-display-large {
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: #00b894;
+        margin-bottom: 0.5rem;
+    }
+    
+    .price-display-small {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: #74b9ff;
+        margin-bottom: 1rem;
+    }
+    
+    .profit-badge {
+        background: linear-gradient(135deg, #fdcb6e 0%, #e17055 100%);
+        color: white;
+        padding: 0.5rem 1rem;
+        border-radius: 15px;
+        font-weight: 600;
+        font-size: 0.9rem;
+    }
+    
+    .stock-status {
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+    }
+    
+    .stock-high {
+        color: #00b894;
+    }
+    
+    .stock-medium {
+        color: #fdcb6e;
+    }
+    
+    .stock-low {
+        color: #e17055;
+    }
+    
+    .action-buttons {
+        display: flex;
+        gap: 1rem;
+        padding: 1.5rem 2rem;
+        background: #f8f9ff;
+        border-top: 1px solid #e1e5e9;
+    }
+    
+    .btn-details {
+        border-radius: 12px;
+        font-weight: 600;
+        padding: 0.8rem 2rem;
+        font-size: 1rem;
+        transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        border: none;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .btn-details::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+        transition: left 0.5s;
+    }
+    
+    .btn-details:hover::before {
+        left: 100%;
+    }
+    
+    .btn-details:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    
+    .btn-warning-details {
+        background: linear-gradient(135deg, #fdcb6e 0%, #e17055 100%);
+        color: white;
+    }
+    
+    .btn-secondary-details {
+        background: linear-gradient(135deg, #95a5a6 0%, #bdc3c7 100%);
+        color: white;
+    }
+    
+    .description-box {
+        background: #f8f9ff;
+        border-radius: 15px;
+        padding: 1.5rem;
+        margin-top: 1rem;
+        border-left: 4px solid #667eea;
+    }
+    
+    .description-text {
+        color: #2d3436;
+        line-height: 1.6;
+        margin: 0;
+    }
+    
+    @@media (max-width: 768px) {
+        .action-buttons {
+            flex-direction: column;
+        }
+        
+        .btn-details {
+            width: 100%;
+        }
+        
+        .info-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .page-title-details {
+            font-size: 1.8rem;
+        }
+    }
+</style>
+
+<div class="details-page">
+    <div class="container">
+        <!-- Page Header -->
+        <div class="page-header-details">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="page-title-details">
+                        <i class="fas fa-info-circle me-3"></i>
+                        Chi tiết sản phẩm
+                    </h1>
+                    <p class="page-subtitle-details mb-0">Xem thông tin chi tiết và quản lý sản phẩm</p>
+                </div>
+                <div class="col-lg-4 text-end">
+                    <span class="product-id-badge">
+                        <i class="fas fa-hashtag me-2"></i>
+                        Mã SP: @Model.ProductID
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <!-- Main Information -->
+            <div class="col-lg-8">
+                <div class="details-card">
+                    <div class="info-section">
+                        <h4 class="mb-4 d-flex align-items-center">
+                            <i class="fas fa-tag me-2 text-primary"></i>
+                            @Model.Name
+                        </h4>
+                        
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <div class="info-label">
+                                    <i class="fas fa-hashtag"></i>
+                                    Mã sản phẩm (ID)
+                                </div>
+                                <div class="info-value">@Model.ProductID</div>
+                            </div>
+                            
+                            <div class="info-item">
+                                <div class="info-label">
+                                    <i class="fas fa-barcode"></i>
+                                    Mã SKU
+                                </div>
+                                <div class="info-value">@(string.IsNullOrEmpty(Model.SKU) ? "Không có" : Model.SKU)</div>
+                            </div>
+                            
+                            <div class="info-item">
+                                <div class="info-label">
+                                    <i class="fas fa-list"></i>
+                                    Danh mục
+                                </div>
+                                <div class="info-value">@(Model.Category?.CategoryName ?? "Chưa phân loại")</div>
+                            </div>
+                            
+                            <div class="info-item">
+                                <div class="info-label">
+                                    <i class="fas fa-balance-scale"></i>
+                                    Đơn vị tính
+                                </div>
+                                <div class="info-value">@Model.Unit</div>
+                            </div>
+                            
+                            <div class="info-item">
+                                <div class="info-label">
+                                    <i class="fas fa-cubes"></i>
+                                    Tồn kho hiện tại
+                                </div>
+                                <div class="info-value">
+                                    @Model.StockQty @Model.Unit
+                                    @if (Model.StockQty > 50)
+                                    {
+                                        <span class="badge bg-success ms-2">Đầy đủ</span>
+                                    }
+                                    else if (Model.StockQty > 10)
+                                    {
+                                        <span class="badge bg-warning ms-2">Trung bình</span>
+                                    }
+                                    else if (Model.StockQty > 0)
+                                    {
+                                        <span class="badge bg-danger ms-2">Thấp</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-dark ms-2">Hết hàng</span>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                        
+                        @if (!string.IsNullOrEmpty(Model.Description))
+                        {
+                            <div class="description-box">
+                                <div class="info-label mb-2">
+                                    <i class="fas fa-align-left"></i>
+                                    Mô tả sản phẩm
+                                </div>
+                                <p class="description-text">@Model.Description</p>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Statistics Sidebar -->
+            <div class="col-lg-4">
+                <!-- Price Information -->
+                <div class="stats-card">
+                    <div class="stats-header price-stats">
+                        <i class="fas fa-dollar-sign"></i>
+                        <h5 class="mb-0">Thông tin giá</h5>
+                    </div>
+                    <div class="stats-body">
+                        <div class="price-display-large">
+                            @Model.ExportPrice.ToString("N0") VNĐ
+                        </div>
+                        <div class="text-muted small mb-2">Giá bán</div>
+                        
+                        <div class="price-display-small">
+                            @Model.ImportPrice.ToString("N0") VNĐ
+                        </div>
+                        <div class="text-muted small mb-3">Giá nhập</div>
+                        
+                        @{
+                            var profitPercent = Model.ImportPrice > 0 ? ((Model.ExportPrice - Model.ImportPrice) / Model.ImportPrice * 100) : 0;
+                            var profitAmount = Model.ExportPrice - Model.ImportPrice;
+                        }
+                        
+                        <div class="profit-badge">
+                            <i class="fas fa-chart-line me-2"></i>
+                            Lợi nhuận: @profitPercent.ToString("0.0")%
+                        </div>
+                        
+                        <div class="mt-2 small text-muted">
+                            (+@profitAmount.ToString("N0") VNĐ/sản phẩm)
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Stock Status -->
+                <div class="stats-card">
+                    <div class="stats-header stock-stats">
+                        <i class="fas fa-warehouse"></i>
+                        <h5 class="mb-0">Trạng thái kho</h5>
+                    </div>
+                    <div class="stats-body">
+                        @if (Model.StockQty > 50)
+                        {
+                            <div class="stock-status stock-high">
+                                <i class="fas fa-check-circle me-2"></i>
+                                Còn hàng
+                            </div>
+                            <div class="text-success">@Model.StockQty @Model.Unit có sẵn</div>
+                        }
+                        else if (Model.StockQty > 10)
+                        {
+                            <div class="stock-status stock-medium">
+                                <i class="fas fa-exclamation-triangle me-2"></i>
+                                Sắp hết
+                            </div>
+                            <div class="text-warning">Chỉ còn @Model.StockQty @Model.Unit</div>
+                        }
+                        else if (Model.StockQty > 0)
+                        {
+                            <div class="stock-status stock-low">
+                                <i class="fas fa-exclamation-circle me-2"></i>
+                                Rất ít
+                            </div>
+                            <div class="text-danger">Chỉ còn @Model.StockQty @Model.Unit</div>
+                        }
+                        else
+                        {
+                            <div class="stock-status stock-low">
+                                <i class="fas fa-times-circle me-2"></i>
+                                Hết hàng
+                            </div>
+                            <div class="text-danger">Cần nhập hàng ngay</div>
+                        }
+                    </div>
+                </div>
+                
+                <!-- Inventory Value -->
+                <div class="stats-card">
+                    <div class="stats-header inventory-stats">
+                        <i class="fas fa-calculator"></i>
+                        <h5 class="mb-0">Giá trị tồn kho</h5>
+                    </div>
+                    <div class="stats-body">
+                        @{
+                            var inventoryValue = Model.StockQty * Model.ImportPrice;
+                            var potentialRevenue = Model.StockQty * Model.ExportPrice;
+                        }
+                        
+                        <div class="price-display-large text-primary">
+                            @inventoryValue.ToString("N0") VNĐ
+                        </div>
+                        <div class="text-muted small mb-3">Giá trị nhập</div>
+                        
+                        <div class="d-flex justify-content-between">
+                            <span class="text-muted">Doanh thu tiềm năng:</span>
+                            <span class="fw-bold text-success">@potentialRevenue.ToString("N0") VNĐ</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Action Buttons -->
+        <div class="details-card">
+            <div class="action-buttons">
+                <a asp-action="Edit" asp-route-id="@Model.ProductID" class="btn btn-warning-details btn-details">
+                    <i class="fas fa-edit me-2"></i>Chỉnh sửa
+                </a>
+                <a asp-action="Index" class="btn btn-secondary-details btn-details">
+                    <i class="fas fa-arrow-left me-2"></i>Quay lại
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Animate cards on load
+        const cards = document.querySelectorAll('.details-card, .stats-card');
+        cards.forEach((card, index) => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            setTimeout(() => {
+                card.style.transition = 'all 0.6s ease';
+                card.style.opacity = '1';
+                card.style.transform = 'translateY(0)';
+            }, index * 100);
+        });
+        
+        // Animate info items
+        const infoItems = document.querySelectorAll('.info-item');
+        infoItems.forEach((item, index) => {
+            item.style.opacity = '0';
+            item.style.transform = 'translateX(-20px)';
+            setTimeout(() => {
+                item.style.transition = 'all 0.4s ease';
+                item.style.opacity = '1';
+                item.style.transform = 'translateX(0)';
+            }, 200 + index * 100);
+        });
+    });
+</script>

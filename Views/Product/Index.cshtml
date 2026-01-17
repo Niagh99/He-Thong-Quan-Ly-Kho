@@ -1,0 +1,471 @@
+@model IEnumerable<DoAnCoSo.Models.Product>
+
+@{
+    ViewData["Title"] = "Quản lý sản phẩm";
+}
+
+<style>
+    /* Modern Product Page Styles */
+    .product-page {
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        min-height: 100vh;
+        padding: 2rem 0;
+    }
+    
+    .page-header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        border-radius: 20px;
+        padding: 2rem;
+        margin-bottom: 2rem;
+        color: white;
+        box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+    }
+    
+    .page-title {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    
+    .page-subtitle {
+        opacity: 0.9;
+        font-size: 1.1rem;
+    }
+    
+    .modern-card {
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        border: none;
+        overflow: hidden;
+        transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+    
+    .modern-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+    
+    .card-header-modern {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 1.5rem;
+        border: none;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+    
+    .card-header-modern i {
+        font-size: 1.5rem;
+        opacity: 0.9;
+    }
+    
+    .card-header-modern h5 {
+        margin: 0;
+        font-weight: 600;
+    }
+    
+    .search-form {
+        background: white;
+        padding: 2rem;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    }
+    
+    .form-control-modern {
+        border: 2px solid #e1e5e9;
+        border-radius: 12px;
+        padding: 0.75rem 1rem;
+        font-size: 0.95rem;
+        transition: all 0.3s ease;
+    }
+    
+    .form-control-modern:focus {
+        border-color: #667eea;
+        box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+    }
+    
+    .btn-modern {
+        border-radius: 12px;
+        font-weight: 600;
+        padding: 0.75rem 1.5rem;
+        transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        border: none;
+    }
+    
+    .btn-modern:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+    
+    .btn-primary-modern {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+    }
+    
+    .btn-success-modern {
+        background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+        color: white;
+    }
+    
+    .table-modern {
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+    
+    .table-modern thead {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+    }
+    
+    .table-modern thead th {
+        border: none;
+        padding: 1rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        font-size: 0.85rem;
+    }
+    
+    .table-modern tbody tr {
+        transition: all 0.3s ease;
+        border: none;
+    }
+    
+    .table-modern tbody tr:hover {
+        background: linear-gradient(135deg, #f8f9ff 0%, #f0f2ff 100%);
+        transform: scale(1.01);
+    }
+    
+    .table-modern tbody td {
+        padding: 1rem;
+        border: none;
+        vertical-align: middle;
+    }
+    
+    .action-buttons {
+        display: flex;
+        gap: 0.5rem;
+    }
+    
+    .btn-action {
+        padding: 0.5rem 1rem;
+        border-radius: 8px;
+        font-size: 0.85rem;
+        font-weight: 500;
+        transition: all 0.3s ease;
+    }
+    
+    .stock-badge {
+        padding: 0.4rem 0.8rem;
+        border-radius: 15px;
+        font-size: 0.85rem;
+        font-weight: 600;
+    }
+    
+    .stock-high {
+        background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+        color: #155724;
+    }
+    
+    .stock-medium {
+        background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+        color: #856404;
+    }
+    
+    .stock-low {
+        background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+        color: #721c24;
+    }
+    
+    .price-display {
+        font-weight: 600;
+        color: #2d3436;
+    }
+    
+    .customer-card {
+        background: white;
+        border-radius: 15px;
+        padding: 1.5rem;
+        margin-bottom: 1rem;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        transition: all 0.3s ease;
+    }
+    
+    .customer-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    }
+    
+    .floating-add-btn {
+        position: fixed;
+        bottom: 2rem;
+        right: 2rem;
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+        border: none;
+        color: white;
+        font-size: 1.5rem;
+        transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        z-index: 1000;
+    }
+    
+    .floating-add-btn:hover {
+        transform: scale(1.1) rotate(90deg);
+        box-shadow: 0 12px 35px rgba(102, 126, 234, 0.6);
+    }
+    
+    .alert-modern {
+        border-radius: 15px;
+        border: none;
+        padding: 1rem 1.5rem;
+        margin-top: 1rem;
+    }
+</style>
+
+<div class="product-page">
+    <div class="container-fluid">
+        @if (User.IsInRole("Customer"))
+        {
+            <!-- Modern Customer Interface -->
+            <div class="page-header">
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <h1 class="page-title">
+                            <i class="fas fa-shopping-bag me-3"></i>
+                            Danh sách sản phẩm
+                        </h1>
+                        <p class="page-subtitle mb-0">Khám phá và đặt hàng các sản phẩm chất lượng</p>
+                    </div>
+                    <div class="col-lg-4 text-end">
+                        <div class="stats-mini">
+                            <span class="badge bg-light text-primary fs-6 px-3 py-2">
+                                <i class="fas fa-cubes me-2"></i>
+                                @Model.Count() sản phẩm
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                @foreach (var item in Model)
+                {
+                    <div class="col-xl-4 col-lg-6 col-md-6 mb-4">
+                        <div class="customer-card">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h5 class="fw-bold text-primary mb-0">@item.Name</h5>
+                                @{
+                                    var stockClass = item.StockQty > 50 ? "stock-high" : item.StockQty > 10 ? "stock-medium" : "stock-low";
+                                }
+                                <span class="stock-badge @stockClass">
+                                    @item.StockQty còn lại
+                                </span>
+                            </div>
+                            
+                            <div class="price-section mb-3">
+                                <div class="price-display fs-4 text-success">
+                                    @item.ExportPrice.ToString("N0") VNĐ
+                                </div>
+                            </div>
+                            
+                            <form asp-controller="ImportRequest" asp-action="Create" method="get">
+                                <input type="hidden" name="productId" value="@item.ProductID" />
+                                <div class="row g-2 align-items-end">
+                                    <div class="col-6">
+                                        <label class="form-label small text-muted">Số lượng</label>
+                                        <input type="number" name="quantity" min="1" max="@item.StockQty" value="1" 
+                                               class="form-control form-control-modern" />
+                                    </div>
+                                    <div class="col-6">
+                                        <button type="submit" class="btn btn-success-modern btn-modern w-100">
+                                            <i class="fas fa-cart-plus me-2"></i>Đặt hàng
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+        else
+        {
+            <!-- Modern Admin Interface -->
+            <div class="page-header">
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <h1 class="page-title">
+                            <i class="fas fa-boxes me-3"></i>
+                            Quản lý sản phẩm
+                        </h1>
+                        <p class="page-subtitle mb-0">Quản lý toàn bộ kho hàng và sản phẩm của bạn</p>
+                    </div>
+                    <div class="col-lg-4 text-end">
+                        <a asp-action="Create" class="btn btn-light btn-modern">
+                            <i class="fas fa-plus me-2"></i>Thêm sản phẩm
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Enhanced Search Card -->
+            <div class="modern-card mb-4">
+                <div class="card-header-modern">
+                    <i class="fas fa-search"></i>
+                    <h5>Tìm kiếm sản phẩm</h5>
+                </div>
+                <div class="card-body p-0">
+                    <div class="search-form">
+                        <form asp-action="Index" method="get">
+                            <div class="row g-3 align-items-end">
+                                <div class="col-lg-3 col-md-6">
+                                    <label class="form-label fw-semibold">Tìm theo</label>
+                                    <select name="searchType" class="form-select form-control-modern">
+                                        <option value="Name" selected="@(ViewData["SearchType"]?.ToString() == "Name")">Tên sản phẩm</option>
+                                        <option value="ProductID" selected="@(ViewData["SearchType"]?.ToString() == "ProductID")">Mã sản phẩm</option>
+                                        <option value="CategoryID" selected="@(ViewData["SearchType"]?.ToString() == "CategoryID")">Mã danh mục</option>
+                                    </select>
+                                </div>
+                                <div class="col-lg-7 col-md-6">
+                                    <label class="form-label fw-semibold">Từ khóa</label>
+                                    <input type="text" name="searchString" value="@ViewData["CurrentFilter"]" 
+                                           class="form-control form-control-modern" placeholder="Nhập từ khóa tìm kiếm..." />
+                                </div>
+                                <div class="col-lg-2 col-md-12">
+                                    <button type="submit" class="btn btn-primary-modern btn-modern w-100">
+                                        <i class="fas fa-search me-2"></i>Tìm kiếm
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Enhanced Product Table -->
+            <div class="modern-card">
+                <div class="card-header-modern">
+                    <i class="fas fa-table"></i>
+                    <h5>Danh sách sản phẩm (@Model.Count() sản phẩm)</h5>
+                </div>
+                <div class="card-body p-0">
+                    <div class="table-responsive">
+                        <table class="table table-modern mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Mã SP</th>
+                                    <th>Tên sản phẩm</th>
+                                    <th>Mô tả</th>
+                                    <th>Đơn vị</th>
+                                    <th>Giá nhập</th>
+                                    <th>Giá bán</th>
+                                    <th>Tồn kho</th>
+                                    <th>Danh mục</th>
+                                    <th class="text-center">Thao tác</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model)
+                                {
+                                    <tr>
+                                        <td>
+                                            <span class="badge bg-light text-primary">#@item.ProductID</span>
+                                        </td>
+                                        <td>
+                                            <div class="fw-semibold text-dark">@item.Name</div>
+                                        </td>
+                                        <td>
+                                            <span class="text-muted">@(item.Description?.Length > 50 ? item.Description.Substring(0, 50) + "..." : item.Description)</span>
+                                        </td>
+                                        <td>@item.Unit</td>
+                                        <td>
+                                            <span class="price-display text-info">@item.ImportPrice.ToString("N0")</span>
+                                        </td>
+                                        <td>
+                                            <span class="price-display text-success">@item.ExportPrice.ToString("N0")</span>
+                                        </td>
+                                        <td>
+                                            @{
+                                                var stockClass = item.StockQty > 50 ? "stock-high" : item.StockQty > 10 ? "stock-medium" : "stock-low";
+                                            }
+                                            <span class="stock-badge @stockClass">@item.StockQty</span>
+                                        </td>
+                                        <td>
+                                            <span class="badge bg-secondary">@item.Category?.CategoryName</span>
+                                        </td>
+                                        <td>
+                                            <div class="action-buttons justify-content-center">
+                                                <a asp-action="Edit" asp-route-id="@item.ProductID" 
+                                                   class="btn btn-warning btn-action" title="Chỉnh sửa">
+                                                    <i class="fas fa-edit"></i>
+                                                </a>
+                                                <a asp-action="Details" asp-route-id="@item.ProductID" 
+                                                   class="btn btn-info btn-action" title="Chi tiết">
+                                                    <i class="fas fa-eye"></i>
+                                                </a>
+                                                <a asp-action="Delete" asp-route-id="@item.ProductID" 
+                                                   class="btn btn-danger btn-action" title="Xóa">
+                                                    <i class="fas fa-trash"></i>
+                                                </a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Floating Add Button -->
+            <a asp-action="Create" class="floating-add-btn" title="Thêm sản phẩm mới">
+                <i class="fas fa-plus"></i>
+            </a>
+        }
+
+        @if (TempData["Message"] != null)
+        {
+            <div class="alert alert-success alert-modern">
+                <i class="fas fa-check-circle me-2"></i>
+                @TempData["Message"]
+            </div>
+        }
+    </div>
+</div>
+
+<script>
+    // Add some interactive effects
+    document.addEventListener('DOMContentLoaded', function() {
+        // Animate cards on page load
+        const cards = document.querySelectorAll('.customer-card, .modern-card');
+        cards.forEach((card, index) => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            setTimeout(() => {
+                card.style.transition = 'all 0.6s ease';
+                card.style.opacity = '1';
+                card.style.transform = 'translateY(0)';
+            }, index * 100);
+        });
+
+        // Add hover effects to table rows
+        const tableRows = document.querySelectorAll('.table-modern tbody tr');
+        tableRows.forEach(row => {
+            row.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.02)';
+                this.style.zIndex = '10';
+            });
+            row.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1)';
+                this.style.zIndex = '1';
+            });
+        });
+    });
+</script>

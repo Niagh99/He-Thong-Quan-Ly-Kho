@@ -1,0 +1,95 @@
+﻿@model DoAnCoSo.Models.ImportReceipt
+
+@{
+    ViewData["Title"] = "Xóa Phiếu Nhập Kho";
+    decimal totalAmount = 0;
+    if (Model.ImportDetails != null && Model.ImportDetails.Any())
+    {
+        totalAmount = Model.ImportDetails.Sum(d => d.Quantity * d.Price);
+    }
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h1>Xóa Phiếu Nhập Kho</h1>
+    <a asp-action="Index" class="btn btn-secondary">
+        <i class="fas fa-arrow-left"></i> Quay lại danh sách
+    </a>
+</div>
+
+<div class="alert alert-danger">
+    <h4><i class="fas fa-exclamation-triangle"></i> Cảnh báo!</h4>
+    <p>Việc xóa phiếu nhập kho này sẽ loại bỏ các sản phẩm liên quan khỏi kho. Số lượng tồn kho sẽ được điều chỉnh tương ứng.</p>
+</div>
+
+<div class="card mb-4 border-danger">
+    <div class="card-header bg-danger text-white">
+        <i class="fas fa-trash"></i> Xác Nhận Xóa
+    </div>
+    <div class="card-body">
+        <h5>Bạn có chắc chắn muốn xóa Phiếu Nhập Kho #@Model.ReceiptID không?</h5>
+
+        <div class="row mt-4">
+            <div class="col-md-6">
+                <dl class="row">
+                    <dt class="col-sm-4">Mã phiếu:</dt>
+                    <dd class="col-sm-8">@Model.ReceiptID</dd>
+
+                    <dt class="col-sm-4">Ngày nhập:</dt>
+                    <dd class="col-sm-8">@Model.Date.ToString("dd-MMM-yyyy")</dd>
+
+                    <dt class="col-sm-4">Nhà cung cấp:</dt>
+                    <dd class="col-sm-8">@Model.Supplier?.Name</dd>
+                </dl>
+            </div>
+            <div class="col-md-6">
+                <dl class="row">
+                    <dt class="col-sm-4">Số mặt hàng:</dt>
+                    <dd class="col-sm-8">@(Model.ImportDetails?.Count ?? 0)</dd>
+
+                    <dt class="col-sm-4">Tổng giá trị:</dt>
+                    <dd class="col-sm-8">
+                        <span class="badge bg-danger">@totalAmount.ToString("C")</span>
+                    </dd>
+                </dl>
+            </div>
+        </div>
+
+        <div class="table-responsive mt-4">
+            <table class="table table-sm table-bordered">
+                <thead class="table-light">
+                    <tr>
+                        <th>Sản phẩm</th>
+                        <th>Số lượng</th>
+                        <th>Đơn giá</th>
+                        <th>Tác động tồn kho</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model.ImportDetails != null)
+                    {
+                        foreach (var item in Model.ImportDetails)
+                        {
+                            <tr>
+                                <td>@item.Product?.Name</td>
+                                <td>@item.Quantity</td>
+                                <td>@item.Price.ToString("C")</td>
+                                <td>
+                                    <span class="text-danger">
+                                        <i class="fas fa-minus"></i> @item.Quantity @item.Product?.Unit
+                                    </span>
+                                </td>
+                            </tr>
+                        }
+                    }
+                </tbody>
+            </table>
+        </div>
+
+        <form asp-action="Delete" class="mt-4 text-center">
+            <input type="hidden" asp-for="ReceiptID" />
+            <button type="submit" class="btn btn-danger btn-lg">
+                <i class="fas fa-trash"></i> Xóa Phiếu Nhập Kho
+            </button>
+        </form>
+    </div>
+</div>

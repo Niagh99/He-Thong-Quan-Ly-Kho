@@ -1,0 +1,109 @@
+﻿@model DoAnCoSo.Models.Customer
+
+@{
+    ViewData["Title"] = "Chi Tiết Khách Hàng";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h1>Chi Tiết Khách Hàng</h1>
+    <div>
+        <a asp-action="Edit" asp-route-id="@Model.CustomerID" class="btn btn-warning">
+            <i class="fas fa-edit"></i> Chỉnh sửa
+        </a>
+        <a asp-action="Index" class="btn btn-secondary">
+            <i class="fas fa-arrow-left"></i> Quay lại danh sách
+        </a>
+    </div>
+</div>
+
+<div class="card mb-4">
+    <div class="card-header bg-primary text-white">
+        <i class="fas fa-user"></i> Thông Tin Khách Hàng
+    </div>
+    <div class="card-body">
+        <div class="row">
+            <div class="col-md-6">
+                <dl class="row">
+                    <dt class="col-sm-4">ID:</dt>
+                    <dd class="col-sm-8">@Model.CustomerID</dd>
+
+                    <dt class="col-sm-4">Tên:</dt>
+                    <dd class="col-sm-8">@Model.Name</dd>
+
+                    <dt class="col-sm-4">Địa chỉ:</dt>
+                    <dd class="col-sm-8">@(string.IsNullOrEmpty(Model.Address) ? "Không có thông tin" : Model.Address)</dd>
+                </dl>
+            </div>
+            <div class="col-md-6">
+                <dl class="row">
+                    <dt class="col-sm-4">Số điện thoại:</dt>
+                    <dd class="col-sm-8">@(string.IsNullOrEmpty(Model.Phone) ? "Không có thông tin" : Model.Phone)</dd>
+
+                    <dt class="col-sm-4">Email:</dt>
+                    <dd class="col-sm-8">@(string.IsNullOrEmpty(Model.Email) ? "Không có thông tin" : Model.Email)</dd>
+
+                    <dt class="col-sm-4">Số lượng phiếu xuất:</dt>
+                    <dd class="col-sm-8">
+                        <span class="badge bg-danger">@(Model.ExportReceipts?.Count ?? 0)</span>
+                    </dd>
+                </dl>
+            </div>
+        </div>
+    </div>
+</div>
+
+@if (Model.ExportReceipts != null && Model.ExportReceipts.Any())
+{
+    <div class="card">
+        <div class="card-header bg-danger text-white">
+            <i class="fas fa-file-export"></i> Lịch Sử Xuất Hàng
+        </div>
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-striped table-hover">
+                    <thead>
+                        <tr>
+                            <th>Mã Phiếu</th>
+                            <th>Ngày</th>
+                            <th>Sản phẩm</th>
+                            <th>Tổng cộng</th>
+                            <th>Thao tác</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var receipt in Model.ExportReceipts)
+                        {
+                            <tr>
+                                <td>@receipt.ReceiptID</td>
+                                <td>@receipt.Date.ToString("dd-MMM-yyyy")</td>
+                                <td>@(receipt.ExportDetails?.Count ?? 0) mặt hàng</td>
+                                <td>
+                                    @if (receipt.ExportDetails != null && receipt.ExportDetails.Any())
+                                    {
+                                        var total = receipt.ExportDetails.Sum(d => d.Price * d.Quantity);
+                                        <span class="badge bg-danger">@total.ToString("C")</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-secondary">Không có dữ liệu</span>
+                                    }
+                                </td>
+                                <td>
+                                    <a asp-controller="ExportReceipt" asp-action="Details" asp-route-id="@receipt.ReceiptID" class="btn btn-info btn-sm">
+                                        <i class="fas fa-info-circle"></i> Xem Phiếu Xuất
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+}
+else
+{
+    <div class="alert alert-info">
+        <i class="fas fa-info-circle"></i> Khách hàng này chưa có phiếu xuất hàng nào.
+    </div>
+}

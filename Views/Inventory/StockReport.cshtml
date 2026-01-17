@@ -1,0 +1,218 @@
+@model DoAnCoSo.Controllers.InventoryStockReportViewModel
+
+@{
+    ViewData["Title"] = "Stock Report";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h1>Stock Report</h1>
+    <div>
+        <a asp-action="Index" class="btn btn-secondary">
+            <i class="fas fa-arrow-left"></i> Back to Inventory
+        </a>
+        <a asp-action="TransactionReport" class="btn btn-success">
+            <i class="fas fa-exchange-alt"></i> Transaction Report
+        </a>
+        <a href="javascript:window.print();" class="btn btn-outline-dark">
+            <i class="fas fa-print"></i> Print Report
+        </a>
+    </div>
+</div>
+
+<div class="row mb-4">
+    <div class="col-md-3">
+        <div class="card bg-primary text-white h-100">
+            <div class="card-body text-center">
+                <h6 class="card-title">Total Products</h6>
+                <h2 class="display-4">@Model.TotalProducts</h2>
+                <p class="card-text">Across @Model.TotalCategories categories</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card bg-success text-white h-100">
+            <div class="card-body text-center">
+                <h6 class="card-title">Total Inventory Value</h6>
+                <h2 class="display-4">@Model.TotalValue.ToString("C0")</h2>
+                <p class="card-text">Based on import prices</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card bg-danger text-white h-100">
+            <div class="card-body text-center">
+                <h6 class="card-title">Out of Stock</h6>
+                <h2 class="display-4">@Model.OutOfStockCount</h2>
+                <p class="card-text">Products requiring restock</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card bg-warning text-dark h-100">
+            <div class="card-body text-center">
+                <h6 class="card-title">Low Stock</h6>
+                <h2 class="display-4">@Model.LowStockCount</h2>
+                <p class="card-text">Products with 10 or fewer units</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mb-4">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <i class="fas fa-arrow-up"></i> Most Stocked Products
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-sm table-striped">
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Category</th>
+                                <th>Stock</th>
+                                <th>Value</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var product in Model.MostStockedProducts)
+                            {
+                                <tr>
+                                    <td>
+                                        <a asp-action="ProductHistory" asp-route-id="@product.ProductID">
+                                            @product.Name
+                                        </a>
+                                    </td>
+                                    <td>@product.Category?.CategoryName</td>
+                                    <td>
+                                        <span class="badge bg-success">@product.StockQty @product.Unit</span>
+                                    </td>
+                                    <td>@((product.StockQty * product.ImportPrice).ToString("C"))</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header bg-danger text-white">
+                <i class="fas fa-arrow-down"></i> Least Stocked Products
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-sm table-striped">
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Category</th>
+                                <th>Stock</th>
+                                <th>Value</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var product in Model.LeastStockedProducts)
+                            {
+                                <tr>
+                                    <td>
+                                        <a asp-action="ProductHistory" asp-route-id="@product.ProductID">
+                                            @product.Name
+                                        </a>
+                                    </td>
+                                    <td>@product.Category?.CategoryName</td>
+                                    <td>
+                                        @if (product.StockQty <= 10)
+                                        {
+                                            <span class="badge bg-warning text-dark">@product.StockQty @product.Unit</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-secondary">@product.StockQty @product.Unit</span>
+                                        }
+                                    </td>
+                                    <td>@((product.StockQty * product.ImportPrice).ToString("C"))</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header bg-info text-white">
+        <i class="fas fa-folder"></i> Category Summary
+    </div>
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>Products</th>
+                        <th>Total Items</th>
+                        <th>Total Value</th>
+                        <th>Out of Stock</th>
+                        <th>Low Stock</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var category in Model.CategorySummaries.OrderByDescending(c => c.TotalValue))
+                    {
+                        <tr>
+                            <td>
+                                <a asp-controller="Category" asp-action="Details" asp-route-id="@category.Category.CategoryID">
+                                    @category.Category.CategoryName
+                                </a>
+                            </td>
+                            <td>@category.ProductCount</td>
+                            <td>@category.TotalStock</td>
+                            <td>@category.TotalValue.ToString("C")</td>
+                            <td>
+                                @{
+                                    var outOfStockCount = category.Category.Products?.Count(p => p.StockQty == 0) ?? 0;
+                                }
+                                @if (outOfStockCount > 0)
+                                {
+                                    <span class="badge bg-danger">@outOfStockCount</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-success">0</span>
+                                }
+                            </td>
+                            <td>
+                                @{
+                                    var lowStockCount = category.Category.Products?.Count(p => p.StockQty > 0 && p.StockQty <= 10) ?? 0;
+                                }
+                                @if (lowStockCount > 0)
+                                {
+                                    <span class="badge bg-warning text-dark">@lowStockCount</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-success">0</span>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+                <tfoot>
+                    <tr class="table-dark">
+                        <th>Total</th>
+                        <th>@Model.TotalProducts</th>
+                        <th>@Model.CategorySummaries.Sum(c => c.TotalStock)</th>
+                        <th>@Model.TotalValue.ToString("C")</th>
+                        <th>@Model.OutOfStockCount</th>
+                        <th>@Model.LowStockCount</th>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </div>
+</div> 

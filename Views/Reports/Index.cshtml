@@ -1,0 +1,447 @@
+@model DoAnCoSo.Models.ViewModels.ReportsDashboardViewModel
+
+@{
+    ViewData["Title"] = "Báo cáo & Thống kê";
+}
+
+<style>
+    .reports-header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 2rem 0;
+        margin: -1.5rem -1.5rem 2rem -1.5rem;
+        border-radius: 0 0 20px 20px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .reports-header::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="chart-pattern" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="20" height="20" fill="none"/><circle cx="10" cy="10" r="1" fill="white" opacity="0.1"/><rect x="5" y="15" width="2" height="3" fill="white" opacity="0.1"/><rect x="8" y="12" width="2" height="6" fill="white" opacity="0.1"/><rect x="11" y="14" width="2" height="4" fill="white" opacity="0.1"/><rect x="14" y="10" width="2" height="8" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23chart-pattern)"/></svg>');
+        opacity: 0.3;
+    }
+
+    .reports-header .container {
+        position: relative;
+        z-index: 1;
+    }
+
+    .report-card {
+        border: none;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+        overflow: hidden;
+        height: 100%;
+        position: relative;
+    }
+
+    .report-card:hover {
+        transform: translateY(-10px) scale(1.02);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    }
+
+    .report-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+        transition: left 0.6s;
+    }
+
+    .report-card:hover::before {
+        left: 100%;
+    }
+
+    .report-card .card-header {
+        border: none;
+        padding: 1.5rem 2rem;
+        position: relative;
+        z-index: 2;
+    }
+
+    .inventory-card .card-header {
+        background: linear-gradient(135deg, #4299e1 0%, #3182ce 100%);
+    }
+
+    .transactions-card .card-header {
+        background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+    }
+
+    .fastselling-card .card-header {
+        background: linear-gradient(135deg, #ed8936 0%, #dd6b20 100%);
+    }
+
+    .lowstock-card .card-header {
+        background: linear-gradient(135deg, #f56565 0%, #e53e3e 100%);
+    }
+
+    .report-card .card-body {
+        padding: 2rem;
+        background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+        position: relative;
+        z-index: 2;
+    }
+
+    .report-card .card-footer {
+        background: white;
+        border: none;
+        padding: 1.5rem 2rem;
+        position: relative;
+        z-index: 2;
+    }
+
+    .report-icon {
+        font-size: 3rem;
+        opacity: 0.1;
+        position: absolute;
+        top: 1rem;
+        right: 1.5rem;
+        z-index: 1;
+    }
+
+    .feature-list {
+        list-style: none;
+        padding: 0;
+        margin: 1rem 0;
+    }
+
+    .feature-list li {
+        padding: 0.5rem 0;
+        position: relative;
+        padding-left: 2rem;
+        color: #4a5568;
+        font-size: 0.95rem;
+    }
+
+    .feature-list li::before {
+        content: '✓';
+        position: absolute;
+        left: 0;
+        top: 0.5rem;
+        color: #48bb78;
+        font-weight: bold;
+        font-size: 1.1rem;
+    }
+
+    .report-btn {
+        background: linear-gradient(45deg, #667eea, #764ba2);
+        border: none;
+        border-radius: 12px;
+        color: white;
+        font-weight: 600;
+        padding: 0.75rem 1.5rem;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .report-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+        color: white;
+    }
+
+    .inventory-card .report-btn {
+        background: linear-gradient(45deg, #4299e1, #3182ce);
+    }
+
+    .transactions-card .report-btn {
+        background: linear-gradient(45deg, #48bb78, #38a169);
+    }
+
+    .fastselling-card .report-btn {
+        background: linear-gradient(45deg, #ed8936, #dd6b20);
+    }
+
+    .lowstock-card .report-btn {
+        background: linear-gradient(45deg, #f56565, #e53e3e);
+    }
+
+    .stockout-card .report-btn {
+        background: linear-gradient(45deg, #7928ca, #ff0080);
+    }
+
+    .inventory-card .report-btn:hover {
+        box-shadow: 0 8px 25px rgba(66, 153, 225, 0.4);
+    }
+
+    .transactions-card .report-btn:hover {
+        box-shadow: 0 8px 25px rgba(72, 187, 120, 0.4);
+    }
+
+    .fastselling-card .report-btn:hover {
+        box-shadow: 0 8px 25px rgba(237, 137, 54, 0.4);
+    }
+
+    .lowstock-card .report-btn:hover {
+        box-shadow: 0 8px 25px rgba(245, 101, 101, 0.4);
+    }
+
+    .stockout-card .report-btn:hover {
+        box-shadow: 0 8px 25px rgba(121, 40, 202, 0.4);
+    }
+
+    .stats-overview {
+        background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+        border-radius: 20px;
+        padding: 2rem;
+        margin-bottom: 2rem;
+        border: 1px solid #e2e8f0;
+    }
+
+    .stat-item {
+        text-align: center;
+        padding: 1rem;
+    }
+
+    .stat-number {
+        font-size: 2rem;
+        font-weight: 700;
+        color: #2d3748;
+        margin-bottom: 0.5rem;
+    }
+
+    .stat-label {
+        color: #718096;
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    @@keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .report-card {
+        animation: fadeInUp 0.6s ease forwards;
+    }
+
+    .report-card:nth-child(1) { animation-delay: 0.1s; }
+    .report-card:nth-child(2) { animation-delay: 0.2s; }
+    .report-card:nth-child(3) { animation-delay: 0.3s; }
+    .report-card:nth-child(4) { animation-delay: 0.4s; }
+
+    @@media (max-width: 768px) {
+        .reports-header {
+            padding: 1.5rem 0;
+            margin: -1rem -1rem 1.5rem -1rem;
+        }
+        
+        .report-card {
+            margin-bottom: 1.5rem;
+        }
+        
+        .report-card .card-body {
+            padding: 1.5rem;
+        }
+    }
+</style>
+
+<div class="reports-header">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center">
+            <div>
+                <h1 class="mb-2"><i class="fas fa-chart-bar me-3"></i>Báo cáo & Thống kê</h1>
+                <p class="mb-0 opacity-75">Phân tích dữ liệu kinh doanh và quản lý kho hàng</p>
+            </div>
+            <div class="d-none d-md-block">
+                <i class="fas fa-analytics" style="font-size: 4rem; opacity: 0.2;"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="stats-overview">
+    <div class="row">
+        <div class="col-md-3">
+            <div class="stat-item">
+                <div class="stat-number text-primary">@Model.TotalReportTypes</div>
+                <div class="stat-label">Loại báo cáo</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6 mb-4">
+        <div class="report-card inventory-card">
+            <div class="card-header text-white">
+                <h5 class="mb-0"><i class="fas fa-boxes me-2"></i>Báo cáo tồn kho</h5>
+                <i class="fas fa-boxes report-icon"></i>
+            </div>
+            <div class="card-body">
+                <p class="mb-3">Xem mức tồn kho hiện tại cho tất cả sản phẩm. Phân tích tổng số lượng nhập và xuất, tính toán mức tồn kho hiện tại một cách chính xác.</p>
+                <ul class="feature-list">
+                    <li>Xem mức tồn kho hiện tại của tất cả sản phẩm</li>
+                    <li>Lọc theo danh mục sản phẩm</li>
+                    <li>Chỉ hiển thị các sản phẩm có tồn kho thấp</li>
+                    <li>Tính toán giá trị tồn kho tổng thể</li>
+                </ul>
+            </div>
+            <div class="card-footer">
+                <a asp-action="Inventory" class="report-btn">
+                    <i class="fas fa-arrow-right"></i>
+                    Xem báo cáo tồn kho
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-6 mb-4">
+        <div class="report-card transactions-card">
+            <div class="card-header text-white">
+                <h5 class="mb-0"><i class="fas fa-exchange-alt me-2"></i>Báo cáo giao dịch</h5>
+                <i class="fas fa-exchange-alt report-icon"></i>
+            </div>
+            <div class="card-body">
+                <p class="mb-3">Theo dõi tất cả các biến động tồn kho trong khoảng thời gian cụ thể. Xem thông tin chi tiết về các giao dịch nhập và xuất kho.</p>
+                <ul class="feature-list">
+                    <li>Xem tất cả các giao dịch nhập/xuất kho</li>
+                    <li>Lọc theo khoảng thời gian linh hoạt</li>
+                    <li>Lọc theo sản phẩm cụ thể</li>
+                    <li>Xem chi tiết đối tác (nhà cung cấp/khách hàng)</li>
+                </ul>
+            </div>
+            <div class="card-footer">
+                <a asp-action="Transactions" class="report-btn">
+                    <i class="fas fa-arrow-right"></i>
+                    Xem báo cáo giao dịch
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-6 mb-4">
+        <div class="report-card fastselling-card">
+            <div class="card-header text-white">
+                <h5 class="mb-0"><i class="fas fa-chart-line me-2"></i>Sản phẩm bán chạy</h5>
+                <i class="fas fa-chart-line report-icon"></i>
+            </div>
+            <div class="card-body">
+                <p class="mb-3">Xác định các sản phẩm bán chạy nhất trong khoảng thời gian cụ thể. Phân tích xu hướng và sở thích của khách hàng.</p>
+                <ul class="feature-list">
+                    <li>Xem các sản phẩm bán chạy nhất</li>
+                    <li>Lọc theo khoảng thời gian tùy chỉnh</li>
+                    <li>Lọc theo danh mục sản phẩm</li>
+                    <li>Điều chỉnh số lượng hiển thị (top 5, 10, 20...)</li>
+                </ul>
+            </div>
+            <div class="card-footer">
+                <a asp-action="FastSelling" class="report-btn">
+                    <i class="fas fa-arrow-right"></i>
+                    Xem sản phẩm bán chạy
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-6 mb-4">
+        <div class="report-card lowstock-card">
+            <div class="card-header text-white">
+                <h5 class="mb-0"><i class="fas fa-exclamation-triangle me-2"></i>Cảnh báo tồn kho thấp</h5>
+                <i class="fas fa-exclamation-triangle report-icon"></i>
+            </div>
+            <div class="card-body">
+                <p class="mb-3">Theo dõi các sản phẩm có mức tồn kho thấp. Nhanh chóng xác định những sản phẩm cần được đặt hàng lại để tránh thiếu hụt.</p>
+                <ul class="feature-list">
+                    <li>Xem các sản phẩm có tồn kho thấp</li>
+                    <li>Tùy chỉnh ngưỡng cảnh báo tồn kho</li>
+                    <li>Lọc theo danh mục sản phẩm</li>
+                    <li>Ước tính giá trị cần nhập lại hàng</li>
+                </ul>
+            </div>
+            <div class="card-footer">
+                <a asp-action="LowStock" class="report-btn">
+                    <i class="fas fa-arrow-right"></i>
+                    Xem cảnh báo tồn kho
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 mb-4">
+        <div class="report-card stockout-card">
+            <div class="card-header text-white">
+                <h5 class="mb-0"><i class="fas fa-ban me-2"></i>Báo cáo Stockout</h5>
+                <i class="fas fa-ban report-icon"></i>
+            </div>
+            <div class="card-body">
+                <p class="mb-3">Theo dõi tần suất sản phẩm rơi vào tình trạng hết hàng và phân tích tác động đến doanh số.</p>
+                <ul class="feature-list">
+                    <li>Xem tổng số lần stockout và tỷ lệ Stockout%</li>
+                    <li>Xác định sản phẩm bị hết hàng nhiều nhất</li>
+                    <li>Thời điểm hết hàng gần nhất của từng sản phẩm</li>
+                    <li>Đánh giá tồn hiện tại để ưu tiên nhập hàng</li>
+                </ul>
+            </div>
+            <div class="card-footer">
+                <a asp-action="Stockout" class="report-btn">
+                    <i class="fas fa-arrow-right"></i>
+                    Xem báo cáo Stockout
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Add hover effects to report cards
+        const reportCards = document.querySelectorAll('.report-card');
+        
+        reportCards.forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-10px) scale(1.02)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+        
+        // Add click animation to buttons
+        const reportBtns = document.querySelectorAll('.report-btn');
+        
+        reportBtns.forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                // Create ripple effect
+                const ripple = document.createElement('span');
+                const rect = this.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                const x = e.clientX - rect.left - size / 2;
+                const y = e.clientY - rect.top - size / 2;
+                
+                ripple.style.width = ripple.style.height = size + 'px';
+                ripple.style.left = x + 'px';
+                ripple.style.top = y + 'px';
+                ripple.classList.add('ripple');
+                
+                this.appendChild(ripple);
+                
+                setTimeout(() => {
+                    ripple.remove();
+                }, 600);
+            });
+        });
+    });
+</script>

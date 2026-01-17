@@ -1,0 +1,449 @@
+﻿@model IEnumerable<DoAnCoSo.Models.ImportRequest>
+
+@{
+    ViewData["Title"] = "Yêu cầu nhập hàng";
+}
+
+<style>
+    .request-header {
+        background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+        color: white;
+        padding: 2rem 0;
+        margin: -1.5rem -1.5rem 2rem -1.5rem;
+        border-radius: 0 0 20px 20px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .request-header::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="white" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="white" opacity="0.1"/><circle cx="50" cy="10" r="0.5" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+        opacity: 0.3;
+    }
+
+    .request-header .container {
+        position: relative;
+        z-index: 1;
+    }
+
+    .request-card {
+        border: none;
+        border-radius: 15px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        transition: all 0.3s ease;
+        margin-bottom: 2rem;
+        overflow: hidden;
+    }
+
+    .request-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    }
+
+    .request-card .card-header {
+        background: linear-gradient(45deg, #f8f9fa, #e9ecef);
+        border-bottom: 2px solid #dee2e6;
+        font-weight: 600;
+        padding: 1.25rem 1.5rem;
+    }
+
+    .request-table {
+        margin: 0;
+    }
+
+    .request-table thead th {
+        background: linear-gradient(45deg, #43e97b, #38f9d7);
+        color: white;
+        border: none;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        letter-spacing: 0.5px;
+        padding: 1rem 0.75rem;
+    }
+
+    .request-table tbody tr {
+        transition: all 0.3s ease;
+        border-bottom: 1px solid #f1f3f4;
+    }
+
+    .request-table tbody tr:hover {
+        background: linear-gradient(45deg, #f0fff4, #f0ffff);
+        transform: scale(1.01);
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .request-table tbody td {
+        padding: 1rem 0.75rem;
+        vertical-align: middle;
+        border: none;
+    }
+
+    .customer-name {
+        font-weight: 600;
+        color: #2d3748;
+    }
+
+    .product-name {
+        color: #4a5568;
+        font-weight: 500;
+    }
+
+    .quantity-badge {
+        background: linear-gradient(45deg, #4299e1, #3182ce);
+        color: white;
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .request-date {
+        color: #718096;
+        font-size: 0.9rem;
+    }
+
+    .status-badge {
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .status-pending {
+        background: linear-gradient(45deg, #ed8936, #dd6b20);
+        color: white;
+    }
+
+    .status-approved {
+        background: linear-gradient(45deg, #48bb78, #38a169);
+        color: white;
+    }
+
+    .status-rejected {
+        background: linear-gradient(45deg, #e53e3e, #c53030);
+        color: white;
+    }
+
+    .action-buttons {
+        display: flex;
+        gap: 0.5rem;
+        justify-content: center;
+    }
+
+    .action-btn {
+        padding: 0.5rem 1rem;
+        border-radius: 8px;
+        font-size: 0.85rem;
+        font-weight: 500;
+        transition: all 0.3s ease;
+        border: none;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .action-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .btn-approve {
+        background: linear-gradient(45deg, #48bb78, #38a169);
+        color: white;
+    }
+
+    .btn-reject {
+        background: linear-gradient(45deg, #e53e3e, #c53030);
+        color: white;
+    }
+
+    .no-data-message {
+        text-align: center;
+        padding: 3rem 2rem;
+        background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+        border-radius: 15px;
+        margin: 2rem 0;
+    }
+
+    .no-data-icon {
+        font-size: 3rem;
+        color: #a0aec0;
+        margin-bottom: 1rem;
+    }
+
+    @@keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .request-row {
+        animation: fadeInUp 0.6s ease forwards;
+    }
+
+    .stats-row {
+        background: linear-gradient(135deg, #f0fff4 0%, #f0ffff 100%);
+        border-radius: 12px;
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+        border: 1px solid rgba(67, 233, 123, 0.2);
+    }
+
+    .stat-item {
+        text-align: center;
+    }
+
+    .stat-number {
+        font-size: 2rem;
+        font-weight: 700;
+        color: #38a169;
+        display: block;
+    }
+
+    .stat-label {
+        color: #4a5568;
+        font-size: 0.9rem;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    @@media (max-width: 768px) {
+        .request-header {
+            padding: 1.5rem 0;
+            margin: -1rem -1rem 1.5rem -1rem;
+        }
+        
+        .action-buttons {
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+        
+        .stats-row {
+            padding: 1rem;
+        }
+        
+        .stat-number {
+            font-size: 1.5rem;
+        }
+    }
+</style>
+
+<div class="request-header">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center">
+            <div>
+                <h1 class="mb-2"><i class="fas fa-clipboard-list me-3"></i>Yêu cầu nhập hàng</h1>
+                <p class="mb-0 opacity-75">Quản lý các yêu cầu nhập hàng từ khách hàng</p>
+            </div>
+            <div class="d-none d-md-block">
+                <i class="fas fa-hand-holding-box" style="font-size: 4rem; opacity: 0.2;"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+@if (Model.Any())
+{
+    <div class="stats-row">
+        <div class="row">
+            <div class="col-md-3">
+                <div class="stat-item">
+                    <span class="stat-number">@Model.Count()</span>
+                    <span class="stat-label">Tổng yêu cầu</span>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-item">
+                    <span class="stat-number">@Model.Count(x => x.Status == "Pending")</span>
+                    <span class="stat-label">Chờ duyệt</span>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-item">
+                    <span class="stat-number">@Model.Count(x => x.Status == "Approved")</span>
+                    <span class="stat-label">Đã duyệt</span>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-item">
+                    <span class="stat-number">@Model.Count(x => x.Status == "Rejected")</span>
+                    <span class="stat-label">Đã từ chối</span>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+<div class="request-card">
+    <div class="card-header">
+        <i class="fas fa-list me-2"></i>Danh sách yêu cầu nhập hàng
+        <span class="badge bg-primary ms-2">@Model.Count() yêu cầu</span>
+    </div>
+    <div class="card-body p-0">
+        @if (Model.Any())
+        {
+            <div class="table-responsive">
+                <table class="table request-table mb-0">
+                    <thead>
+                        <tr>
+                            <th><i class="fas fa-user me-1"></i>Khách hàng</th>
+                            <th><i class="fas fa-box me-1"></i>Sản phẩm</th>
+                            <th><i class="fas fa-sort-numeric-up me-1"></i>Số lượng</th>
+                            <th><i class="fas fa-calendar me-1"></i>Ngày yêu cầu</th>
+                            <th><i class="fas fa-flag me-1"></i>Trạng thái</th>
+                            <th><i class="fas fa-cogs me-1"></i>Thao tác</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var req in Model)
+                        {
+                            <tr class="request-row">
+                                <td>
+                                    <div class="customer-name">
+                                        <i class="fas fa-user-circle me-1 text-muted"></i>
+                                        @req.Customer.Name
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="product-name">
+                                        <i class="fas fa-cube me-1 text-muted"></i>
+                                        @req.Product.Name
+                                    </div>
+                                </td>
+                                <td>
+                                    <span class="quantity-badge">
+                                        <i class="fas fa-hashtag"></i>
+                                        @req.Quantity.ToString("N0")
+                                    </span>
+                                </td>
+                                <td>
+                                    <div class="request-date">
+                                        <i class="fas fa-calendar-day me-1 text-muted"></i>
+                                        @req.RequestDate.ToString("dd/MM/yyyy")
+                                    </div>
+                                    <small class="text-muted">@req.RequestDate.ToString("dddd", new System.Globalization.CultureInfo("vi-VN"))</small>
+                                </td>
+                                <td>
+                                    @if (req.Status == "Pending")
+                                    {
+                                        <span class="status-badge status-pending">
+                                            <i class="fas fa-clock"></i>
+                                            Chờ duyệt
+                                        </span>
+                                    }
+                                    else if (req.Status == "Approved")
+                                    {
+                                        <span class="status-badge status-approved">
+                                            <i class="fas fa-check"></i>
+                                            Đã duyệt
+                                        </span>
+                                    }
+                                    else if (req.Status == "Rejected")
+                                    {
+                                        <span class="status-badge status-rejected">
+                                            <i class="fas fa-times"></i>
+                                            Đã từ chối
+                                        </span>
+                                    }
+                                    else
+                                    {
+                                        <span class="status-badge status-pending">
+                                            <i class="fas fa-question"></i>
+                                            @req.Status
+                                        </span>
+                                    }
+                                </td>
+                                <td>
+                                    @if (req.Status == "Pending")
+                                    {
+                                        <div class="action-buttons">
+                                            <form asp-action="Approve" method="post" style="display:inline">
+                                                <input type="hidden" name="id" value="@req.ImportRequestID" />
+                                                <button type="submit" class="action-btn btn-approve" onclick="return confirm('Bạn có chắc chắn muốn chấp nhận yêu cầu này?')">
+                                                    <i class="fas fa-check"></i>
+                                                    <span class="d-none d-lg-inline">Chấp nhận</span>
+                                                </button>
+                                            </form>
+                                            <form asp-action="Reject" method="post" style="display:inline">
+                                                <input type="hidden" name="id" value="@req.ImportRequestID" />
+                                                <button type="submit" class="action-btn btn-reject" onclick="return confirm('Bạn có chắc chắn muốn từ chối yêu cầu này?')">
+                                                    <i class="fas fa-times"></i>
+                                                    <span class="d-none d-lg-inline">Từ chối</span>
+                                                </button>
+                                            </form>
+                                        </div>
+                                    }
+                                    else
+                                    {
+                                        <div class="text-center text-muted">
+                                            <i class="fas fa-check-circle"></i>
+                                            <small>Đã xử lý</small>
+                                        </div>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+        else
+        {
+            <div class="no-data-message">
+                <div class="no-data-icon">
+                    <i class="fas fa-clipboard-list"></i>
+                </div>
+                <h5 class="text-muted">Không có yêu cầu nhập hàng nào</h5>
+                <p class="text-muted mb-3">Hiện tại chưa có yêu cầu nhập hàng nào từ khách hàng.</p>
+            </div>
+        }
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Animate rows on load
+        const rows = document.querySelectorAll('.request-row');
+        rows.forEach((row, index) => {
+            row.style.animationDelay = `${index * 0.1}s`;
+        });
+        
+        // Add loading state to action buttons
+        const actionForms = document.querySelectorAll('form[asp-action="Approve"], form[asp-action="Reject"]');
+        actionForms.forEach(form => {
+            form.addEventListener('submit', function() {
+                const button = form.querySelector('button[type="submit"]');
+                const originalText = button.innerHTML;
+                button.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Đang xử lý...';
+                button.disabled = true;
+                
+                // Re-enable after 3 seconds in case of error
+                setTimeout(() => {
+                    button.innerHTML = originalText;
+                    button.disabled = false;
+                }, 3000);
+            });
+        });
+    });
+</script>

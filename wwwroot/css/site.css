@@ -1,0 +1,126 @@
+html {
+  font-size: 14px;
+  position: relative;
+  min-height: 100%;
+}
+.logo{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+body {
+  margin-bottom: 60px;
+  overflow-x: hidden;
+}
+
+.footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
+
+/* Sidebar styles */
+#sidebar-wrapper {
+  min-height: 100vh;
+  width: 270px;
+  margin-left: -270px;
+  transition: margin 0.25s ease-out;
+}
+
+#sidebar-wrapper .sidebar-heading {
+  padding: 0.875rem 1.25rem;
+  font-size: 1.2rem;
+}
+
+#wrapper.sb-sidenav-toggled #sidebar-wrapper {
+  margin-left: 0;
+}
+
+#page-content-wrapper {
+  min-width: 100vw;
+  transition: margin 0.25s ease-out;
+}
+
+body:not(.sb-sidenav-toggled) #sidebar-wrapper {
+  margin-left: 0;
+}
+
+body:not(.sb-sidenav-toggled) #page-content-wrapper {
+  min-width: 0;
+  width: 100%;
+  margin-left: 270px;
+}
+
+.list-group-item.active {
+  background-color: #4e73df;
+  border-color: #4e73df;
+}
+
+/* Card styles */
+.border-left-primary, .border-left-success, 
+.border-left-warning, .border-left-info {
+  transition: transform 0.2s ease-in-out;
+}
+
+.border-left-primary:hover, .border-left-success:hover, 
+.border-left-warning:hover, .border-left-info:hover {
+  transform: translateY(-5px);
+}
+
+.card {
+  transition: all 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.text-xs {
+  font-size: 0.7rem;
+}
+
+.font-weight-bold {
+  font-weight: 700;
+}
+
+.text-uppercase {
+  text-transform: uppercase;
+}
+
+/* Media queries for responsive layout */
+@media (max-width: 768px) {
+  #sidebar-wrapper {
+    margin-left: -270px;
+  }
+  
+  body.sb-sidenav-toggled #sidebar-wrapper {
+    margin-left: 0;
+  }
+  
+  body:not(.sb-sidenav-toggled) #page-content-wrapper {
+    margin-left: 0;
+  }
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}

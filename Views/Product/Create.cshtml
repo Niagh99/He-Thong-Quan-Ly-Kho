@@ -1,0 +1,526 @@
+@model DoAnCoSo.Models.Product
+
+@{
+    ViewData["Title"] = "Tạo sản phẩm mới";
+}
+
+<style>
+    /* Modern Create Product Page Styles */
+    .create-page {
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        min-height: 100vh;
+        padding: 2rem 0;
+    }
+    
+    .page-header-create {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        border-radius: 20px;
+        padding: 2rem;
+        margin-bottom: 2rem;
+        color: white;
+        box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .page-header-create::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        right: -50%;
+        width: 100%;
+        height: 100%;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="white" opacity="0.1"><circle cx="50" cy="50" r="40"/></svg>') no-repeat;
+        background-size: 200px 200px;
+    }
+    
+    .page-title-create {
+        font-size: 2.2rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        position: relative;
+        z-index: 2;
+    }
+    
+    .page-subtitle-create {
+        opacity: 0.9;
+        font-size: 1rem;
+        position: relative;
+        z-index: 2;
+    }
+    
+    .create-card {
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        border: none;
+        overflow: hidden;
+        margin-bottom: 2rem;
+    }
+    
+    .create-card-header {
+        background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+        color: white;
+        padding: 1.5rem 2rem;
+        border: none;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+    
+    .create-card-header i {
+        font-size: 1.5rem;
+        opacity: 0.9;
+    }
+    
+    .create-card-header h4 {
+        margin: 0;
+        font-weight: 600;
+    }
+    
+    .create-form {
+        padding: 2.5rem;
+    }
+    
+    .form-group-modern {
+        margin-bottom: 1.5rem;
+    }
+    
+    .form-label-modern {
+        font-weight: 600;
+        color: #2d3436;
+        margin-bottom: 0.5rem;
+        font-size: 0.95rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    .form-label-modern i {
+        color: #667eea;
+        font-size: 0.9rem;
+    }
+    
+    .form-control-create {
+        border: 2px solid #e1e5e9;
+        border-radius: 12px;
+        padding: 0.8rem 1rem;
+        font-size: 0.95rem;
+        transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        background: #fff;
+    }
+    
+    .form-control-create:focus {
+        border-color: #667eea;
+        box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+        transform: translateY(-2px);
+    }
+    
+    .form-control-create:hover {
+        border-color: #a29bfe;
+    }
+    
+    .form-select-create {
+        border: 2px solid #e1e5e9;
+        border-radius: 12px;
+        padding: 0.8rem 1rem;
+        font-size: 0.95rem;
+        transition: all 0.3s ease;
+        background: white;
+    }
+    
+    .form-select-create:focus {
+        border-color: #667eea;
+        box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+    }
+    
+    .price-input-group {
+        position: relative;
+    }
+    
+    .price-input-group::before {
+        content: '₫';
+        position: absolute;
+        right: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #636e72;
+        font-weight: 600;
+        z-index: 5;
+    }
+    
+    .btn-create-modern {
+        border-radius: 12px;
+        font-weight: 600;
+        padding: 0.8rem 2rem;
+        font-size: 1rem;
+        transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        border: none;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .btn-create-modern::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+        transition: left 0.5s;
+    }
+    
+    .btn-create-modern:hover::before {
+        left: 100%;
+    }
+    
+    .btn-create-modern:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    
+    .btn-primary-create {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+    }
+    
+    .btn-secondary-create {
+        background: linear-gradient(135deg, #95a5a6 0%, #bdc3c7 100%);
+        color: white;
+    }
+    
+    .action-buttons {
+        display: flex;
+        gap: 1rem;
+        padding-top: 1rem;
+        border-top: 2px solid #f1f3f4;
+        margin-top: 2rem;
+    }
+    
+    .form-section {
+        background: #f8f9ff;
+        border-radius: 15px;
+        padding: 1.5rem;
+        margin-bottom: 1.5rem;
+        border: 1px solid #e1e5e9;
+    }
+    
+    .section-title {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: #2d3436;
+        margin-bottom: 1rem;
+        padding-bottom: 0.5rem;
+        border-bottom: 2px solid #ddd;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    .section-title i {
+        color: #667eea;
+    }
+    
+    .validation-summary {
+        background: linear-gradient(135deg, #ff7675 0%, #fd79a8 100%);
+        color: white;
+        padding: 1rem 1.5rem;
+        border-radius: 12px;
+        margin-bottom: 1.5rem;
+        border: none;
+    }
+    
+    .field-validation-error {
+        color: #e74c3c;
+        font-size: 0.85rem;
+        margin-top: 0.25rem;
+        font-weight: 500;
+    }
+    
+    .progress-steps {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 2rem;
+    }
+    
+    .step {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        margin: 0 1rem;
+        position: relative;
+    }
+    
+    .step::after {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 100%;
+        width: 2rem;
+        height: 2px;
+        background: #ddd;
+        transform: translateY(-50%);
+    }
+    
+    .step:last-child::after {
+        display: none;
+    }
+    
+    @@media (max-width: 768px) {
+        .create-form {
+            padding: 1.5rem;
+        }
+        
+        .page-title-create {
+            font-size: 1.8rem;
+        }
+        
+        .action-buttons {
+            flex-direction: column;
+        }
+        
+        .btn-create-modern {
+            width: 100%;
+        }
+    }
+</style>
+
+<div class="create-page">
+    <div class="container">
+        <!-- Page Header -->
+        <div class="page-header-create">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="page-title-create">
+                        <i class="fas fa-plus-circle me-3"></i>
+                        Tạo sản phẩm mới
+                    </h1>
+                    <p class="page-subtitle-create mb-0">Thêm sản phẩm mới vào kho hàng của bạn</p>
+                </div>
+                <div class="col-lg-4 text-end">
+                    <div class="progress-steps">
+                        <div class="step">1</div>
+                        <div class="step" style="opacity: 0.5;">2</div>
+                        <div class="step" style="opacity: 0.3;">3</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Create Form Card -->
+        <div class="create-card">
+            <div class="create-card-header">
+                <i class="fas fa-edit"></i>
+                <h4>Thông tin sản phẩm</h4>
+            </div>
+            <div class="create-form">
+                <form asp-action="Create" id="productForm">
+                    <div asp-validation-summary="ModelOnly" class="validation-summary"></div>
+                    
+                    <!-- Basic Information Section -->
+                    <div class="form-section">
+                        <div class="section-title">
+                            <i class="fas fa-info-circle"></i>
+                            Thông tin cơ bản
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-lg-6 col-md-6">
+                                <div class="form-group-modern">
+                                    <label asp-for="Name" class="form-label-modern">
+                                        <i class="fas fa-tag"></i>
+                                        Tên sản phẩm
+                                    </label>
+                                    <input asp-for="Name" class="form-control-create" placeholder="Nhập tên sản phẩm..." />
+                                    <span asp-validation-for="Name" class="field-validation-error"></span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-lg-6 col-md-6">
+                                <div class="form-group-modern">
+                                    <label asp-for="CategoryID" class="form-label-modern">
+                                        <i class="fas fa-list"></i>
+                                        Danh mục
+                                    </label>
+                                    <select asp-for="CategoryID" class="form-select-create" asp-items="ViewBag.CategoryID">
+                                        <option value="">-- Chọn danh mục sản phẩm --</option>
+                                    </select>
+                                    <span asp-validation-for="CategoryID" class="field-validation-error"></span>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 col-md-6">
+                                <div class="form-group-modern">
+                                    <label asp-for="SKU" class="form-label-modern">
+                                        <i class="fas fa-barcode"></i>
+                                        Mã SKU (tùy chọn)
+                                    </label>
+                                    <input asp-for="SKU" class="form-control-create" placeholder="Nhập mã SKU..." maxlength="50" />
+                                    <span asp-validation-for="SKU" class="field-validation-error"></span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-lg-6 col-md-6">
+                                <div class="form-group-modern">
+                                    <label asp-for="Unit" class="form-label-modern">
+                                        <i class="fas fa-balance-scale"></i>
+                                        Đơn vị tính
+                                    </label>
+                                    <input asp-for="Unit" class="form-control-create" placeholder="VD: Cái, Kg, Lít..." />
+                                    <span asp-validation-for="Unit" class="field-validation-error"></span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group-modern">
+                            <label asp-for="Description" class="form-label-modern">
+                                <i class="fas fa-align-left"></i>
+                                Mô tả sản phẩm
+                            </label>
+                            <textarea asp-for="Description" class="form-control-create" rows="4" 
+                                      placeholder="Nhập mô tả chi tiết về sản phẩm..."></textarea>
+                            <span asp-validation-for="Description" class="field-validation-error"></span>
+                        </div>
+                    </div>
+                    
+                    <!-- Pricing Section -->
+                    <div class="form-section">
+                        <div class="section-title">
+                            <i class="fas fa-dollar-sign"></i>
+                            Thông tin giá cả
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-lg-6 col-md-6">
+                                <div class="form-group-modern">
+                                    <label asp-for="ImportPrice" class="form-label-modern">
+                                        <i class="fas fa-arrow-down"></i>
+                                        Giá nhập (VNĐ)
+                                    </label>
+                                    <div class="price-input-group">
+                                        <input asp-for="ImportPrice" class="form-control-create" type="number" 
+                                               placeholder="0" min="0" step="1000" />
+                                    </div>
+                                    <span asp-validation-for="ImportPrice" class="field-validation-error"></span>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 col-md-6">
+                                <div class="form-group-modern">
+                                    <label asp-for="ExportPrice" class="form-label-modern">
+                                        <i class="fas fa-arrow-up"></i>
+                                        Giá bán (VNĐ)
+                                    </label>
+                                    <div class="price-input-group">
+                                        <input asp-for="ExportPrice" class="form-control-create" type="number" 
+                                               placeholder="0" min="0" step="1000" />
+                                    </div>
+                                    <span asp-validation-for="ExportPrice" class="field-validation-error"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Inventory Section -->
+                    <div class="form-section">
+                        <div class="section-title">
+                            <i class="fas fa-warehouse"></i>
+                            Thông tin kho
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-lg-6 col-md-6">
+                                <div class="form-group-modern">
+                                    <label asp-for="StockQty" class="form-label-modern">
+                                        <i class="fas fa-cubes"></i>
+                                        Số lượng tồn kho ban đầu
+                                    </label>
+                                    <input asp-for="StockQty" class="form-control-create" type="number" 
+                                           placeholder="0" min="0" />
+                                    <span asp-validation-for="StockQty" class="field-validation-error"></span>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 col-md-6">
+                                <div class="form-group-modern">
+                                    <label class="form-label-modern">
+                                        <i class="fas fa-calculator"></i>
+                                        Giá trị tồn kho ước tính
+                                    </label>
+                                    <div class="form-control-create" style="background: #f8f9ff; color: #667eea; font-weight: 600;" id="estimatedValue">
+                                        0 VNĐ
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Action Buttons -->
+                    <div class="action-buttons">
+                        <button type="submit" class="btn btn-primary-create btn-create-modern">
+                            <i class="fas fa-save me-2"></i>Tạo sản phẩm
+                        </button>
+                        <a asp-action="Index" class="btn btn-secondary-create btn-create-modern">
+                            <i class="fas fa-arrow-left me-2"></i>Quay lại
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Auto-calculate estimated value
+        const importPriceInput = document.querySelector('input[name="ImportPrice"]');
+        const stockQtyInput = document.querySelector('input[name="StockQty"]');
+        const estimatedValueDiv = document.getElementById('estimatedValue');
+        
+        function updateEstimatedValue() {
+            const importPrice = parseFloat(importPriceInput.value) || 0;
+            const stockQty = parseInt(stockQtyInput.value) || 0;
+            const estimatedValue = importPrice * stockQty;
+            
+            estimatedValueDiv.textContent = new Intl.NumberFormat('vi-VN').format(estimatedValue) + ' VNĐ';
+        }
+        
+        if (importPriceInput) importPriceInput.addEventListener('input', updateEstimatedValue);
+        if (stockQtyInput) stockQtyInput.addEventListener('input', updateEstimatedValue);
+        
+        // Form animations
+        const formSections = document.querySelectorAll('.form-section');
+        formSections.forEach((section, index) => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(20px)';
+            setTimeout(() => {
+                section.style.transition = 'all 0.6s ease';
+                section.style.opacity = '1';
+                section.style.transform = 'translateY(0)';
+            }, index * 200);
+        });
+        
+        // Enhanced form validation feedback
+        const form = document.getElementById('productForm');
+        if (form) {
+            form.addEventListener('submit', function(e) {
+                const submitBtn = form.querySelector('button[type="submit"]');
+                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Đang tạo...';
+                submitBtn.disabled = true;
+            });
+        }
+    });
+</script>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+} 

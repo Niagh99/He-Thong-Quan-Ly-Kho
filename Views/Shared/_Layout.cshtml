@@ -1,0 +1,415 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Hệ thống quản lý kho</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    
+    <style>
+        /* Modern Navigation Bar Styles */
+        .modern-navbar {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            box-shadow: 0 2px 20px rgba(102, 126, 234, 0.3);
+            backdrop-filter: blur(10px);
+            border: none;
+            padding: 0.75rem 0;
+        }
+        
+        /* Brand Styling */
+        .modern-brand {
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .modern-brand:hover {
+            transform: scale(1.05);
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        
+        .logo-img {
+            border-radius: 50%;
+            border: 2px solid rgba(255,255,255,0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .modern-brand:hover .logo-img {
+            border-color: rgba(255,255,255,0.6);
+            transform: rotate(5deg);
+        }
+        
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .brand-title {
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: white;
+            line-height: 1;
+            margin-bottom: 2px;
+        }
+        
+        .brand-subtitle {
+            font-size: 0.7rem;
+            color: rgba(255,255,255,0.8);
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        /* Modern Toggler */
+        .modern-toggler {
+            border: none;
+            padding: 0.5rem;
+            background: rgba(255,255,255,0.1);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .modern-toggler:focus {
+            box-shadow: 0 0 0 0.2rem rgba(255,255,255,0.25);
+        }
+        
+        .modern-toggler:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        .toggler-line {
+            display: block;
+            width: 20px;
+            height: 2px;
+            background: white;
+            margin: 3px 0;
+            transition: all 0.3s ease;
+            border-radius: 1px;
+        }
+        
+        /* Navigation Links */
+        .modern-nav {
+            align-items: center;
+        }
+        
+        .modern-nav-link {
+            display: flex;
+            align-items: center;
+            padding: 0.7rem 1rem;
+            margin: 0 0.25rem;
+            border-radius: 12px;
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            color: rgba(255,255,255,0.9) !important;
+            text-decoration: none;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .modern-nav-link::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s;
+        }
+        
+        .modern-nav-link:hover::before {
+            left: 100%;
+        }
+        
+        .modern-nav-link:hover {
+            background: rgba(255,255,255,0.15);
+            color: white !important;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .modern-nav-link.active {
+            background: rgba(255,255,255,0.2);
+            color: white !important;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+        }
+        
+        .nav-icon {
+            width: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 0.5rem;
+            font-size: 1rem;
+        }
+        
+        .nav-text {
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+        
+        /* Modern Dropdown */
+        .modern-dropdown {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            background: white;
+            padding: 0.5rem;
+            margin-top: 0.5rem;
+        }
+        
+        .modern-dropdown-item {
+            border-radius: 10px;
+            padding: 0.7rem 1rem;
+            margin: 0.1rem 0;
+            transition: all 0.3s ease;
+            color: #495057;
+            font-weight: 500;
+        }
+        
+        .modern-dropdown-item:hover {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            transform: translateX(5px);
+        }
+        
+        .modern-dropdown-item.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        /* User Dropdown */
+        .user-dropdown .user-link {
+            padding: 0.5rem 1rem;
+            background: rgba(255,255,255,0.1);
+            border-radius: 25px;
+        }
+        
+        .user-avatar {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 0.75rem;
+        }
+        
+        .user-avatar i {
+            font-size: 1.5rem;
+            color: white;
+        }
+        
+        .user-info {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        
+        .user-name {
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: white;
+            line-height: 1;
+        }
+        
+        .user-role {
+            font-size: 0.7rem;
+            color: rgba(255,255,255,0.7);
+            margin-top: 2px;
+        }
+        
+        .user-menu {
+            min-width: 220px;
+        }
+        
+        /* Responsive Design */
+        @@media (max-width: 991.98px) {
+            .brand-subtitle {
+                display: none;
+            }
+            
+            .modern-nav-link {
+                margin: 0.1rem 0;
+                justify-content: flex-start;
+            }
+            
+            .user-info {
+                display: none;
+            }
+            
+            .user-avatar {
+                margin-right: 0;
+            }
+        }
+        
+        @@media (max-width: 576px) {
+            .brand-title {
+                font-size: 1.1rem;
+            }
+            
+            .logo-img {
+                height: 30px;
+            }
+        }
+    </style>
+    
+    @await RenderSectionAsync("Styles", required: false)
+</head>
+<body>
+    <!-- Modern Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top modern-navbar">
+        <div class="container-fluid">
+            <a class="navbar-brand modern-brand" href="/">
+                <div class="logo-container">
+                    <img src="~/images/logo2.png" alt="Logo" height="35" class="logo-img" />
+                    <div class="brand-text">
+                        <div class="brand-title">Quản lý kho</div>
+                        <div class="brand-subtitle">Warehouse Management</div>
+                    </div>
+                </div>
+            </a>
+            <button class="navbar-toggler modern-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="toggler-line"></span>
+                <span class="toggler-line"></span>
+                <span class="toggler-line"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 modern-nav">
+                    <li class="nav-item">
+                        <a class="nav-link modern-nav-link @(ViewContext.RouteData.Values["controller"].ToString() == "Home" && ViewContext.RouteData.Values["action"].ToString() == "Index" ? "active" : "")" 
+                           asp-controller="Home" asp-action="Index">
+                            <div class="nav-icon">
+                                <i class="fas fa-tachometer-alt"></i>
+                            </div>
+                            <span class="nav-text">Trang chủ</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link modern-nav-link @(ViewContext.RouteData.Values["controller"].ToString() == "Product" ? "active" : "")" 
+                           asp-controller="Product" asp-action="Index">
+                            <div class="nav-icon">
+                                <i class="fas fa-box"></i>
+                            </div>
+                            <span class="nav-text">Sản phẩm</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link modern-nav-link @(ViewContext.RouteData.Values["controller"].ToString() == "Category" ? "active" : "")" 
+                           asp-controller="Category" asp-action="Index">
+                            <div class="nav-icon">
+                                <i class="fas fa-tags"></i>
+                            </div>
+                            <span class="nav-text">Danh mục</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link modern-nav-link @(ViewContext.RouteData.Values["controller"].ToString() == "Supplier" ? "active" : "")" 
+                           asp-controller="Supplier" asp-action="Index">
+                            <div class="nav-icon">
+                                <i class="fas fa-truck"></i>
+                            </div>
+                            <span class="nav-text">Nhà cung cấp</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link modern-nav-link @(ViewContext.RouteData.Values["controller"].ToString() == "Customer" ? "active" : "")" 
+                           asp-controller="Customer" asp-action="Index">
+                            <div class="nav-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <span class="nav-text">Khách hàng</span>
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link modern-nav-link dropdown-toggle @(ViewContext.RouteData.Values["controller"].ToString() == "ImportReceipt" || ViewContext.RouteData.Values["controller"].ToString() == "ExportReceipt" ? "active" : "")" 
+                           href="#" id="warehouseDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <div class="nav-icon">
+                                <i class="fas fa-warehouse"></i>
+                            </div>
+                            <span class="nav-text">Kho hàng</span>
+                        </a>
+                        <ul class="dropdown-menu modern-dropdown" aria-labelledby="warehouseDropdown">
+                            <li>
+                                <a class="dropdown-item modern-dropdown-item @(ViewContext.RouteData.Values["controller"].ToString() == "ImportReceipt" ? "active" : "")" 
+                                   asp-controller="ImportReceipt" asp-action="Index">
+                                    <i class="fas fa-file-import me-2"></i> Nhập kho
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item modern-dropdown-item @(ViewContext.RouteData.Values["controller"].ToString() == "ExportReceipt" ? "active" : "")" 
+                                   asp-controller="ExportReceipt" asp-action="Index">
+                                    <i class="fas fa-file-export me-2"></i> Xuất kho
+                                </a>
+                            </li>
+                            <li><a class="dropdown-item modern-dropdown-item" asp-controller="ImportRequest" asp-action="Create"><i class="fas fa-plus me-2"></i>Yêu cầu nhập hàng</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link modern-nav-link @(ViewContext.RouteData.Values["controller"].ToString() == "Employee" ? "active" : "")" 
+                           asp-controller="Employee" asp-action="Index">
+                            <div class="nav-icon">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <span class="nav-text">Nhân viên</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link modern-nav-link @(ViewContext.RouteData.Values["controller"].ToString() == "Reports" ? "active" : "")" 
+                           asp-controller="Reports" asp-action="Index">
+                            <div class="nav-icon">
+                                <i class="fas fa-chart-bar"></i>
+                            </div>
+                            <span class="nav-text">Báo cáo</span>
+                        </a>
+                    </li>
+                </ul>
+                
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item dropdown user-dropdown">
+                        <a class="nav-link modern-nav-link dropdown-toggle user-link" href="#" id="userDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <div class="user-avatar">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div class="user-info">
+                                <span class="user-name">@User.Identity?.Name</span>
+                                <small class="user-role">Administrator</small>
+                            </div>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end modern-dropdown user-menu" aria-labelledby="userDropdown">
+                            <li><a class="dropdown-item modern-dropdown-item" href="#"><i class="fas fa-user me-2"></i> Hồ sơ</a></li>
+                            <li><a class="dropdown-item modern-dropdown-item" href="#"><i class="fas fa-cog me-2"></i> Cài đặt</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item modern-dropdown-item text-danger" asp-controller="Account" asp-action="Logout"><i class="fas fa-sign-out-alt me-2"></i> Đăng xuất</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <main class="container-fluid py-4">
+        @RenderBody()
+    </main>
+
+    <footer class="border-top footer text-muted py-3 bg-light">
+        <div class="container text-center">
+            &copy; @DateTime.Now.Year - Hệ thống quản lý kho
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

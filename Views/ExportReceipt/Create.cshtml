@@ -1,0 +1,139 @@
+﻿@model DoAnCoSo.Models.ExportReceipt
+
+@{
+    ViewData["Title"] = "Tạo Phiếu Xuất Kho";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h1>Tạo Phiếu Xuất Kho</h1>
+    <a asp-action="Index" class="btn btn-secondary">
+        <i class="fas fa-arrow-left"></i> Quay lại danh sách
+    </a>
+</div>
+
+<div class="card">
+    <div class="card-header bg-success text-white">
+        <i class="fas fa-file-export"></i> Phiếu Xuất Kho Mới
+    </div>
+    <div class="card-body">
+        <form asp-action="Create" id="exportReceiptForm">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="row mb-4">
+                <div class="col-md-6">
+                    <div class="form-group mb-3">
+                        <label asp-for="CustomerID" class="control-label">Khách hàng</label>
+                        <select asp-for="CustomerID" class="form-select" asp-items="ViewBag.CustomerID" required>
+                            <option value="">-- Chọn khách hàng --</option>
+                        </select>
+                        <span asp-validation-for="CustomerID" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group mb-3">
+                        <label asp-for="Date" class="control-label">Ngày xuất</label>
+                        <input asp-for="Date" class="form-control" type="datetime-local" asp-format="{0:yyyy-MM-ddTHH:mm}" required />
+                        <span asp-validation-for="Date" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+
+            <h4 class="mb-3">Sản phẩm</h4>
+            <div id="productRows">
+                @if (Model.ExportDetails != null && Model.ExportDetails.Any())
+                {
+                    foreach (var detail in Model.ExportDetails)
+                    {
+                        <partial name="_ExportDetailRow" model="detail" />
+                    }
+                }
+                else
+                {
+                    <partial name="_ExportDetailRow" model="new DoAnCoSo.Models.ExportDetail()" />
+                }
+            </div>
+
+            <div class="mb-4">
+                <button type="button" id="addProductBtn" class="btn btn-success">
+                    <i class="fas fa-plus"></i> Thêm sản phẩm khác
+                </button>
+            </div>
+
+            <div class="alert alert-info">
+                <i class="fas fa-info-circle"></i>
+                Sản phẩm xuất kho tại đây sẽ tự động giảm số lượng trong kho.
+            </div>
+
+            <div class="text-center mt-4">
+                <button type="submit" class="btn btn-primary btn-lg">
+                    <i class="fas fa-save"></i> Tạo Phiếu Xuất Kho
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+    <script>
+        $(document).ready(function () {
+            // Add new product row
+            $("#addProductBtn").click(function () {
+                $.post('@Url.Action("AddProductRow")', function (data) {
+                    $("#productRows").append(data);
+                });
+            });
+
+            // Remove product row
+            $(document).on('click', '.remove-row', function() {
+                $(this).closest('.product-row').remove();
+            });
+
+            // Load product information when product is selected
+            $(document).on('change', '.product-select', function() {
+                var productId = $(this).val();
+                var row = $(this).closest('.product-row');
+
+                if (productId) {
+                    $.getJSON('@Url.Action("GetProductInfo")?id=' + productId, function(data) {
+                        row.find('.unit-display').val(data.unit);
+                        row.find('.price-input').val(data.price);
+                        row.find('.stock-display').text('Stock: ' + data.stock);
+                        row.find('.stock-display').removeClass('bg-secondary bg-danger bg-warning bg-success');
+
+                        if (data.stock == 0) {
+                            row.find('.stock-display').addClass('bg-danger');
+                        } else if (data.stock <= 10) {
+                            row.find('.stock-display').addClass('bg-warning');
+                        } else {
+                            row.find('.stock-display').addClass('bg-success');
+                        }
+
+                        // Set max quantity to available stock
+                        row.find('.quantity-input').attr('max', data.stock);
+                    });
+                } else {
+                    row.find('.unit-display').val('');
+                    row.find('.price-input').val('');
+                    row.find('.stock-display').text('');
+                    row.find('.quantity-input').removeAttr('max');
+                }
+            });
+
+            // Validate stock level when quantity is changed
+            $(document).on('change', '.quantity-input', function() {
+                var row = $(this).closest('.product-row');
+                var max = parseInt($(this).attr('max'));
+                var value = parseInt($(this).val());
+
+                if (max && value > max) {
+                    alert('Quantity cannot exceed available stock: ' + max);
+                    $(this).val(max);
+                }
+            });
+        });
+    </script>
+}

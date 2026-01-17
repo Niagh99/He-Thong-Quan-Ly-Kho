@@ -1,0 +1,128 @@
+@model DoAnCoSo.Models.ImportReceipt
+
+@{
+    ViewData["Title"] = "Chỉnh sửa phiếu nhập kho";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h1>Chỉnh sửa phiếu nhập kho</h1>
+    <div>
+        <a asp-action="Details" asp-route-id="@Model.ReceiptID" class="btn btn-info">
+            <i class="fas fa-info-circle"></i> Chi tiết
+        </a>
+        <a asp-action="Index" class="btn btn-secondary">
+            <i class="fas fa-arrow-left"></i> Quay lại danh sách
+        </a>
+    </div>
+</div>
+
+<div class="alert alert-warning">
+    <i class="fas fa-exclamation-triangle"></i> 
+    <strong>Cảnh báo:</strong> Chỉnh sửa phiếu này sẽ điều chỉnh mức tồn kho tương ứng.
+</div>
+
+<div class="card">
+    <div class="card-header bg-warning">
+        <i class="fas fa-edit"></i> Chỉnh sửa phiếu nhập kho #@Model.ReceiptID
+    </div>
+    <div class="card-body">
+        <form asp-action="Edit" id="importReceiptForm">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="ReceiptID" />
+            
+            <div class="row mb-4">
+                <div class="col-md-6">
+                    <div class="form-group mb-3">
+                        <label asp-for="SupplierID" class="control-label">Nhà cung cấp</label>
+                        <select asp-for="SupplierID" class="form-select" asp-items="ViewBag.SupplierID" required>
+                            <option value="">-- Chọn nhà cung cấp --</option>
+                        </select>
+                        <span asp-validation-for="SupplierID" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group mb-3">
+                        <label asp-for="Date" class="control-label">Ngày nhập</label>
+                        <input asp-for="Date" class="form-control" type="datetime-local" asp-format="{0:yyyy-MM-ddTHH:mm}" required />
+                        <span asp-validation-for="Date" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+            
+            <h4 class="mb-3">Sản phẩm</h4>
+            <div id="productRows">
+                @if (Model.ImportDetails != null && Model.ImportDetails.Any())
+                {
+                    foreach (var detail in Model.ImportDetails)
+                    {
+                        <div class="row product-row mb-3">
+                            <div class="col-md-5">
+                                <select name="productId" class="form-select product-select" required>
+                                    <option value="">-- Chọn sản phẩm --</option>
+                                    @foreach (var item in (SelectList)ViewData["Products"])
+                                    {
+                                        <option value="@item.Value" data-product-id="@item.Value" selected="@(detail.ProductID.ToString() == item.Value)">@item.Text</option>
+                                    }
+                                </select>
+                            </div>
+                            <div class="col-md-2">
+                                <input type="number" name="quantity" class="form-control" placeholder="Số lượng" min="1" value="@detail.Quantity" required />
+                            </div>
+                            <div class="col-md-3">
+                                <div class="input-group">
+                                    <span class="input-group-text">$</span>
+                                    <input type="number" name="price" class="form-control" placeholder="Giá" step="0.01" min="0.01" value="@detail.Price" required />
+                                </div>
+                            </div>
+                            <div class="col-md-2">
+                                <button type="button" class="btn btn-danger remove-row">
+                                    <i class="fas fa-trash"></i> Xóa
+                                </button>
+                            </div>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <partial name="_ImportDetailRow" model="new DoAnCoSo.Models.ImportDetail()" />
+                }
+            </div>
+            
+            <div class="mb-4">
+                <button type="button" id="addProductBtn" class="btn btn-success">
+                    <i class="fas fa-plus"></i> Thêm sản phẩm khác
+                </button>
+            </div>
+            
+            <div class="text-center mt-4">
+                <button type="submit" class="btn btn-warning btn-lg">
+                    <i class="fas fa-save"></i> Cập nhật phiếu nhập
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+    <script>
+        $(document).ready(function () {
+            // Add new product row
+            $("#addProductBtn").click(function () {
+                $.post('@Url.Action("AddProductRow")', function (data) {
+                    $("#productRows").append(data);
+                });
+            });
+            
+            // Remove product row
+            $(document).on('click', '.remove-row', function() {
+                // Don't allow removing last row
+                if ($('.product-row').length > 1) {
+                    $(this).closest('.product-row').remove();
+                } else {
+                    alert("Cần có ít nhất một sản phẩm.");
+                }
+            });
+        });
+    </script>
+} 

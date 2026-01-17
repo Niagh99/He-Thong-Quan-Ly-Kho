@@ -1,0 +1,251 @@
+@model DoAnCoSo.Models.ViewModels.StockoutReportViewModel
+
+@{
+    ViewData["Title"] = "Báo cáo Stockout";
+    // Lấy giá trị start/end trả về từ Controller (nếu có) để điền mặc định cho form
+    var startDateDefault = ViewData["StartDate"]?.ToString() ?? DateTime.Now.AddDays(-30).ToString("yyyy-MM-dd");
+    var endDateDefault = ViewData["EndDate"]?.ToString() ?? DateTime.Now.ToString("yyyy-MM-dd");
+}
+
+<style>
+    .stockout-header {
+        background: linear-gradient(135deg, #7928ca 0%, #ff0080 100%);
+        color: white;
+        padding: 2rem;
+        border-radius: 20px;
+        margin-bottom: 2rem;
+    }
+
+    .summary-card {
+        border-radius: 16px;
+        border: none;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .summary-card .card-body {
+        padding: 1.5rem;
+    }
+
+    .summary-value {
+        font-size: 2rem;
+        font-weight: 700;
+    }
+
+    .summary-label {
+        color: #718096;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    .table thead {
+        background: #f7fafc;
+    }
+
+    .badge-stockout {
+        background: rgba(255, 0, 128, 0.1);
+        color: #ff0080;
+        border-radius: 999px;
+        padding: 0.25rem 0.75rem;
+        font-weight: 600;
+    }
+</style>
+
+<div class="stockout-header">
+    <h1 class="mb-2"><i class="fas fa-ban me-3"></i>Báo cáo Stockout</h1>
+    <p class="mb-0">Theo dõi tần suất sản phẩm hết hàng và đánh giá tác động đến hoạt động bán hàng.</p>
+    @if (!string.IsNullOrEmpty(startDateDefault) && !string.IsNullOrEmpty(endDateDefault))
+    {
+        var startDateParsed = DateTime.TryParse(startDateDefault, out var start) ? start : (DateTime?)null;
+        var endDateParsed = DateTime.TryParse(endDateDefault, out var end) ? end : (DateTime?)null;
+        @if (startDateParsed.HasValue && endDateParsed.HasValue)
+        {
+            <p class="mb-0 mt-2" style="opacity: 0.9;">
+                <i class="fas fa-calendar-alt me-2"></i>
+                <strong>Khoảng thời gian:</strong> 
+                @startDateParsed.Value.ToString("dd/MM/yyyy") 
+                - 
+                @endDateParsed.Value.ToString("dd/MM/yyyy")
+            </p>
+        }
+    }
+</div>
+
+<!-- MỚI: Form lọc theo khoảng ngày -->
+<!-- Chú thích: Người dùng chọn "Từ ngày" - "Đến ngày" để tính Stockout% chỉ trong khoảng này -->
+<form method="get" class="row g-2 align-items-end mb-4">
+    <div class="col-auto">
+        <label class="form-label small mb-1">Từ ngày</label>
+        <input type="date" name="startDate" class="form-control" value="@startDateDefault" />
+    </div>
+    <div class="col-auto">
+        <label class="form-label small mb-1">Đến ngày</label>
+        <input type="date" name="endDate" class="form-control" value="@endDateDefault" />
+    </div>
+    <div class="col-auto">
+        <button type="submit" class="btn btn-primary">Lọc</button>
+    </div>
+    <div class="col-auto">
+        <a href="@Url.Action("Stockout", "Reports")" class="btn btn-secondary">Đặt lại</a>
+    </div>
+</form>
+
+<div class="row mb-4">
+    <div class="col-md-4 mb-3">
+        <div class="card summary-card">
+            <div class="card-body text-center">
+                <div class="summary-label mb-2">Tổng số lần Stockout</div>
+                <div class="summary-value text-danger">@Model.TotalStockoutEvents</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card summary-card">
+            <div class="card-body text-center">
+                <div class="summary-label mb-2">Tổng giao dịch bán hàng</div>
+                <div class="summary-value text-success">@Model.TotalSalesTransactions</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card summary-card">
+            <div class="card-body text-center">
+                <div class="summary-label mb-2">Stockout%</div>
+                <div class="summary-value text-primary">@Model.StockoutPercentage.ToString("0.##")%</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@if (Model.HighestStockoutPercentageProduct != null || Model.LowestStockoutPercentageProduct != null)
+{
+    <div class="row mb-4">
+        <div class="col-md-6 mb-3">
+            <div class="card summary-card">
+                <div class="card-body">
+                    <div class="summary-label mb-2 text-danger">Stockout% cao nhất</div>
+                    @if (Model.HighestStockoutPercentageProduct != null)
+                    {
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <div class="fw-semibold">@Model.HighestStockoutPercentageProduct.ProductName</div>
+                                <div class="text-muted small">ID: #@Model.HighestStockoutPercentageProduct.ProductID</div>
+                            </div>
+                            <div class="summary-value text-danger">@Model.HighestStockoutPercentageProduct.StockoutPercentage.ToString("0.##")%</div>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="text-muted">Không có dữ liệu</div>
+                    }
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 mb-3">
+            <div class="card summary-card">
+                <div class="card-body">
+                    <div class="summary-label mb-2 text-success">Stockout% thấp nhất</div>
+                    @if (Model.LowestStockoutPercentageProduct != null)
+                    {
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <div class="fw-semibold">@Model.LowestStockoutPercentageProduct.ProductName</div>
+                                <div class="text-muted small">ID: #@Model.LowestStockoutPercentageProduct.ProductID</div>
+                            </div>
+                            <div class="summary-value text-success">@Model.LowestStockoutPercentageProduct.StockoutPercentage.ToString("0.##")%</div>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="text-muted">Không có dữ liệu</div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+@if (Model.ProductStockouts == null || !Model.ProductStockouts.Any())
+{
+    <div class="alert alert-success">
+        <i class="fas fa-check-circle me-2"></i>Không có sản phẩm nào bị hết hàng trong giai đoạn theo dõi.
+    </div>
+}
+else
+{
+    <div class="card">
+        <div class="card-header d-flex justify-content-between align-items-center">
+            <div>
+                <h5 class="mb-0"><i class="fas fa-list me-2"></i>Chi tiết sản phẩm bị Stockout</h5>
+                <small class="text-muted">Số lần Stockout được tính trong khoảng thời gian đã chọn</small>
+            </div>
+            <span class="badge badge-stockout">@Model.ProductStockouts.Count sản phẩm</span>
+        </div>
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-hover mb-0">
+                    <thead>
+                        <tr>
+                            <th>Sản phẩm</th>
+                            @* <th>SKU</th> *@
+                            <th>Danh mục</th>
+                            <th class="text-center">
+                                Số lần Stockout
+                                <i class="fas fa-info-circle text-muted" 
+                                   data-bs-toggle="tooltip" 
+                                   data-bs-placement="top" 
+                                   title="Số lần sản phẩm bị hết hàng trong khoảng thời gian đã chọn"></i>
+                            </th>
+                            <th class="text-center">Số lần bán</th>
+                            <th class="text-center">Stockout%</th>
+                            <th class="text-center">Lần cuối</th>
+                            <th class="text-center">Tồn hiện tại</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model.ProductStockouts)
+                        {
+                            <tr>
+                                <td>
+                                    <div class="fw-semibold">@item.ProductName</div>
+                                    <div class="text-muted small">ID: @item.ProductID</div>
+                                </td>
+                                @* <td>@item.SKU</td> *@
+                                <td>@item.CategoryName</td>
+                                <td class="text-center">
+                                    <span class="badge badge-stockout">@item.StockoutCount</span>
+                                </td>
+                                <td class="text-center">@item.SalesCount</td>
+                                <td class="text-center">
+                                    @item.StockoutPercentage.ToString("0.##")%
+                                </td>
+                                <td class="text-center">
+                                    @(item.LastStockoutDate?.ToString("dd/MM/yyyy") ?? "N/A")
+                                </td>
+                                <td class="text-center">
+                                    @if (item.CurrentStock <= 0)
+                                    {
+                                        <span class="badge bg-danger">0</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-success">@item.CurrentStock</span>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+}
+
+<script>
+    // Khởi tạo tooltip cho Bootstrap
+    document.addEventListener('DOMContentLoaded', function() {
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl);
+        });
+    });
+</script>

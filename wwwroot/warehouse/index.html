@@ -1,0 +1,778 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kho 3D - Quản lý Kho hàng</title>
+    <style>
+        /* GLOBAL STYLES */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            outline: none;
+        }
+
+        body {
+            margin: 0;
+            overflow: hidden;
+            font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+            background: #0a0e1a;
+        }
+
+        /* HEADER */
+        #header {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            padding: 20px 30px;
+            background: linear-gradient(180deg, rgba(10, 14, 26, 0.95) 0%, rgba(10, 14, 26, 0) 100%);
+            z-index: 200;
+            pointer-events: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .top-left {
+            pointer-events: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        h1 {
+            font-size: 24px;
+            font-weight: 700;
+            color: white;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .header-info {
+            display: flex;
+            gap: 24px;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 14px;
+        }
+
+        /* SEARCH BAR (CÓ NÚT XÓA) */
+        .search-container {
+            display: flex;
+            background: rgba(31, 41, 55, 0.9);
+            border: 1px solid #374151;
+            border-radius: 8px;
+            padding: 5px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            width: 340px;
+            align-items: center;
+        }
+
+            .search-container input {
+                background: transparent;
+                border: none;
+                color: white;
+                padding: 8px 12px;
+                flex: 1;
+                font-size: 14px;
+            }
+        /* Nút Xóa nhỏ bên trong input */
+        .clear-search-btn {
+            background: transparent;
+            border: none;
+            color: #9ca3af;
+            cursor: pointer;
+            font-size: 16px;
+            padding: 0 8px;
+            display: none;
+        }
+
+            .clear-search-btn:hover {
+                color: white;
+            }
+
+        .search-container button.search-btn {
+            background: #3b82f6;
+            border: none;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+            .search-container button.search-btn:hover {
+                background: #2563eb;
+            }
+
+        /* INFO BOX */
+        #infoBox {
+            position: absolute;
+            top: 130px;
+            left: 30px;
+            background: rgba(20, 25, 40, 0.95);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 24px;
+            border-radius: 16px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+            width: 380px;
+            display: none;
+            animation: slideIn 0.3s ease-out;
+            z-index: 100;
+            color: #fff;
+            font-size: 14px;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        #infoBox h3 {
+            margin: 0 0 20px 0;
+            font-size: 22px;
+            font-weight: 700;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding-bottom: 16px;
+            border-bottom: 2px solid rgba(59, 130, 246, 0.3);
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border: none;
+            color: white;
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+        }
+
+            .close-btn:hover {
+                background: rgba(255, 255, 255, 0.2);
+                transform: scale(1.05);
+            }
+
+        .info-section {
+            margin-top: 20px;
+        }
+
+        .info-section-title {
+            font-weight: 600;
+            font-size: 13px;
+            color: #3b82f6;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .info-line {
+            font-size: 14px;
+            margin: 8px 0;
+            color: rgba(255, 255, 255, 0.9);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 0;
+            border-bottom: 1px dashed rgba(255,255,255,0.1);
+        }
+
+            .info-line:last-child {
+                border-bottom: none;
+            }
+
+            .info-line b {
+                color: rgba(255, 255, 255, 0.6);
+                font-weight: 500;
+                font-size: 13px;
+            }
+
+            .info-line span {
+                color: #fff;
+                font-weight: 600;
+            }
+
+        .stock-badge {
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            color: white;
+        }
+
+        .price-highlight {
+            color: #10b981 !important;
+            font-weight: bold;
+        }
+
+        .info-description {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.6;
+            margin-top: 8px;
+            font-style: italic;
+        }
+
+        .loading {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            color: #9ca3af;
+            padding: 20px;
+        }
+
+        .spinner {
+            width: 20px;
+            height: 20px;
+            border: 2px solid #374151;
+            border-top-color: #60a5fa;
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .action-btn {
+            width: 100%;
+            margin-top: 20px;
+            padding: 10px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+            .action-btn:hover {
+                background: #1d4ed8;
+            }
+
+        .form-group {
+            margin-bottom: 12px;
+        }
+
+        .form-label {
+            display: block;
+            color: #9ca3af;
+            font-size: 12px;
+            margin-bottom: 4px;
+        }
+
+        .form-input {
+            width: 100%;
+            background: #374151;
+            border: 1px solid #4b5563;
+            color: white;
+            padding: 8px;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .btn-row {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .btn-cancel {
+            background: #4b5563;
+        }
+
+        #instructions {
+            position: absolute;
+            bottom: 30px;
+            right: 30px;
+            background: rgba(20, 25, 40, 0.9);
+            padding: 16px 20px;
+            border-radius: 12px;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 13px;
+            z-index: 100;
+            pointer-events: none;
+        }
+
+        .key {
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 700;
+            margin-right: 8px;
+            display: inline-block;
+            width: 45px;
+            text-align: center;
+            color: #111;
+            font-size: 11px;
+        }
+
+        #debugStatus {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: #ffeb3b;
+            font-size: 12px;
+            font-family: monospace;
+            z-index: 100;
+            background: rgba(0,0,0,0.5);
+            padding: 5px 10px;
+            border-radius: 5px;
+            pointer-events: none;
+        }
+
+        canvas {
+            display: block;
+            outline: none;
+        }
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="top-left">
+            <h1><span>📦</span> Warehouse 3D</h1>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Nhập tên SP hoặc SKU..."
+                       onkeypress="handleEnter(event)" oninput="toggleClearBtn()">
+
+                <button id="clearBtn" class="clear-search-btn" onclick="clearSearch()">✕</button>
+
+                <button class="search-btn" onclick="searchProduct()">Tìm</button>
+            </div>
+        </div>
+        <div class="header-info">
+            <div>🖱️ Di chuột: Xem Tồn</div>
+            <div>👆 Click: Chi tiết & Gán hàng</div>
+        </div>
+    </div>
+
+    <div id="debugStatus">Đang kết nối...</div>
+    <div id="infoBox"></div>
+
+    <div id="instructions">
+        <div style="margin-bottom:5px"><span class="key" style="background:#00ffff; color:black">Cyan</span> Kết quả tìm kiếm</div>
+        <div style="margin-bottom:5px"><span class="key" style="background:#00ff00">Xanh</span> Tồn nhiều (>50)</div>
+        <div style="margin-bottom:5px"><span class="key" style="background:#ffa500">Cam</span> Tồn ít (<50)</div>
+        <div><span class="key" style="background:#ff0000; color:white">Đỏ</span> Hết hàng (0)</div>
+    </div>
+
+    <script type="importmap">
+        { "imports": { "three": "https://unpkg.com/three@0.152.2/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.152.2/examples/jsm/" } }
+    </script>
+
+    <script type="module">
+        import * as THREE from 'three';
+        import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+        import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+        let scene, camera, renderer, raycaster, mouse, controls;
+        let lastHighlighted = null;
+        let searchResults = [];
+
+        const COLORS = { EMPTY: 0xff0000, LOW: 0xffa500, FULL: 0x00ff00, DEFAULT: 0xffff00, FOUND: 0x00ffff };
+
+        // --- CÁC HÀM GLOBAL ---
+        window.handleEnter = function (e) { if (e.key === 'Enter') searchProduct(); }
+
+        window.toggleClearBtn = function () {
+            const val = document.getElementById('searchInput').value;
+            document.getElementById('clearBtn').style.display = val ? 'block' : 'none';
+        }
+
+        window.clearSearch = function () {
+            document.getElementById('searchInput').value = '';
+            toggleClearBtn();
+            resetSearchResults(); // Xóa màu xanh ngay lập tức
+            document.getElementById("debugStatus").innerText = "✅ Đã xóa tìm kiếm";
+        }
+
+        window.searchProduct = searchProduct;
+        window.showInfo = showInfo;
+        window.showAssignForm = showAssignForm;
+        window.submitAssignment = submitAssignment;
+
+        init();
+        animate();
+
+        function init() {
+            scene = new THREE.Scene();
+            scene.background = new THREE.Color(0x0a0e1a);
+            scene.fog = new THREE.Fog(0x0a0e1a, 50, 200);
+
+            camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 500);
+            camera.position.set(20, 20, 20);
+
+            renderer = new THREE.WebGLRenderer({ antialias: true });
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            renderer.shadowMap.enabled = true;
+            renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+            document.body.appendChild(renderer.domElement);
+
+            controls = new OrbitControls(camera, renderer.domElement);
+            controls.enableDamping = true;
+            controls.dampingFactor = 0.05;
+
+            raycaster = new THREE.Raycaster();
+            mouse = new THREE.Vector2();
+
+            const light = new THREE.DirectionalLight(0xffffff, 1.5);
+            light.position.set(10, 20, 10);
+            light.castShadow = true;
+            scene.add(light);
+            scene.add(new THREE.HemisphereLight(0xffffff, 0x444444, 0.6));
+            scene.add(new THREE.AmbientLight(0xffffff, 0.4));
+
+            const loader = new GLTFLoader();
+            loader.load("/warehouse/scene.glb", (gltf) => {
+                const model = gltf.scene;
+                model.traverse((obj) => { if (obj.isMesh) { obj.castShadow = true; obj.receiveShadow = true; } });
+                scene.add(model);
+                fetchDataWithFallback(model);
+            });
+
+            window.addEventListener("resize", onWindowResize);
+            window.addEventListener("mousemove", onHover);
+            window.addEventListener("click", onClick);
+        }
+
+        function searchProduct() {
+            const input = document.getElementById('searchInput');
+            const keyword = input.value.trim();
+
+            // QUAN TRỌNG: LUÔN RESET TRƯỚC
+            resetSearchResults();
+
+            // Nếu rỗng thì dừng lại (đã reset ở trên rồi nên coi như xóa tìm kiếm)
+            if (!keyword) {
+                document.getElementById("debugStatus").innerText = "✅ Đã xóa tìm kiếm";
+                return;
+            }
+
+            document.getElementById("debugStatus").innerText = "🔍 Đang tìm...";
+            fetch(`/api/warehouse/find-product?keyword=${keyword}`)
+                .then(r => { if (!r.ok) throw new Error("K"); return r.json(); })
+                .then(codes => {
+                    document.getElementById("debugStatus").innerText = `✅ Tìm thấy: ${codes.join(", ")}`;
+                    highlightFoundPositions(codes);
+                })
+                .catch(() => {
+                    document.getElementById("debugStatus").innerText = "❌ Không tìm thấy";
+                    document.getElementById("debugStatus").style.color = "red";
+                });
+        }
+
+        function highlightFoundPositions(codes) {
+            let first = null;
+            scene.traverse((obj) => {
+                if (obj.isMesh && codes.includes(obj.name)) {
+                    searchResults.push(obj);
+                    obj.userData.isFound = true;
+
+                    // Màu CYAN sáng rực
+                    obj.material.emissive.setHex(COLORS.FOUND);
+                    obj.material.emissiveIntensity = 2; // Sáng mạnh hơn
+                    obj.material.color.setHex(0x000000);
+
+                    if (!first) first = obj;
+                }
+            });
+
+            if (first) {
+                // Gọi hàm zoom kiểu điện ảnh
+                focusCameraAnimated(first);
+            }
+        }
+        function focusCameraAnimated(obj) {
+            // 1. Lấy thông tin vị trí và kích thước thùng hàng
+            const box = new THREE.Box3().setFromObject(obj);
+            const center = box.getCenter(new THREE.Vector3());
+            const size = box.getSize(new THREE.Vector3());
+
+            // 2. Tính toán khoảng cách "Cận cảnh"
+            // Lấy cạnh lớn nhất của thùng hàng (thường thùng hàng khá nhỏ)
+            const maxDim = Math.max(size.x, size.y, size.z);
+
+            // 🔥 QUAN TRỌNG: Hệ số Zoom
+            // * 2.0: Là zoom sát sạt vào (gần như lấp đầy màn hình)
+            // * 4.0: Là zoom vừa phải
+            // Bạn chỉnh số này càng nhỏ thì càng gần
+            const closeUpDistance = maxDim * 2.5;
+
+            // 3. Xác định vị trí camera mới
+            // Chúng ta sẽ đặt camera ở góc chéo trên cao nhìn xuống (Isometric view)
+            // để thấy rõ thùng hàng mà không bị các kệ hàng phía trước che khuất.
+            const newCamPos = new THREE.Vector3(
+                center.x + closeUpDistance,      // Lệch sang phải
+                center.y + closeUpDistance * 0.8, // Cao hơn một chút (để nhìn xuống)
+                center.z + closeUpDistance       // Lệch ra trước
+            );
+
+            // 4. Hiệu ứng bay camera (GSAP)
+            // Dùng 'power2.inOut' để lúc bắt đầu thì chậm, giữa thì nhanh, lúc đến nơi lại chậm dần -> Rất mượt
+            gsap.to(camera.position, {
+                x: newCamPos.x,
+                y: newCamPos.y,
+                z: newCamPos.z,
+                duration: 2, // Bay trong 2 giây cho nó "phê"
+                ease: "power2.inOut"
+            });
+
+            // 5. Xoay camera nhìn vào tâm thùng hàng
+            gsap.to(controls.target, {
+                x: center.x,
+                y: center.y,
+                z: center.z,
+                duration: 2,
+                ease: "power2.inOut",
+                onUpdate: function () {
+                    controls.update();
+                }
+            });
+        }
+        function resetSearchResults() {
+            searchResults.forEach(obj => {
+                obj.userData.isFound = false;
+
+                // Trả về trạng thái màu gốc (màu tồn kho hoặc màu mặc định)
+                // Dùng originalEmissive để phục hồi chính xác
+                if (obj.userData.originalEmissive) {
+                    obj.material.emissive.copy(obj.userData.originalEmissive);
+                } else {
+                    obj.material.emissive.setHex(0x000000);
+                }
+
+                if (obj.userData.originalColor) {
+                    obj.material.color.copy(obj.userData.originalColor);
+                }
+
+                // Nếu vật thể đó đang có trạng thái tồn kho (Xanh/Đỏ/Cam) thì set lại màu đó
+                if (obj.userData.hoverColor && !obj.userData.isFound) {
+                    // Lưu ý: Logic này để đảm bảo nó không bị đen thui
+                    // Tuy nhiên onHover sẽ tự lo việc tô lại khi di chuột vào
+                }
+            });
+            searchResults = [];
+        }
+
+        function fetchDataWithFallback(model) {
+            fetch('/api/warehouse/map').then(r => r.ok ? r.json() : []).then(d => applyColors(model, d))
+                .catch(() => {
+                    const fake = []; model.traverse(o => { if (/^[A-D]/.test(o.name)) fake.push({ code: o.name, quantity: Math.random() * 100 }) });
+                    applyColors(model, fake);
+                });
+        }
+
+        function applyColors(model, dataList) {
+            const map = {}; dataList.forEach(i => map[i.code.toUpperCase()] = i.quantity);
+            model.traverse((obj) => {
+                if (obj.isMesh && /^[A-D]/.test(obj.name)) {
+                    obj.material = obj.material.clone();
+                    obj.material.emissiveMap = null;
+                    obj.userData.originalColor = obj.material.color.clone();
+                    obj.userData.originalEmissive = obj.material.emissive.clone();
+                    let qty = map[obj.name.toUpperCase()];
+                    let color = COLORS.DEFAULT;
+                    if (qty !== undefined) {
+                        if (qty === 0) color = COLORS.EMPTY;
+                        else if (qty < 50) color = COLORS.LOW;
+                        else color = COLORS.FULL;
+                    }
+                    obj.userData.hoverColor = new THREE.Color(color);
+                }
+            });
+            document.getElementById("debugStatus").innerText = "✅ Sẵn sàng";
+        }
+
+        function onHover(event) {
+            mouse.x = (event.clientX / window.innerWidth) * 2 - 1;
+            mouse.y = -(event.clientY / window.innerHeight) * 2 + 1;
+            raycaster.setFromCamera(mouse, camera);
+            const intersects = raycaster.intersectObjects(scene.children, true);
+            if (intersects.length > 0) {
+                const obj = intersects[0].object;
+                if (obj.isMesh) {
+                    document.body.style.cursor = 'pointer';
+                    if (lastHighlighted && lastHighlighted !== obj) {
+                        if (!lastHighlighted.userData.isFound) {
+                            lastHighlighted.material.color.copy(lastHighlighted.userData.originalColor);
+                            lastHighlighted.material.emissive.setHex(0x000000);
+                        }
+                    }
+                    if (/^[A-D]/.test(obj.name)) {
+                        if (obj.userData.isFound) { /* Giữ Cyan */ }
+                        else if (obj.userData.hoverColor) {
+                            obj.material.emissive.copy(obj.userData.hoverColor);
+                            obj.material.emissiveIntensity = 1.0;
+                            obj.material.color.setHex(0x444444);
+                        } else {
+                            obj.material.emissive.setHex(0xff9800);
+                        }
+                        lastHighlighted = obj;
+                    }
+                }
+            } else {
+                document.body.style.cursor = 'default';
+                if (lastHighlighted) {
+                    if (!lastHighlighted.userData.isFound) {
+                        lastHighlighted.material.color.copy(lastHighlighted.userData.originalColor);
+                        lastHighlighted.material.emissive.setHex(0x000000);
+                    }
+                    lastHighlighted = null;
+                }
+            }
+        }
+
+        function onClick(event) {
+            mouse.x = (event.clientX / window.innerWidth) * 2 - 1;
+            mouse.y = -(event.clientY / window.innerHeight) * 2 + 1;
+            raycaster.setFromCamera(mouse, camera);
+            const intersects = raycaster.intersectObjects(scene.children, true);
+            if (intersects.length > 0) {
+                const obj = intersects[0].object;
+                if (obj.isMesh) {
+
+                    // QUAN TRỌNG: CLICK VÀO BẤT CỨ ĐÂU CŨNG RESET MÀU TÌM KIẾM
+                    // (Trừ khi click đúng vào vật đang tìm)
+                    if (searchResults.length > 0 && !obj.userData.isFound) {
+                        resetSearchResults();
+                        // Xóa text trong ô tìm kiếm cho đồng bộ
+                        document.getElementById('searchInput').value = '';
+                        toggleClearBtn();
+                    }
+
+                    if (/^[A-D]/.test(obj.name)) { showInfo(obj.name); focusCamera(obj); }
+                    else {
+                        document.getElementById("infoBox").innerHTML = `
+                                <button class="close-btn" onclick="document.getElementById('infoBox').style.display='none'">✕</button>
+                                <h3>📦 ${obj.name}</h3>
+                                <div class="info-description">Khu vực trống.</div>`;
+                        document.getElementById("infoBox").style.display = "block";
+                    }
+                }
+            }
+        }
+
+        function showInfo(code) {
+            const box = document.getElementById("infoBox");
+            box.innerHTML = `<div class="loading"><div class="spinner"></div><span>Đang tải...</span></div>`;
+            box.style.display = "block";
+
+            fetch(`/api/warehouse/position/${code}`)
+                .then(r => r.json())
+                .then(data => {
+                    const p = data.product;
+                    box.innerHTML = `
+                            <button class="close-btn" onclick="this.parentElement.style.display='none'">✕</button>
+                            <h3>📦 Vị trí ${data.positionCode}</h3>
+                            <div class="info-section">
+                                <div class="info-section-title">📋 Thông tin sản phẩm</div>
+                                <div class="info-line"><b>Tên sản phẩm</b><span>${p?.name ?? "Trống"}</span></div>
+                                <div class="info-line"><b>SKU</b><span>${p?.sku ?? "—"}</span></div>
+                                <div class="info-line"><b>Tồn vị trí</b><span class="stock-badge">${data.quantity}</span></div>
+                            </div>
+                            <div class="info-section">
+                                <div class="info-section-title">💰 Chi tiết giá</div>
+                                <div class="info-line"><b>Đơn vị</b><span>${p?.unit ?? "—"}</span></div>
+                                <div class="info-line"><b>Giá nhập</b><span class="price-highlight">${p?.importPrice?.toLocaleString('vi-VN') ?? "—"} đ</span></div>
+                                <div class="info-line"><b>Giá xuất</b><span class="price-highlight">${p?.exportPrice?.toLocaleString('vi-VN') ?? "—"} đ</span></div>
+                                <div class="info-line"><b>Tồn kho tổng</b><span>${p?.stockQty ?? "—"}</span></div>
+                            </div>
+                            <div class="info-section">
+                                <div class="info-section-title">📝 Mô tả</div>
+                                <div class="info-description">${p?.description || "Không có mô tả"}</div>
+                            </div>
+                            <button class="action-btn" onclick="showAssignForm('${data.positionCode}', ${p?.id || 0}, ${data.quantity})">✏️ Cập nhật / Gán hàng</button>
+                        `;
+                });
+        }
+
+        function showAssignForm(code, currentProductId, currentQty) {
+            const box = document.getElementById("infoBox");
+            box.innerHTML = `
+                    <button class="close-btn" onclick="document.getElementById('infoBox').style.display='none'">✕</button>
+                    <h3>⚙️ Cập nhật ${code}</h3>
+                    <div class="form-group"><label class="form-label">ID Sản phẩm</label><input type="number" id="inputPid" class="form-input" value="${currentProductId || ''}" placeholder="Nhập ID..."></div>
+                    <div class="form-group"><label class="form-label">Số lượng</label><input type="number" id="inputQty" class="form-input" value="${currentQty}" placeholder="Số lượng..."></div>
+                    <div class="btn-row"><button class="action-btn btn-cancel" onclick="showInfo('${code}')">Hủy</button><button class="action-btn" onclick="submitAssignment('${code}')">Lưu</button></div>
+                `;
+        }
+
+        function submitAssignment(code) {
+            const pid = document.getElementById("inputPid").value;
+            const qty = document.getElementById("inputQty").value;
+            if (!pid || !qty) { alert("Thiếu thông tin"); return; }
+            fetch('/api/warehouse/add-product', {
+                method: 'POST', headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ positionCode: code, productID: parseInt(pid), quantity: parseInt(qty) })
+            }).then(r => r.json()).then(r => {
+                if (r.success) { alert("✅ Thành công!"); showInfo(code); const m = scene.children.find(c => c.children && c.children.length > 0); if (m) fetchDataWithFallback(m); }
+                else alert("❌ Lỗi: " + r.message);
+            });
+        }
+
+        function focusCamera(obj) {
+            const box = new THREE.Box3().setFromObject(obj);
+            const center = box.getCenter(new THREE.Vector3());
+            controls.target.copy(center);
+            controls.update();
+        }
+
+        function onWindowResize() {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+        }
+
+        function animate() {
+            requestAnimationFrame(animate);
+
+            // --- HIỆU ỨNG NHẤP NHÁY CHO KẾT QUẢ TÌM KIẾM ---
+            if (searchResults.length > 0) {
+                const time = Date.now() * 0.005; // Tốc độ nháy
+                const intensity = 1.5 + Math.sin(time) * 0.5; // Dao động từ 1.0 đến 2.0
+
+                searchResults.forEach(obj => {
+                    if (obj.userData.isFound) {
+                        obj.material.emissiveIntensity = intensity;
+                    }
+                });
+            }
+            // ------------------------------------------------
+
+            controls.update();
+            renderer.render(scene, camera);
+        }
+    </script>
+</body>
+</html>

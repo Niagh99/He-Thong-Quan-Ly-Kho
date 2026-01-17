@@ -1,0 +1,505 @@
+@model DoAnCoSo.Models.ViewModels.InventoryReportViewModel
+
+@{
+    ViewData["Title"] = "Báo cáo tồn kho";
+}
+
+<style>
+    .inventory-header {
+        background: linear-gradient(135deg, #4299e1 0%, #3182ce 100%);
+        color: white;
+        padding: 2rem 0;
+        margin: -1.5rem -1.5rem 2rem -1.5rem;
+        border-radius: 0 0 20px 20px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .inventory-header::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="inventory-pattern" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="20" height="20" fill="none"/><rect x="2" y="2" width="6" height="6" fill="white" opacity="0.1"/><rect x="12" y="2" width="6" height="6" fill="white" opacity="0.1"/><rect x="2" y="12" width="6" height="6" fill="white" opacity="0.1"/><rect x="12" y="12" width="6" height="6" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23inventory-pattern)"/></svg>');
+        opacity: 0.3;
+    }
+
+    .inventory-header .container {
+        position: relative;
+        z-index: 1;
+    }
+
+    .filter-card {
+        background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+        border: none;
+        border-radius: 20px;
+        box-shadow: 0 8px 25px rgba(66, 153, 225, 0.15);
+        margin-bottom: 2rem;
+        overflow: hidden;
+    }
+
+    .filter-card .card-header {
+        background: rgba(255,255,255,0.3);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+        font-weight: 600;
+        padding: 1.25rem 1.5rem;
+    }
+
+    .data-card {
+        background: white;
+        border: none;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .data-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+
+    .data-card .card-header {
+        background: linear-gradient(135deg, #4299e1 0%, #3182ce 100%);
+        color: white;
+        border: none;
+        padding: 1.5rem 2rem;
+        position: relative;
+    }
+
+    .data-card .card-header::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 100px;
+        height: 100%;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" opacity="0.1"><path d="M19 7H16V6C16 4.9 15.1 4 14 4H10C8.9 4 8 4.9 8 6V7H5C4.4 7 4 7.4 4 8S4.4 9 5 9H6V19C6 20.1 6.9 21 8 21H16C17.1 21 18 20.1 18 19V9H19C19.6 9 20 8.6 20 8S19.6 7 19 7ZM10 6H14V7H10V6Z"/></svg>') no-repeat center;
+        background-size: 40px;
+    }
+
+    .inventory-table {
+        margin: 0;
+    }
+
+    .inventory-table thead th {
+        background: linear-gradient(45deg, #dbeafe, #bfdbfe);
+        color: #1e40af;
+        border: none;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        letter-spacing: 0.5px;
+        padding: 1rem 0.75rem;
+    }
+
+    .inventory-table tbody tr {
+        transition: all 0.3s ease;
+        border-bottom: 1px solid #f1f3f4;
+    }
+
+    .inventory-table tbody tr:hover {
+        background: linear-gradient(45deg, #f0f9ff, #e0f2fe);
+        transform: scale(1.01);
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .inventory-table tbody td {
+        padding: 1rem 0.75rem;
+        vertical-align: middle;
+        border: none;
+    }
+
+    .product-link {
+        color: #2d3748;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s ease;
+    }
+
+    .product-link:hover {
+        color: #4299e1;
+        text-decoration: underline;
+    }
+
+    .stock-status {
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .status-out-of-stock {
+        background: linear-gradient(45deg, #f56565, #e53e3e);
+        color: white;
+    }
+
+    .status-low-stock {
+        background: linear-gradient(45deg, #ed8936, #dd6b20);
+        color: white;
+    }
+
+    .status-in-stock {
+        background: linear-gradient(45deg, #48bb78, #38a169);
+        color: white;
+    }
+
+    .filter-input {
+        border-radius: 12px;
+        border: 2px solid transparent;
+        padding: 0.75rem 1rem;
+        transition: all 0.3s ease;
+        background: rgba(255,255,255,0.9);
+    }
+
+    .filter-input:focus {
+        border-color: #4299e1;
+        box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.1);
+        background: white;
+    }
+
+    .filter-btn {
+        background: linear-gradient(45deg, #4299e1, #3182ce);
+        border: none;
+        border-radius: 12px;
+        color: white;
+        font-weight: 600;
+        padding: 0.75rem 1.5rem;
+        transition: all 0.3s ease;
+    }
+
+    .filter-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(66, 153, 225, 0.4);
+        color: white;
+    }
+
+    .back-btn {
+        background: linear-gradient(45deg, #718096, #4a5568);
+        border: none;
+        border-radius: 12px;
+        color: white;
+        font-weight: 600;
+        padding: 0.75rem 1.5rem;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .back-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(113, 128, 150, 0.4);
+        color: white;
+    }
+
+    .print-btn {
+        background: linear-gradient(45deg, #2d3748, #1a202c);
+        border: 1px solid rgba(255,255,255,0.2);
+        border-radius: 12px;
+        color: white;
+        font-weight: 600;
+        padding: 0.75rem 1.5rem;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .print-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(45, 55, 72, 0.4);
+        color: white;
+    }
+
+    .no-data-message {
+        text-align: center;
+        padding: 3rem 2rem;
+        background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+        border-radius: 15px;
+        margin: 2rem 0;
+    }
+
+    .no-data-icon {
+        font-size: 3rem;
+        color: #a0aec0;
+        margin-bottom: 1rem;
+    }
+
+    .stock-value {
+        font-weight: 700;
+        color: #2d3748;
+    }
+
+    .category-badge {
+        background: linear-gradient(45deg, #e2e8f0, #cbd5e0);
+        color: #4a5568;
+        padding: 0.25rem 0.75rem;
+        border-radius: 12px;
+        font-size: 0.85rem;
+        font-weight: 500;
+    }
+
+    @@keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .inventory-row {
+        animation: fadeInUp 0.6s ease forwards;
+    }
+
+    @@media (max-width: 768px) {
+        .inventory-header {
+            padding: 1.5rem 0;
+            margin: -1rem -1rem 1.5rem -1rem;
+        }
+        
+        .filter-card .card-body {
+            padding: 1.5rem;
+        }
+        
+        .stock-status {
+            font-size: 0.75rem;
+            padding: 0.4rem 0.8rem;
+        }
+    }
+</style>
+
+<div class="inventory-header">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center">
+            <div>
+                <h1 class="mb-2"><i class="fas fa-boxes me-3"></i>Báo cáo tồn kho</h1>
+                <p class="mb-0 opacity-75">Theo dõi và quản lý mức tồn kho sản phẩm</p>
+            </div>
+            <div class="d-none d-md-block">
+                <div class="d-flex gap-2">
+                    <a asp-action="Index" class="back-btn">
+                        <i class="fas fa-arrow-left"></i> Quay lại
+                    </a>
+                    <a href="javascript:window.print();" class="print-btn">
+                        <i class="fas fa-print"></i> In báo cáo
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="d-md-none mt-3">
+            <div class="d-flex gap-2">
+                <a asp-action="Index" class="back-btn flex-fill justify-content-center">
+                    <i class="fas fa-arrow-left"></i> Quay lại
+                </a>
+                <a href="javascript:window.print();" class="print-btn flex-fill justify-content-center">
+                    <i class="fas fa-print"></i> In
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="filter-card">
+    <div class="card-header">
+        <i class="fas fa-filter me-2"></i>Bộ lọc tồn kho
+    </div>
+    <div class="card-body">
+        <form asp-action="Inventory" method="get" class="row g-3">
+            <div class="col-md-4">
+                <label asp-for="CategoryID" class="form-label fw-semibold">Danh mục sản phẩm</label>
+                <select asp-for="CategoryID" class="form-select filter-input" asp-items="@(new SelectList(Model.Categories, "CategoryID", "CategoryName"))">
+                    <option value="">🏷️ Tất cả danh mục</option>
+                </select>
+            </div>
+            <div class="col-md-3">
+                <label asp-for="LowStockThreshold" class="form-label fw-semibold">Ngưỡng tồn kho thấp</label>
+                <input asp-for="LowStockThreshold" class="form-control filter-input" type="number" min="1" max="1000" placeholder="Nhập ngưỡng..." />
+            </div>
+            <div class="col-md-3 d-flex align-items-end">
+                <div class="form-check">
+                    <input asp-for="ShowLowStockOnly" class="form-check-input" type="checkbox" />
+                    <label asp-for="ShowLowStockOnly" class="form-check-label fw-semibold">
+                        ⚠️ Chỉ hiển thị tồn kho thấp
+                    </label>
+                </div>
+            </div>
+            <div class="col-md-2 d-flex align-items-end">
+                <button type="submit" class="btn filter-btn w-100">
+                    <i class="fas fa-search me-1"></i> Lọc
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="data-card">
+    <div class="card-header d-flex justify-content-between align-items-center">
+        <h5 class="mb-0"><i class="fas fa-list me-2"></i>Danh sách tồn kho</h5>
+        <span class="badge bg-light text-dark fs-6">@Model.Products.Count sản phẩm</span>
+    </div>
+    <div class="card-body p-0">
+        @if (Model.Products.Any())
+        {
+            <div class="table-responsive">
+                <table class="table inventory-table mb-0">
+                    <thead>
+                        <tr>
+                            <th><i class="fas fa-box me-1"></i>Sản phẩm</th>
+                            <th><i class="fas fa-barcode me-1"></i>Mã SP</th>
+                            <th><i class="fas fa-tags me-1"></i>Danh mục</th>
+                            <th class="text-end"><i class="fas fa-dollar-sign me-1"></i>Giá</th>
+                            <th class="text-end"><i class="fas fa-arrow-down me-1"></i>Tổng nhập</th>
+                            <th class="text-end"><i class="fas fa-arrow-up me-1"></i>Tổng xuất</th>
+                            <th class="text-end"><i class="fas fa-warehouse me-1"></i>Tồn kho</th>
+                            <th class="text-end"><i class="fas fa-calculator me-1"></i>Giá trị</th>
+                            <th><i class="fas fa-info-circle me-1"></i>Trạng thái</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var product in Model.Products.OrderBy(p => p.CategoryName).ThenBy(p => p.ProductName))
+                        {
+                            <tr class="inventory-row" style="animation-delay: @(Model.Products.ToList().IndexOf(product) * 0.05)s;">
+                                <td>
+                                    <a asp-controller="Inventory" asp-action="ProductHistory" asp-route-id="@product.ProductID" class="product-link">
+                                        @product.ProductName
+                                    </a>
+                                </td>
+                                <td>
+                                    <code class="text-muted">#@product.ProductID</code>
+                                </td>
+                                <td>
+                                    <span class="category-badge">@product.CategoryName</span>
+                                </td>
+                                <td class="text-end">
+                                    <span class="fw-semibold">@product.Price.ToString("C")</span>
+                                </td>
+                                <td class="text-end">
+                                    <span class="fw-bold text-success">@product.TotalImported</span>
+                                </td>
+                                <td class="text-end">
+                                    <span class="fw-bold text-danger">@product.TotalExported</span>
+                                </td>
+                                <td class="text-end">
+                                    <span class="fw-bold text-primary fs-5">@product.CurrentStock</span>
+                                </td>
+                                <td class="text-end">
+                                    <span class="stock-value">@((product.CurrentStock * product.Price).ToString("C"))</span>
+                                </td>
+                                <td>
+                                    @if (product.CurrentStock <= 0)
+                                    {
+                                        <span class="stock-status status-out-of-stock">
+                                            <i class="fas fa-times-circle"></i>
+                                            Hết hàng
+                                        </span>
+                                    }
+                                    else if (product.IsLowStock(Model.LowStockThreshold))
+                                    {
+                                        <span class="stock-status status-low-stock">
+                                            <i class="fas fa-exclamation-triangle"></i>
+                                            Tồn kho thấp
+                                        </span>
+                                    }
+                                    else
+                                    {
+                                        <span class="stock-status status-in-stock">
+                                            <i class="fas fa-check-circle"></i>
+                                            Còn hàng
+                                        </span>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                    <tfoot class="table-dark">
+                        <tr>
+                            <th colspan="4" class="text-end">Tổng cộng:</th>
+                            <th class="text-end">
+                                <span class="fs-5 fw-bold">@Model.Products.Sum(p => p.TotalImported)</span>
+                            </th>
+                            <th class="text-end">
+                                <span class="fs-5 fw-bold">@Model.Products.Sum(p => p.TotalExported)</span>
+                            </th>
+                            <th class="text-end">
+                                <span class="fs-5 fw-bold">@Model.Products.Sum(p => p.CurrentStock)</span>
+                            </th>
+                            <th class="text-end">
+                                <span class="fs-5 fw-bold">@Model.Products.Sum(p => p.CurrentStock * p.Price).ToString("C")</span>
+                            </th>
+                            <th></th>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        }
+        else
+        {
+            <div class="no-data-message">
+                <div class="no-data-icon">
+                    <i class="fas fa-boxes"></i>
+                </div>
+                <h5 class="text-muted">Không tìm thấy sản phẩm nào</h5>
+                <p class="text-muted mb-3">Không có sản phẩm nào phù hợp với điều kiện lọc của bạn.</p>
+                <p class="text-muted">Hãy thử điều chỉnh bộ lọc hoặc bỏ chọn "Chỉ hiển thị tồn kho thấp".</p>
+            </div>
+        }
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Add loading state to filter button
+        const filterForm = document.querySelector('form[asp-action="Inventory"]');
+        const filterBtn = document.querySelector('.filter-btn');
+        
+        if (filterForm && filterBtn) {
+            filterForm.addEventListener('submit', function() {
+                filterBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-1"></i> Đang lọc...';
+                filterBtn.disabled = true;
+            });
+        }
+        
+        // Animate inventory rows
+        const rows = document.querySelectorAll('.inventory-row');
+        rows.forEach((row, index) => {
+            row.style.animationDelay = `${index * 0.05}s`;
+        });
+        
+        // Add hover effects to status badges
+        const statusBadges = document.querySelectorAll('.stock-status');
+        statusBadges.forEach(badge => {
+            badge.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.1)';
+            });
+            
+            badge.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1)';
+            });
+        });
+        
+        // Highlight low stock and out of stock items
+        const lowStockRows = document.querySelectorAll('.status-low-stock, .status-out-of-stock');
+        lowStockRows.forEach(status => {
+            const row = status.closest('tr');
+            if (status.classList.contains('status-out-of-stock')) {
+                row.style.borderLeft = '4px solid #f56565';
+            } else if (status.classList.contains('status-low-stock')) {
+                row.style.borderLeft = '4px solid #ed8936';
+            }
+        });
+    });
+</script> 

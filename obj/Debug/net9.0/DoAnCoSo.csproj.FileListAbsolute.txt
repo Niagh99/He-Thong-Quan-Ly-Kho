@@ -1,0 +1,1691 @@
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\appsettings.Development.json
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\appsettings.json
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.staticwebassets.runtime.json
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.staticwebassets.endpoints.json
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.exe
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.deps.json
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.runtimeconfig.json
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.pdb
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Azure.Core.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Azure.Identity.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ClosedXML.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ClosedXML.Parser.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DocumentFormat.OpenXml.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DocumentFormat.OpenXml.Framework.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ExcelNumberFormat.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Humanizer.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.UI.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Build.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\MySqlConnector.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Common.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Configuration.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Frameworks.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.LibraryModel.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Packaging.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.ProjectModel.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Protocol.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Versioning.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Pomelo.EntityFrameworkCore.MySql.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\RBush.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\SixLabors.Fonts.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.ClientModel.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.CodeDom.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Private.Windows.Core.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.IO.Packaging.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Memory.Data.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zxing.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ZXing.Windows.Compatibility.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\af\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ar\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\az\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\bg\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\da\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\el\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fa\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\he\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\hr\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\hu\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\hy\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\id\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\is\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ku\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\lv\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\mt\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\nb\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\nl\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ro\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\sk\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\sl\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\sr\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\sv\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\uk\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\vi\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win\lib\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.csproj.AssemblyReference.cache
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.GeneratedMSBuildEditorConfig.editorconfig
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.AssemblyInfoInputs.cache
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.AssemblyInfo.cs
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.csproj.CoreCompileInputs.cache
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.MvcApplicationPartsAssemblyInfo.cs
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.MvcApplicationPartsAssemblyInfo.cache
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.RazorAssemblyInfo.cache
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.RazorAssemblyInfo.cs
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\scopedcss\bundle\DoAnCoSo.styles.css
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\scopedcss\projectbundle\DoAnCoSo.bundle.scp.css
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ofa40bqe71-b9sayid5wm.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\j9swiz3yzq-90yqlj465b.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\vltxs1u3vm-xtxxf3hu2r.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\14ipv7q33s-bqjiyaj88i.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\rh65p086id-c2jlpeoesf.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\eb27mqwgz2-erw9l3u2r3.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\9glsckmvxo-aexeepp0ev.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\hh8ihyobdx-d7shbmvgxk.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\bww8ud00yd-ausgxo2sd3.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\edcrak57d7-k8d9w2qqmf.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\sf8kf2lula-cosvhxvwiu.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\3tzsqhslk9-ub07r2b239.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\oxk5o6czdw-fvhpjtyr6v.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\k8b25g0zwc-b7pk76d08c.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\8axix7wldr-fsbi9cje9m.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\d5z9sfpxbi-rzd6atqjts.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\u8428c4e9i-ee0r1s7dh0.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\tg53r17ghy-dxx9fxp4il.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\nlrl0f3xs3-jd9uben2k1.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\1fc4q00scq-khv3u5hwcm.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\8xykfy6qmd-r4e9w2rdcm.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\vsrbd71spn-lcd1t2u6c8.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\cynp17w084-c2oey78nd0.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\7o8oyvng68-tdbxkamptv.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\h9vwtoirpy-j5mq2jizvt.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\o5k23vqhrk-06098lyss8.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\iznc766avz-nvvlpmu67g.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ns4583i71s-s35ty4nyc5.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\47012z8l2l-pj5nd1wqec.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\4vzefxwp2m-46ein0sx1k.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\bh4v3mdph9-v0zj4ognzu.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\l186vlgaag-37tfw0ft22.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\rsc7qacj1u-hrwsygsryq.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\z408qb6q7a-pk9g2wxc8p.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\qfr28sqcy1-ft3s53vfgj.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\0k1i85ntyh-6cfz1n2cew.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\xa379ftczi-6pdc2jztkx.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\lr5hmrr0j7-493y06b0oq.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ivy2s9gwh5-iovd86k7lj.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\higufxz8op-vr1egmr9el.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\s3tglgz8hr-kbrnm935zg.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\vw9sls9bhj-jj8uyg4cgr.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ym8tkpcl2i-y7v9cxd14o.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zzna4nrm5w-notf2xhcfb.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\igscs4x0yk-h1s4sie4z3.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zap00c0tb5-63fj8s7r0e.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\pogzkicjpz-0j3bgjxly4.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\j3hwsq15kh-47otxtyo56.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\q3naettu8c-4v8eqarkd7.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ldxy2n3w6q-356vix0kms.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ypthv7q62w-83jwlth58m.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\t6e3b82hrf-mrlpezrjn3.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\uocis9wxbx-lzl9nlhx6b.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\2tikzqlmtu-ag7o75518u.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\9muusbdg0a-x0q3zqp4vz.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\tpsq5dibur-0i3buxo5is.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\t0qo7o574p-o1o13a6vjx.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\b9lhb08218-ttgo8qnofa.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\a3ygkwa5zy-2z0ns9nrw6.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\nezrqnk58p-muycvpuwrr.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\v0zgfp0y55-87fc7y1x7t.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\yfc7ypekbg-mlv21k5csn.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\9klqxh83hg-qvcxcrdcw1.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\dxzp0e4k0t-61n19gt1b8.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\5a44dk3x58-xtxxf3hu2r.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\z8xf246x9l-bqjiyaj88i.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\tzvrffsm9c-c2jlpeoesf.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\x44zc065al-erw9l3u2r3.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\za3todb6a7-aexeepp0ev.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\la07jwrveo-d7shbmvgxk.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\2309cp4k0o-ausgxo2sd3.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zp2sg3lgzl-k8d9w2qqmf.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\qt2a2ww7gk-cosvhxvwiu.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ka5iviuvmd-ub07r2b239.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\p4yash388h-fvhpjtyr6v.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\dxt4urxr9r-b7pk76d08c.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\cyvtbadyj3-fsbi9cje9m.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\8m906an6pu-rzd6atqjts.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\2insrz1c8i-ee0r1s7dh0.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\oyiwf377x5-dxx9fxp4il.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\6n5lhgx8e2-jd9uben2k1.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\4me8luaca6-khv3u5hwcm.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\xlhco32f10-r4e9w2rdcm.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\w62ol1avbq-lcd1t2u6c8.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\3hrgeid87t-c2oey78nd0.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\qacq7v1m3h-tdbxkamptv.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\qwdjj6t2lk-j5mq2jizvt.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\3tn6fiy1zq-06098lyss8.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ae6g7qdmgr-nvvlpmu67g.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\oddb79wpez-s35ty4nyc5.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\icwi7kqo7t-pj5nd1wqec.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\8tbtw77ll1-46ein0sx1k.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\poc5gfrrck-v0zj4ognzu.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\j2o8xsalm1-37tfw0ft22.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\h9il6tewww-hrwsygsryq.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\x2392kxdet-pk9g2wxc8p.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\vwfrdu6yju-ft3s53vfgj.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\3bxls9wpzb-6cfz1n2cew.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\gfhpcv204z-6pdc2jztkx.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\9u93u1pfsf-493y06b0oq.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\6yzv491yel-iovd86k7lj.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\7nyntfwhl3-vr1egmr9el.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\bmj6kcirr4-kbrnm935zg.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\qj44wte85r-jj8uyg4cgr.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\68tfouu91c-y7v9cxd14o.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\nqizj2gynq-notf2xhcfb.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\27fm85um1z-h1s4sie4z3.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\r4dcbofrxj-63fj8s7r0e.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\tb4xrsn4jy-0j3bgjxly4.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\r0l3yadsmr-47otxtyo56.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zc66775tyd-4v8eqarkd7.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\h3envk9vrg-356vix0kms.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\925exkzlq1-83jwlth58m.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\irf8at1ss7-mrlpezrjn3.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\7hotrc9gi7-lzl9nlhx6b.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ed4hfecap9-ag7o75518u.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\2496kcml6l-x0q3zqp4vz.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\s006m8j0z4-0i3buxo5is.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\7ssl40ymvj-o1o13a6vjx.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\tc7g5cggdv-ttgo8qnofa.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\bjzq099ce2-2z0ns9nrw6.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\6ecmy5rjyy-muycvpuwrr.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\bgp5liwtjj-87fc7y1x7t.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\dxwcrc45ge-mlv21k5csn.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\otw4uvmdam-42f5q7boj4.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\4x5hacx7fm-qqbgifth3q.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\jhxsjuu35d-7y8whsl4fb.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\7ss62qrtvc-7y8whsl4fb.gz
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\staticwebassets.build.json
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\staticwebassets.development.json
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.csproj.Up2Date
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\refint\DoAnCoSo.dll
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.pdb
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.genruntimeconfig.cache
+D:\abc_new\DoAnCoSo (1)\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\ref\DoAnCoSo.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\appsettings.Development.json
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\appsettings.json
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.staticwebassets.runtime.json
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.staticwebassets.endpoints.json
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.exe
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.deps.json
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.runtimeconfig.json
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.pdb
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Azure.Core.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Azure.Identity.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ClosedXML.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ClosedXML.Parser.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DocumentFormat.OpenXml.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DocumentFormat.OpenXml.Framework.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ExcelNumberFormat.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Humanizer.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.UI.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Build.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\MySqlConnector.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Common.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Configuration.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Frameworks.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.LibraryModel.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Packaging.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.ProjectModel.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Protocol.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Versioning.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\RBush.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\SixLabors.Fonts.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.ClientModel.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.CodeDom.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Private.Windows.Core.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.IO.Packaging.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zxing.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ZXing.Windows.Compatibility.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\af\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ar\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\az\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\bg\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\da\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\el\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fa\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\he\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\hr\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\hu\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\hy\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\id\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\is\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ku\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\lv\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\mt\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\nb\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\nl\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ro\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\sk\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\sl\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\sr\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\sv\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\uk\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\vi\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win\lib\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.csproj.AssemblyReference.cache
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.AssemblyInfoInputs.cache
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.AssemblyInfo.cs
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.csproj.CoreCompileInputs.cache
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.MvcApplicationPartsAssemblyInfo.cs
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.MvcApplicationPartsAssemblyInfo.cache
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.RazorAssemblyInfo.cache
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.RazorAssemblyInfo.cs
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\scopedcss\bundle\DoAnCoSo.styles.css
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\scopedcss\projectbundle\DoAnCoSo.bundle.scp.css
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ofa40bqe71-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\j9swiz3yzq-{0}-90yqlj465b-90yqlj465b.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\vltxs1u3vm-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\14ipv7q33s-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\rh65p086id-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\eb27mqwgz2-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\9glsckmvxo-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\hh8ihyobdx-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\bww8ud00yd-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\edcrak57d7-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\sf8kf2lula-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\3tzsqhslk9-{0}-ub07r2b239-ub07r2b239.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\oxk5o6czdw-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\k8b25g0zwc-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\8axix7wldr-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\d5z9sfpxbi-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\u8428c4e9i-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\tg53r17ghy-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\nlrl0f3xs3-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\1fc4q00scq-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\8xykfy6qmd-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\vsrbd71spn-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\cynp17w084-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\7o8oyvng68-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\h9vwtoirpy-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\o5k23vqhrk-{0}-06098lyss8-06098lyss8.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\iznc766avz-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ns4583i71s-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\47012z8l2l-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\4vzefxwp2m-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\bh4v3mdph9-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\l186vlgaag-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\rsc7qacj1u-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\z408qb6q7a-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\qfr28sqcy1-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\0k1i85ntyh-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\xa379ftczi-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\lr5hmrr0j7-{0}-493y06b0oq-493y06b0oq.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ivy2s9gwh5-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\higufxz8op-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\s3tglgz8hr-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\vw9sls9bhj-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ym8tkpcl2i-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zzna4nrm5w-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\igscs4x0yk-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zap00c0tb5-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\pogzkicjpz-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\j3hwsq15kh-{0}-47otxtyo56-47otxtyo56.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\q3naettu8c-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ldxy2n3w6q-{0}-356vix0kms-356vix0kms.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ypthv7q62w-{0}-83jwlth58m-83jwlth58m.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\t6e3b82hrf-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\uocis9wxbx-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\2tikzqlmtu-{0}-ag7o75518u-ag7o75518u.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\9muusbdg0a-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\tpsq5dibur-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\t0qo7o574p-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\b9lhb08218-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\a3ygkwa5zy-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\nezrqnk58p-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\v0zgfp0y55-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\yfc7ypekbg-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\vjjg94qlss-{0}-qvcxcrdcw1-qvcxcrdcw1.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\xryeemk8r4-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\f1ehkkfehr-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\knc7gfp2ka-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zryuca1dvj-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\bejxdzi42v-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\kmkb6l1afa-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\8zkzis4xuy-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\6ui51trmc9-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\j72xp24v3m-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\kvgmfdgvq3-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\m7g3s49so1-{0}-ub07r2b239-ub07r2b239.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\21ayyp32zi-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\j0ay4mzd3c-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\26lhcfoiiz-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\njv3yio5w2-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\p43klgoq8g-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\pprw5a6jlv-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\6pcj3w6eal-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\96ijyjl1s6-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\4ws5s1q89c-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\bcns655s96-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ywbz1w7mhv-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\9dgxo6jfo2-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\1kfzu2arpz-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\1n84j3nak8-{0}-06098lyss8-06098lyss8.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\w334h9trw8-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\qbqmzfsxsf-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\23gwz8vxdo-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zu1u1fnrtn-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zymbg4lrwz-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\w04w9e6dev-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zdimtty0sf-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\147t7wigpj-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\7cghtjpfx9-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\uhjdi59pb6-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\s36c0v3z5q-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\j8in3n6b96-{0}-493y06b0oq-493y06b0oq.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\n4swi0thak-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\sxiozxwxc5-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\02jbmnezme-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\wva97lj6kg-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\9ra35wtlcz-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\qk9fquy15j-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\w9rf4qlmc7-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\v6exaq069t-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\8d913moq8j-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\txftq1xrkm-{0}-47otxtyo56-47otxtyo56.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\qpkxdf8d9v-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\bt8usfk1tc-{0}-356vix0kms-356vix0kms.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\gujbf2s9cd-{0}-83jwlth58m-83jwlth58m.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ch4ngb263h-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\fgb64b1xz2-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\glqd6sgpfo-{0}-ag7o75518u-ag7o75518u.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\yp9s2gwfk6-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\9i6mp5zf06-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\mitmq0frd5-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\r3q0nbnpls-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\n7a2a7dk3z-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\gm1lghlkzc-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\mlxfgayxpg-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\r5d65ijlx5-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\80wjco3lp4-{0}-scf9q3zpto-scf9q3zpto.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\dk5rg1qve4-{0}-scf9q3zpto-scf9q3zpto.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\staticwebassets.build.json
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\staticwebassets.development.json
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\swae.build.ex.cache
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.csproj.Up2Date
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\refint\DoAnCoSo.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.pdb
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.genruntimeconfig.cache
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\ref\DoAnCoSo.dll
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zhl2yf3lwe-{0}-43xu56zoic-43xu56zoic.gz
+C:\Downloads\Test\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\z6rjq5vm52-{0}-xnq4sans3z-xnq4sans3z.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\appsettings.Development.json
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\appsettings.json
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.staticwebassets.runtime.json
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.staticwebassets.endpoints.json
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.exe
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.deps.json
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.runtimeconfig.json
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.pdb
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Azure.Core.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Azure.Identity.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ClosedXML.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ClosedXML.Parser.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DocumentFormat.OpenXml.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DocumentFormat.OpenXml.Framework.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ExcelNumberFormat.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Humanizer.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.UI.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Build.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\MySqlConnector.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Common.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Configuration.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Frameworks.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.LibraryModel.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Packaging.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.ProjectModel.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Protocol.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Versioning.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Pomelo.EntityFrameworkCore.MySql.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\RBush.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\SixLabors.Fonts.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.ClientModel.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.CodeDom.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Private.Windows.Core.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.IO.Packaging.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Memory.Data.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zxing.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ZXing.Windows.Compatibility.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\af\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ar\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\az\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\bg\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\da\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\el\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fa\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\he\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\hr\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\hu\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\hy\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\id\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\is\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ku\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\lv\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\mt\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\nb\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\nl\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ro\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\sk\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\sl\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\sr\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\sv\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\uk\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\vi\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win\lib\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.csproj.AssemblyReference.cache
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.GeneratedMSBuildEditorConfig.editorconfig
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.AssemblyInfoInputs.cache
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.AssemblyInfo.cs
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.csproj.CoreCompileInputs.cache
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.MvcApplicationPartsAssemblyInfo.cs
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.MvcApplicationPartsAssemblyInfo.cache
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.RazorAssemblyInfo.cache
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.RazorAssemblyInfo.cs
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\scopedcss\bundle\DoAnCoSo.styles.css
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\scopedcss\projectbundle\DoAnCoSo.bundle.scp.css
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ofa40bqe71-{0}-b9sayid5wm-b9sayid5wm.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\j9swiz3yzq-{0}-90yqlj465b-90yqlj465b.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\vltxs1u3vm-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\14ipv7q33s-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\rh65p086id-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\eb27mqwgz2-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\9glsckmvxo-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\hh8ihyobdx-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\bww8ud00yd-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\edcrak57d7-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\sf8kf2lula-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\3tzsqhslk9-{0}-ub07r2b239-ub07r2b239.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\oxk5o6czdw-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\k8b25g0zwc-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\8axix7wldr-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\d5z9sfpxbi-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\u8428c4e9i-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\tg53r17ghy-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\nlrl0f3xs3-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\1fc4q00scq-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\8xykfy6qmd-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\vsrbd71spn-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\cynp17w084-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\7o8oyvng68-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\h9vwtoirpy-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\o5k23vqhrk-{0}-06098lyss8-06098lyss8.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\iznc766avz-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ns4583i71s-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\47012z8l2l-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\4vzefxwp2m-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\bh4v3mdph9-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\l186vlgaag-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\rsc7qacj1u-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\z408qb6q7a-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\qfr28sqcy1-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\0k1i85ntyh-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\xa379ftczi-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\lr5hmrr0j7-{0}-493y06b0oq-493y06b0oq.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ivy2s9gwh5-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\higufxz8op-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\s3tglgz8hr-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\vw9sls9bhj-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ym8tkpcl2i-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zzna4nrm5w-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\igscs4x0yk-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zap00c0tb5-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\pogzkicjpz-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\j3hwsq15kh-{0}-47otxtyo56-47otxtyo56.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\q3naettu8c-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ldxy2n3w6q-{0}-356vix0kms-356vix0kms.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ypthv7q62w-{0}-83jwlth58m-83jwlth58m.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\t6e3b82hrf-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\uocis9wxbx-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\2tikzqlmtu-{0}-ag7o75518u-ag7o75518u.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\9muusbdg0a-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\tpsq5dibur-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\t0qo7o574p-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\b9lhb08218-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\a3ygkwa5zy-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\nezrqnk58p-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\v0zgfp0y55-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\yfc7ypekbg-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\vjjg94qlss-{0}-qvcxcrdcw1-qvcxcrdcw1.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\xryeemk8r4-{0}-61n19gt1b8-61n19gt1b8.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\f1ehkkfehr-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\knc7gfp2ka-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zryuca1dvj-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\bejxdzi42v-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\kmkb6l1afa-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\8zkzis4xuy-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\6ui51trmc9-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\j72xp24v3m-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\kvgmfdgvq3-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\m7g3s49so1-{0}-ub07r2b239-ub07r2b239.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\21ayyp32zi-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\j0ay4mzd3c-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\26lhcfoiiz-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\njv3yio5w2-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\p43klgoq8g-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\pprw5a6jlv-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\6pcj3w6eal-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\96ijyjl1s6-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\4ws5s1q89c-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\bcns655s96-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ywbz1w7mhv-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\9dgxo6jfo2-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\1kfzu2arpz-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\1n84j3nak8-{0}-06098lyss8-06098lyss8.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\w334h9trw8-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\qbqmzfsxsf-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\23gwz8vxdo-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zu1u1fnrtn-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zymbg4lrwz-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\w04w9e6dev-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zdimtty0sf-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\147t7wigpj-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\7cghtjpfx9-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\uhjdi59pb6-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\s36c0v3z5q-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\j8in3n6b96-{0}-493y06b0oq-493y06b0oq.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\n4swi0thak-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\sxiozxwxc5-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\02jbmnezme-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\wva97lj6kg-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\9ra35wtlcz-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\qk9fquy15j-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\w9rf4qlmc7-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\v6exaq069t-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\8d913moq8j-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\txftq1xrkm-{0}-47otxtyo56-47otxtyo56.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\qpkxdf8d9v-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\bt8usfk1tc-{0}-356vix0kms-356vix0kms.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\gujbf2s9cd-{0}-83jwlth58m-83jwlth58m.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ch4ngb263h-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\fgb64b1xz2-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\glqd6sgpfo-{0}-ag7o75518u-ag7o75518u.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\yp9s2gwfk6-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\9i6mp5zf06-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\mitmq0frd5-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\r3q0nbnpls-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\n7a2a7dk3z-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\gm1lghlkzc-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\mlxfgayxpg-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\r5d65ijlx5-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\z6rjq5vm52-{0}-xnq4sans3z-xnq4sans3z.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\80wjco3lp4-{0}-scf9q3zpto-scf9q3zpto.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\dk5rg1qve4-{0}-scf9q3zpto-scf9q3zpto.gz
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\staticwebassets.build.json
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\staticwebassets.development.json
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\swae.build.ex.cache
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.csproj.Up2Date
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\refint\DoAnCoSo.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.pdb
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.genruntimeconfig.cache
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\ref\DoAnCoSo.dll
+D:\DEMO\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zhl2yf3lwe-{0}-m6hrfrqp4h-m6hrfrqp4h.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\appsettings.Development.json
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\appsettings.json
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.staticwebassets.runtime.json
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.staticwebassets.endpoints.json
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.exe
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.deps.json
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.runtimeconfig.json
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DoAnCoSo.pdb
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Azure.Core.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Azure.Identity.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ClosedXML.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ClosedXML.Parser.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DocumentFormat.OpenXml.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\DocumentFormat.OpenXml.Framework.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ExcelNumberFormat.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Humanizer.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.UI.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Build.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\MySqlConnector.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Common.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Configuration.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Frameworks.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.LibraryModel.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Packaging.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.ProjectModel.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Protocol.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\NuGet.Versioning.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\Pomelo.EntityFrameworkCore.MySql.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\RBush.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\SixLabors.Fonts.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.ClientModel.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.CodeDom.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Private.Windows.Core.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.IO.Packaging.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Memory.Data.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zxing.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ZXing.Windows.Compatibility.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\af\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ar\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\az\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\bg\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\da\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\el\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fa\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\he\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\hr\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\hu\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\hy\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\id\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\is\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ku\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\lv\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\mt\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\nb\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\nl\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ro\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\sk\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\sl\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\sr\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\sv\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\uk\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\vi\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win\lib\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.csproj.AssemblyReference.cache
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.GeneratedMSBuildEditorConfig.editorconfig
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.AssemblyInfoInputs.cache
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.AssemblyInfo.cs
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.csproj.CoreCompileInputs.cache
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.MvcApplicationPartsAssemblyInfo.cs
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.MvcApplicationPartsAssemblyInfo.cache
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.RazorAssemblyInfo.cache
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.RazorAssemblyInfo.cs
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\scopedcss\bundle\DoAnCoSo.styles.css
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\scopedcss\projectbundle\DoAnCoSo.bundle.scp.css
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ofa40bqe71-{0}-b9sayid5wm-b9sayid5wm.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\j9swiz3yzq-{0}-90yqlj465b-90yqlj465b.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\vltxs1u3vm-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\14ipv7q33s-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\rh65p086id-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\eb27mqwgz2-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\9glsckmvxo-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\hh8ihyobdx-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\bww8ud00yd-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\edcrak57d7-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\sf8kf2lula-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\3tzsqhslk9-{0}-ub07r2b239-ub07r2b239.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\oxk5o6czdw-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\k8b25g0zwc-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\8axix7wldr-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\d5z9sfpxbi-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\u8428c4e9i-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\tg53r17ghy-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\nlrl0f3xs3-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\1fc4q00scq-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\8xykfy6qmd-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\vsrbd71spn-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\cynp17w084-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\7o8oyvng68-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\h9vwtoirpy-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\o5k23vqhrk-{0}-06098lyss8-06098lyss8.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\iznc766avz-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ns4583i71s-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\47012z8l2l-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\4vzefxwp2m-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\bh4v3mdph9-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\l186vlgaag-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\rsc7qacj1u-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\z408qb6q7a-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\qfr28sqcy1-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\0k1i85ntyh-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\xa379ftczi-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\lr5hmrr0j7-{0}-493y06b0oq-493y06b0oq.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ivy2s9gwh5-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\higufxz8op-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\s3tglgz8hr-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\vw9sls9bhj-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ym8tkpcl2i-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zzna4nrm5w-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\igscs4x0yk-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zap00c0tb5-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\pogzkicjpz-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\j3hwsq15kh-{0}-47otxtyo56-47otxtyo56.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\q3naettu8c-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ldxy2n3w6q-{0}-356vix0kms-356vix0kms.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ypthv7q62w-{0}-83jwlth58m-83jwlth58m.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\t6e3b82hrf-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\uocis9wxbx-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\2tikzqlmtu-{0}-ag7o75518u-ag7o75518u.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\9muusbdg0a-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\tpsq5dibur-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\t0qo7o574p-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\b9lhb08218-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\a3ygkwa5zy-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\nezrqnk58p-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\v0zgfp0y55-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\yfc7ypekbg-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\vjjg94qlss-{0}-qvcxcrdcw1-qvcxcrdcw1.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\xryeemk8r4-{0}-61n19gt1b8-61n19gt1b8.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\f1ehkkfehr-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\knc7gfp2ka-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zryuca1dvj-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\bejxdzi42v-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\kmkb6l1afa-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\8zkzis4xuy-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\6ui51trmc9-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\j72xp24v3m-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\kvgmfdgvq3-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\m7g3s49so1-{0}-ub07r2b239-ub07r2b239.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\21ayyp32zi-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\j0ay4mzd3c-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\26lhcfoiiz-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\njv3yio5w2-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\p43klgoq8g-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\pprw5a6jlv-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\6pcj3w6eal-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\96ijyjl1s6-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\4ws5s1q89c-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\bcns655s96-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ywbz1w7mhv-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\9dgxo6jfo2-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\1kfzu2arpz-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\1n84j3nak8-{0}-06098lyss8-06098lyss8.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\w334h9trw8-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\qbqmzfsxsf-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\23gwz8vxdo-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zu1u1fnrtn-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zymbg4lrwz-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\w04w9e6dev-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zdimtty0sf-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\147t7wigpj-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\7cghtjpfx9-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\uhjdi59pb6-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\s36c0v3z5q-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\j8in3n6b96-{0}-493y06b0oq-493y06b0oq.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\n4swi0thak-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\sxiozxwxc5-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\02jbmnezme-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\wva97lj6kg-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\9ra35wtlcz-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\qk9fquy15j-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\w9rf4qlmc7-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\v6exaq069t-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\8d913moq8j-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\txftq1xrkm-{0}-47otxtyo56-47otxtyo56.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\qpkxdf8d9v-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\bt8usfk1tc-{0}-356vix0kms-356vix0kms.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\gujbf2s9cd-{0}-83jwlth58m-83jwlth58m.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\ch4ngb263h-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\fgb64b1xz2-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\glqd6sgpfo-{0}-ag7o75518u-ag7o75518u.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\yp9s2gwfk6-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\9i6mp5zf06-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\mitmq0frd5-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\r3q0nbnpls-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\n7a2a7dk3z-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\gm1lghlkzc-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\mlxfgayxpg-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\r5d65ijlx5-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\z6rjq5vm52-{0}-xnq4sans3z-xnq4sans3z.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\80wjco3lp4-{0}-scf9q3zpto-scf9q3zpto.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\dk5rg1qve4-{0}-scf9q3zpto-scf9q3zpto.gz
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\staticwebassets.build.json
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\staticwebassets.development.json
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\swae.build.ex.cache
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.csproj.Up2Date
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\refint\DoAnCoSo.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.pdb
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\DoAnCoSo.genruntimeconfig.cache
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\ref\DoAnCoSo.dll
+D:\DEMO\New folder\DoAnCoSo\DoAnCoSo\obj\Debug\net9.0\compressed\zhl2yf3lwe-{0}-m6hrfrqp4h-m6hrfrqp4h.gz

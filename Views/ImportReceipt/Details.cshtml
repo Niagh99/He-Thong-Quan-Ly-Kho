@@ -1,0 +1,112 @@
+﻿@model DoAnCoSo.Models.ImportReceipt
+
+@{
+    ViewData["Title"] = "Chi Tiết Phiếu Nhập Kho";
+    decimal totalAmount = 0;
+    if (Model.ImportDetails != null && Model.ImportDetails.Any())
+    {
+        totalAmount = Model.ImportDetails.Sum(d => d.Quantity * d.Price);
+    }
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h1>Chi Tiết Phiếu Nhập Kho</h1>
+    <div>
+        <a asp-action="Edit" asp-route-id="@Model.ReceiptID" class="btn btn-warning">
+            <i class="fas fa-edit"></i> Chỉnh sửa
+        </a>
+        <a asp-action="Index" class="btn btn-secondary">
+            <i class="fas fa-arrow-left"></i> Quay lại danh sách
+        </a>
+    </div>
+</div>
+
+<div class="card mb-4">
+    <div class="card-header bg-primary text-white">
+        <i class="fas fa-file-invoice"></i> Phiếu Nhập Kho #@Model.ReceiptID
+    </div>
+    <div class="card-body">
+        <div class="row">
+            <div class="col-md-6">
+                <dl class="row">
+                    <dt class="col-sm-4">Mã phiếu:</dt>
+                    <dd class="col-sm-8">@Model.ReceiptID</dd>
+
+                    <dt class="col-sm-4">Ngày nhập:</dt>
+                    <dd class="col-sm-8">@Model.Date.ToString("dd-MMM-yyyy")</dd>
+
+                    <dt class="col-sm-4">Nhà cung cấp:</dt>
+                    <dd class="col-sm-8">@Model.Supplier?.Name</dd>
+                </dl>
+            </div>
+            <div class="col-md-6">
+                <dl class="row">
+                    <dt class="col-sm-4">Liên hệ:</dt>
+                    <dd class="col-sm-8">@Model.Supplier?.Phone</dd>
+
+                    <dt class="col-sm-4">Email:</dt>
+                    <dd class="col-sm-8">@Model.Supplier?.Email</dd>
+
+                    <dt class="col-sm-4">Tổng giá trị:</dt>
+                    <dd class="col-sm-8">
+                        <span class="badge bg-success">@totalAmount.ToString("C")</span>
+                    </dd>
+                </dl>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header bg-secondary text-white">
+        <i class="fas fa-list"></i> Chi Tiết Nhập Kho
+    </div>
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Sản phẩm</th>
+                        <th>Số lượng</th>
+                        <th>Đơn vị</th>
+                        <th>Đơn giá</th>
+                        <th>Thành tiền</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model.ImportDetails != null)
+                    {
+                        foreach (var item in Model.ImportDetails)
+                        {
+                            <tr>
+                                <td>@item.Product?.Name</td>
+                                <td>@item.Quantity</td>
+                                <td>@item.Product?.Unit</td>
+                                <td>@item.Price.ToString("C")</td>
+                                <td>@((item.Quantity * item.Price).ToString("C"))</td>
+                            </tr>
+                        }
+                    }
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th colspan="4" class="text-end">Tổng:</th>
+                        <th>@totalAmount.ToString("C")</th>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </div>
+    <div class="card-footer">
+        <div class="row">
+            <div class="col-md-6">
+                <p class="mb-0"><strong>Lưu ý:</strong> Phiếu nhập kho này đã làm tăng số lượng tồn kho.</p>
+            </div>
+            <div class="col-md-6 text-end">
+                <a href="javascript:window.print();" class="btn btn-outline-dark">
+                    <i class="fas fa-print"></i> In Phiếu
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

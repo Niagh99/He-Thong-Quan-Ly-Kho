@@ -1,0 +1,569 @@
+@model DoAnCoSo.Models.Product
+
+@{
+    ViewData["Title"] = "Chỉnh sửa sản phẩm";
+}
+
+<style>
+    /* Modern Edit Product Page Styles */
+    .edit-page {
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        min-height: 100vh;
+        padding: 2rem 0;
+    }
+    
+    .page-header-edit {
+        background: linear-gradient(135deg, #fdcb6e 0%, #e17055 100%);
+        border-radius: 20px;
+        padding: 2rem;
+        margin-bottom: 2rem;
+        color: white;
+        box-shadow: 0 10px 30px rgba(253, 203, 110, 0.3);
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .page-header-edit::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        right: -50%;
+        width: 100%;
+        height: 100%;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="white" opacity="0.1"><path d="M20 20 L80 20 L80 50 L50 80 L20 50 Z"/></svg>') no-repeat;
+        background-size: 200px 200px;
+    }
+    
+    .page-title-edit {
+        font-size: 2.2rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        position: relative;
+        z-index: 2;
+    }
+    
+    .page-subtitle-edit {
+        opacity: 0.9;
+        font-size: 1rem;
+        position: relative;
+        z-index: 2;
+    }
+    
+    .edit-card {
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        border: none;
+        overflow: hidden;
+        margin-bottom: 2rem;
+    }
+    
+    .edit-card-header {
+        background: linear-gradient(135deg, #fdcb6e 0%, #e17055 100%);
+        color: white;
+        padding: 1.5rem 2rem;
+        border: none;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+    
+    .edit-card-header i {
+        font-size: 1.5rem;
+        opacity: 0.9;
+    }
+    
+    .edit-card-header h4 {
+        margin: 0;
+        font-weight: 600;
+    }
+    
+    .edit-form {
+        padding: 2.5rem;
+    }
+    
+    .form-group-edit {
+        margin-bottom: 1.5rem;
+    }
+    
+    .form-label-edit {
+        font-weight: 600;
+        color: #2d3436;
+        margin-bottom: 0.5rem;
+        font-size: 0.95rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    .form-label-edit i {
+        color: #fdcb6e;
+        font-size: 0.9rem;
+    }
+    
+    .form-control-edit {
+        border: 2px solid #e1e5e9;
+        border-radius: 12px;
+        padding: 0.8rem 1rem;
+        font-size: 0.95rem;
+        transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        background: #fff;
+    }
+    
+    .form-control-edit:focus {
+        border-color: #fdcb6e;
+        box-shadow: 0 0 0 0.2rem rgba(253, 203, 110, 0.25);
+        transform: translateY(-2px);
+    }
+    
+    .form-control-edit:hover {
+        border-color: #e17055;
+    }
+    
+    .form-select-edit {
+        border: 2px solid #e1e5e9;
+        border-radius: 12px;
+        padding: 0.8rem 1rem;
+        font-size: 0.95rem;
+        transition: all 0.3s ease;
+        background: white;
+    }
+    
+    .form-select-edit:focus {
+        border-color: #fdcb6e;
+        box-shadow: 0 0 0 0.2rem rgba(253, 203, 110, 0.25);
+    }
+    
+    .price-input-group-edit {
+        position: relative;
+    }
+    
+    .price-input-group-edit::before {
+        content: '₫';
+        position: absolute;
+        right: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #636e72;
+        font-weight: 600;
+        z-index: 5;
+    }
+    
+    .btn-edit-modern {
+        border-radius: 12px;
+        font-weight: 600;
+        padding: 0.8rem 2rem;
+        font-size: 1rem;
+        transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        border: none;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .btn-edit-modern::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+        transition: left 0.5s;
+    }
+    
+    .btn-edit-modern:hover::before {
+        left: 100%;
+    }
+    
+    .btn-edit-modern:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    
+    .btn-primary-edit {
+        background: linear-gradient(135deg, #fdcb6e 0%, #e17055 100%);
+        color: white;
+    }
+    
+    .btn-secondary-edit {
+        background: linear-gradient(135deg, #95a5a6 0%, #bdc3c7 100%);
+        color: white;
+    }
+    
+    .action-buttons-edit {
+        display: flex;
+        gap: 1rem;
+        padding-top: 1rem;
+        border-top: 2px solid #f1f3f4;
+        margin-top: 2rem;
+    }
+    
+    .form-section-edit {
+        background: #fff8f1;
+        border-radius: 15px;
+        padding: 1.5rem;
+        margin-bottom: 1.5rem;
+        border: 1px solid #e1e5e9;
+    }
+    
+    .section-title-edit {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: #2d3436;
+        margin-bottom: 1rem;
+        padding-bottom: 0.5rem;
+        border-bottom: 2px solid #ddd;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    .section-title-edit i {
+        color: #fdcb6e;
+    }
+    
+    .validation-summary-edit {
+        background: linear-gradient(135deg, #ff7675 0%, #fd79a8 100%);
+        color: white;
+        padding: 1rem 1.5rem;
+        border-radius: 12px;
+        margin-bottom: 1.5rem;
+        border: none;
+    }
+    
+    .field-validation-error-edit {
+        color: #e74c3c;
+        font-size: 0.85rem;
+        margin-top: 0.25rem;
+        font-weight: 500;
+    }
+    
+    .product-info-badge {
+        background: rgba(253, 203, 110, 0.2);
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        color: #d63031;
+    }
+    
+    .change-indicator {
+        position: absolute;
+        top: -5px;
+        right: -5px;
+        width: 12px;
+        height: 12px;
+        background: #00b894;
+        border-radius: 50%;
+        display: none;
+    }
+    
+    .form-control-edit.changed {
+        border-color: #00b894;
+        background: #f0fff4;
+    }
+    
+    .form-control-edit.changed + .change-indicator {
+        display: block;
+    }
+    
+    @@media (max-width: 768px) {
+        .edit-form {
+            padding: 1.5rem;
+        }
+        
+        .page-title-edit {
+            font-size: 1.8rem;
+        }
+        
+        .action-buttons-edit {
+            flex-direction: column;
+        }
+        
+        .btn-edit-modern {
+            width: 100%;
+        }
+    }
+</style>
+
+<div class="edit-page">
+    <div class="container">
+        <!-- Page Header -->
+        <div class="page-header-edit">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="page-title-edit">
+                        <i class="fas fa-edit me-3"></i>
+                        Chỉnh sửa sản phẩm
+                    </h1>
+                    <p class="page-subtitle-edit mb-0">Cập nhật thông tin sản phẩm của bạn</p>
+                </div>
+                <div class="col-lg-4 text-end">
+                    <span class="product-info-badge">
+                        <i class="fas fa-hashtag me-2"></i>
+                        Mã SP: @Model.ProductID
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Edit Form Card -->
+        <div class="edit-card">
+            <div class="edit-card-header">
+                <i class="fas fa-save"></i>
+                <h4>Cập nhật thông tin - @Model.Name</h4>
+            </div>
+            <div class="edit-form">
+                <form asp-action="Edit" id="editProductForm">
+                    <div asp-validation-summary="ModelOnly" class="validation-summary-edit"></div>
+                    <input type="hidden" asp-for="ProductID" />
+                    
+                    <!-- Basic Information Section -->
+                    <div class="form-section-edit">
+                        <div class="section-title-edit">
+                            <i class="fas fa-info-circle"></i>
+                            Thông tin cơ bản
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-lg-6 col-md-6">
+                                <div class="form-group-edit position-relative">
+                                    <label asp-for="Name" class="form-label-edit">
+                                        <i class="fas fa-tag"></i>
+                                        Tên sản phẩm
+                                    </label>
+                                    <input asp-for="Name" class="form-control-edit" placeholder="Nhập tên sản phẩm..." data-original="@Model.Name" />
+                                    <div class="change-indicator"></div>
+                                    <span asp-validation-for="Name" class="field-validation-error-edit"></span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-lg-6 col-md-6">
+                                <div class="form-group-edit position-relative">
+                                    <label asp-for="CategoryID" class="form-label-edit">
+                                        <i class="fas fa-list"></i>
+                                        Danh mục
+                                    </label>
+                                    <select asp-for="CategoryID" class="form-select-edit" asp-items="ViewBag.CategoryID" data-original="@Model.CategoryID">
+                                        <option value="">-- Chọn danh mục sản phẩm --</option>
+                                    </select>
+                                    <div class="change-indicator"></div>
+                                    <span asp-validation-for="CategoryID" class="field-validation-error-edit"></span>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 col-md-6">
+                                <div class="form-group-edit position-relative">
+                                    <label asp-for="SKU" class="form-label-edit">
+                                        <i class="fas fa-barcode"></i>
+                                        Mã SKU (tùy chọn)
+                                    </label>
+                                    <input asp-for="SKU" class="form-control-edit" placeholder="Nhập mã SKU..." maxlength="50" data-original="@Model.SKU" />
+                                    <div class="change-indicator"></div>
+                                    <span asp-validation-for="SKU" class="field-validation-error-edit"></span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-lg-6 col-md-6">
+                                <div class="form-group-edit position-relative">
+                                    <label asp-for="Unit" class="form-label-edit">
+                                        <i class="fas fa-balance-scale"></i>
+                                        Đơn vị tính
+                                    </label>
+                                    <input asp-for="Unit" class="form-control-edit" placeholder="VD: Cái, Kg, Lít..." data-original="@Model.Unit" />
+                                    <div class="change-indicator"></div>
+                                    <span asp-validation-for="Unit" class="field-validation-error-edit"></span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group-edit position-relative">
+                            <label asp-for="Description" class="form-label-edit">
+                                <i class="fas fa-align-left"></i>
+                                Mô tả sản phẩm
+                            </label>
+                            <textarea asp-for="Description" class="form-control-edit" rows="4" 
+                                      placeholder="Nhập mô tả chi tiết về sản phẩm..." data-original="@Model.Description"></textarea>
+                            <div class="change-indicator"></div>
+                            <span asp-validation-for="Description" class="field-validation-error-edit"></span>
+                        </div>
+                    </div>
+                    
+                    <!-- Pricing Section -->
+                    <div class="form-section-edit">
+                        <div class="section-title-edit">
+                            <i class="fas fa-dollar-sign"></i>
+                            Thông tin giá cả
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-lg-6 col-md-6">
+                                <div class="form-group-edit position-relative">
+                                    <label asp-for="ImportPrice" class="form-label-edit">
+                                        <i class="fas fa-arrow-down"></i>
+                                        Giá nhập (VNĐ)
+                                    </label>
+                                    <div class="price-input-group-edit">
+                                        <input asp-for="ImportPrice" class="form-control-edit" type="number" 
+                                               placeholder="0" min="0" step="1000" data-original="@Model.ImportPrice" />
+                                    </div>
+                                    <div class="change-indicator"></div>
+                                    <span asp-validation-for="ImportPrice" class="field-validation-error-edit"></span>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 col-md-6">
+                                <div class="form-group-edit position-relative">
+                                    <label asp-for="ExportPrice" class="form-label-edit">
+                                        <i class="fas fa-arrow-up"></i>
+                                        Giá bán (VNĐ)
+                                    </label>
+                                    <div class="price-input-group-edit">
+                                        <input asp-for="ExportPrice" class="form-control-edit" type="number" 
+                                               placeholder="0" min="0" step="1000" data-original="@Model.ExportPrice" />
+                                    </div>
+                                    <div class="change-indicator"></div>
+                                    <span asp-validation-for="ExportPrice" class="field-validation-error-edit"></span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="alert alert-info">
+                                    <i class="fas fa-info-circle me-2"></i>
+                                    <strong>Lợi nhuận hiện tại:</strong> 
+                                    <span id="currentProfit">
+                                        @{
+                                            var currentProfit = Model.ImportPrice > 0 ? ((Model.ExportPrice - Model.ImportPrice) / Model.ImportPrice * 100) : 0;
+                                        }
+                                        @currentProfit.ToString("0.0")% 
+                                        (+@((Model.ExportPrice - Model.ImportPrice).ToString("N0")) VNĐ/sp)
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Inventory Section -->
+                    <div class="form-section-edit">
+                        <div class="section-title-edit">
+                            <i class="fas fa-warehouse"></i>
+                            Thông tin kho
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-lg-6 col-md-6">
+                                <div class="form-group-edit position-relative">
+                                    <label asp-for="StockQty" class="form-label-edit">
+                                        <i class="fas fa-cubes"></i>
+                                        Số lượng tồn kho hiện tại
+                                    </label>
+                                    <input asp-for="StockQty" class="form-control-edit" type="number" 
+                                           placeholder="0" min="0" data-original="@Model.StockQty" />
+                                    <div class="change-indicator"></div>
+                                    <span asp-validation-for="StockQty" class="field-validation-error-edit"></span>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 col-md-6">
+                                <div class="form-group-edit">
+                                    <label class="form-label-edit">
+                                        <i class="fas fa-calculator"></i>
+                                        Giá trị tồn kho ước tính
+                                    </label>
+                                    <div class="form-control-edit" style="background: #fff8f1; color: #e17055; font-weight: 600;" id="estimatedValueEdit">
+                                        @((Model.StockQty * Model.ImportPrice).ToString("N0")) VNĐ
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Action Buttons -->
+                    <div class="action-buttons-edit">
+                        <button type="submit" class="btn btn-primary-edit btn-edit-modern">
+                            <i class="fas fa-save me-2"></i>Lưu thay đổi
+                        </button>
+                        <a asp-action="Index" class="btn btn-secondary-edit btn-edit-modern">
+                            <i class="fas fa-arrow-left me-2"></i>Quay lại
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Track changes and update estimated value
+        const importPriceInput = document.querySelector('input[name="ImportPrice"]');
+        const exportPriceInput = document.querySelector('input[name="ExportPrice"]');
+        const stockQtyInput = document.querySelector('input[name="StockQty"]');
+        const estimatedValueDiv = document.getElementById('estimatedValueEdit');
+        const profitSpan = document.getElementById('currentProfit');
+        
+        function updateCalculations() {
+            const importPrice = parseFloat(importPriceInput.value) || 0;
+            const exportPrice = parseFloat(exportPriceInput.value) || 0;
+            const stockQty = parseInt(stockQtyInput.value) || 0;
+            
+            // Update estimated value
+            const estimatedValue = importPrice * stockQty;
+            estimatedValueDiv.textContent = new Intl.NumberFormat('vi-VN').format(estimatedValue) + ' VNĐ';
+            
+            // Update profit calculation
+            const profitPercent = importPrice > 0 ? ((exportPrice - importPrice) / importPrice * 100) : 0;
+            const profitAmount = exportPrice - importPrice;
+            profitSpan.innerHTML = profitPercent.toFixed(1) + '% (+' + 
+                new Intl.NumberFormat('vi-VN').format(profitAmount) + ' VNĐ/sp)';
+        }
+        
+        if (importPriceInput) importPriceInput.addEventListener('input', updateCalculations);
+        if (exportPriceInput) exportPriceInput.addEventListener('input', updateCalculations);
+        if (stockQtyInput) stockQtyInput.addEventListener('input', updateCalculations);
+        
+        // Track field changes
+        const formInputs = document.querySelectorAll('.form-control-edit, .form-select-edit');
+        formInputs.forEach(input => {
+            const originalValue = input.dataset.original;
+            
+            input.addEventListener('input', function() {
+                if (this.value !== originalValue) {
+                    this.classList.add('changed');
+                } else {
+                    this.classList.remove('changed');
+                }
+            });
+        });
+        
+        // Form animations
+        const formSections = document.querySelectorAll('.form-section-edit');
+        formSections.forEach((section, index) => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(20px)';
+            setTimeout(() => {
+                section.style.transition = 'all 0.6s ease';
+                section.style.opacity = '1';
+                section.style.transform = 'translateY(0)';
+            }, index * 200);
+        });
+        
+        // Enhanced form validation feedback
+        const form = document.getElementById('editProductForm');
+        if (form) {
+            form.addEventListener('submit', function(e) {
+                const submitBtn = form.querySelector('button[type="submit"]');
+                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Đang lưu...';
+                submitBtn.disabled = true;
+            });
+        }
+    });
+</script>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+} 

@@ -1,0 +1,33 @@
+@model DoAnCoSo.Models.ExportDetail
+
+<div class="row product-row mb-3">
+    <div class="col-md-4">
+        <select name="productId" class="form-select product-select" required>
+            <option value="">-- Select Product --</option>
+            @foreach (var item in (SelectList)ViewData["Products"])
+            {
+                <option value="@item.Value" data-product-id="@item.Value">@item.Text</option>
+            }
+        </select>
+    </div>
+    <div class="col-md-2">
+        <input type="number" name="quantity" class="form-control quantity-input" placeholder="Quantity" min="1" required />
+    </div>
+    <div class="col-md-2">
+        <input type="text" class="form-control unit-display" placeholder="Unit" readonly />
+    </div>
+    <div class="col-md-2">
+        <div class="input-group">
+            <span class="input-group-text">$</span>
+            <input type="number" name="price" class="form-control price-input" placeholder="Price" step="0.01" min="0.01" required />
+        </div>
+    </div>
+    <div class="col-md-1 d-flex align-items-center">
+        <span class="stock-display badge bg-secondary"></span>
+    </div>
+    <div class="col-md-1">
+        <button type="button" class="btn btn-danger remove-row">
+            <i class="fas fa-trash"></i>
+        </button>
+    </div>
+</div> 

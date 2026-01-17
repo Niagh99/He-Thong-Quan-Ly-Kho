@@ -1,0 +1,225 @@
+@model DoAnCoSo.Controllers.InventoryTransactionReportViewModel
+
+@{
+    ViewData["Title"] = "Transaction Report";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h1>Transaction Report</h1>
+    <div>
+        <a asp-action="Index" class="btn btn-secondary">
+            <i class="fas fa-arrow-left"></i> Back to Inventory
+        </a>
+        <a asp-action="StockReport" class="btn btn-primary">
+            <i class="fas fa-chart-pie"></i> Stock Report
+        </a>
+        <a href="javascript:window.print();" class="btn btn-outline-dark">
+            <i class="fas fa-print"></i> Print Report
+        </a>
+    </div>
+</div>
+
+<div class="card mb-4">
+    <div class="card-header">
+        <i class="fas fa-calendar-alt"></i> Select Time Period
+    </div>
+    <div class="card-body">
+        <form asp-action="TransactionReport" method="get" class="row g-3 align-items-end">
+            <div class="col-md-4">
+                <label class="form-label">Time Period</label>
+                <select name="days" class="form-select" onchange="this.form.submit()">
+                    <option value="7" selected="@(Model.Days == 7)">Last 7 Days</option>
+                    <option value="30" selected="@(Model.Days == 30)">Last 30 Days</option>
+                    <option value="90" selected="@(Model.Days == 90)">Last 90 Days</option>
+                    <option value="180" selected="@(Model.Days == 180)">Last 6 Months</option>
+                    <option value="365" selected="@(Model.Days == 365)">Last Year</option>
+                </select>
+            </div>
+            <div class="col-md-8">
+                <p class="mb-0">
+                    Showing transactions from <strong>@Model.StartDate.ToString("dd MMM yyyy")</strong> to <strong>@DateTime.Now.ToString("dd MMM yyyy")</strong>
+                </p>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="row mb-4">
+    <div class="col-md-3">
+        <div class="card bg-success text-white h-100">
+            <div class="card-body text-center">
+                <h6 class="card-title">Import Value</h6>
+                <h2 class="display-4">@Model.ImportTotal.ToString("C0")</h2>
+                <p class="card-text">@Model.ImportTransactionCount transactions</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card bg-danger text-white h-100">
+            <div class="card-body text-center">
+                <h6 class="card-title">Export Value</h6>
+                <h2 class="display-4">@Model.ExportTotal.ToString("C0")</h2>
+                <p class="card-text">@Model.ExportTransactionCount transactions</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card bg-primary text-white h-100">
+            <div class="card-body text-center">
+                <h6 class="card-title">Revenue Gain</h6>
+                <h2 class="display-4">@((Model.ExportTotal - Model.ImportTotal).ToString("C0"))</h2>
+                <p class="card-text">Net transaction value</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card bg-info text-white h-100">
+            <div class="card-body text-center">
+                <h6 class="card-title">Total Transactions</h6>
+                <h2 class="display-4">@(Model.ImportTransactionCount + Model.ExportTransactionCount)</h2>
+                <p class="card-text">In the last @Model.Days days</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mb-4">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <i class="fas fa-file-import"></i> Recent Import Receipts
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-sm table-striped">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Receipt #</th>
+                                <th>Supplier</th>
+                                <th>Items</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (Model.ImportReceipts.Any())
+                            {
+                                foreach (var receipt in Model.ImportReceipts.Take(10))
+                                {
+                                    <tr>
+                                        <td>@receipt.Date.ToString("dd-MMM-yyyy")</td>
+                                        <td>
+                                            <a asp-controller="ImportReceipt" asp-action="Details" asp-route-id="@receipt.ReceiptID">
+                                                #@receipt.ReceiptID
+                                            </a>
+                                        </td>
+                                        <td>@receipt.Supplier?.Name</td>
+                                        <td>@(receipt.ImportDetails?.Count ?? 0)</td>
+                                        <td>@receipt.ImportDetails?.Sum(d => d.Quantity * d.Price).ToString("C")</td>
+                                    </tr>
+                                }
+                            }
+                            else
+                            {
+                                <tr>
+                                    <td colspan="5" class="text-center">No import receipts found in this period.</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+                @if (Model.ImportReceipts.Count() > 10)
+                {
+                    <div class="text-center mt-3">
+                        <a asp-controller="ImportReceipt" asp-action="Index" class="btn btn-sm btn-outline-success">
+                            View All Import Receipts
+                        </a>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header bg-danger text-white">
+                <i class="fas fa-file-export"></i> Recent Export Receipts
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-sm table-striped">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Receipt #</th>
+                                <th>Customer</th>
+                                <th>Items</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (Model.ExportReceipts.Any())
+                            {
+                                foreach (var receipt in Model.ExportReceipts.Take(10))
+                                {
+                                    <tr>
+                                        <td>@receipt.Date.ToString("dd-MMM-yyyy")</td>
+                                        <td>
+                                            <a asp-controller="ExportReceipt" asp-action="Details" asp-route-id="@receipt.ReceiptID">
+                                                #@receipt.ReceiptID
+                                            </a>
+                                        </td>
+                                        <td>@receipt.Customer?.Name</td>
+                                        <td>@(receipt.ExportDetails?.Count ?? 0)</td>
+                                        <td>@receipt.ExportDetails?.Sum(d => d.Quantity * d.Price).ToString("C")</td>
+                                    </tr>
+                                }
+                            }
+                            else
+                            {
+                                <tr>
+                                    <td colspan="5" class="text-center">No export receipts found in this period.</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+                @if (Model.ExportReceipts.Count() > 10)
+                {
+                    <div class="text-center mt-3">
+                        <a asp-controller="ExportReceipt" asp-action="Index" class="btn btn-sm btn-outline-danger">
+                            View All Export Receipts
+                        </a>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header bg-info text-white">
+        <i class="fas fa-chart-line"></i> Transaction Summary
+    </div>
+    <div class="card-body">
+        <div class="row">
+            <div class="col-md-6">
+                <h5>Key Insights:</h5>
+                <ul>
+                    <li>Total value of imports: <strong>@Model.ImportTotal.ToString("C")</strong></li>
+                    <li>Total value of exports: <strong>@Model.ExportTotal.ToString("C")</strong></li>
+                    <li>Net transaction value: <strong>@((Model.ExportTotal - Model.ImportTotal).ToString("C"))</strong></li>
+                    <li>Import to export ratio: <strong>@Math.Round(((double)Model.ImportTotal) / ((double)(Model.ExportTotal > 0 ? Model.ExportTotal : 1)), 2)</strong></li>
+                </ul>
+            </div>
+            <div class="col-md-6">
+                <h5>Transaction Count:</h5>
+                <ul>
+                    <li>Import receipts: <strong>@Model.ImportTransactionCount</strong></li>
+                    <li>Export receipts: <strong>@Model.ExportTransactionCount</strong></li>
+                    <li>Total transactions: <strong>@(Model.ImportTransactionCount + Model.ExportTransactionCount)</strong></li>
+                    <li>Average transaction value: <strong>@(((Model.ImportTotal + Model.ExportTotal) / (Model.ImportTransactionCount + Model.ExportTransactionCount > 0 ? Model.ImportTransactionCount + Model.ExportTransactionCount : 1)).ToString("C"))</strong></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div> 

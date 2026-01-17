@@ -1,0 +1,552 @@
+@model IEnumerable<DoAnCoSo.Models.Category>
+
+@{
+    ViewData["Title"] = "Quản lý danh mục";
+}
+
+<style>
+    /* Modern Category Management Styles */
+    .category-page {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        padding: 2rem 0;
+    }
+    
+    .category-container {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+    
+    .page-header {
+        background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+        border-radius: 20px;
+        padding: 2rem;
+        margin-bottom: 2rem;
+        color: white;
+        box-shadow: 0 15px 35px rgba(17, 153, 142, 0.3);
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .page-header::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        right: -30%;
+        width: 200px;
+        height: 200px;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="white" opacity="0.1"><rect x="10" y="10" width="80" height="80" rx="10" fill="none" stroke="white" stroke-width="4"/><rect x="20" y="20" width="60" height="60" rx="5" fill="white"/></svg>') no-repeat;
+        background-size: contain;
+    }
+    
+    .page-title {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        position: relative;
+        z-index: 2;
+    }
+    
+    .page-subtitle {
+        opacity: 0.9;
+        font-size: 1.1rem;
+        position: relative;
+        z-index: 2;
+    }
+    
+    .add-btn {
+        background: rgba(255,255,255,0.2);
+        border: 2px solid rgba(255,255,255,0.3);
+        color: white;
+        border-radius: 12px;
+        padding: 0.8rem 1.5rem;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        position: relative;
+        z-index: 2;
+        text-decoration: none;
+    }
+    
+    .add-btn:hover {
+        background: rgba(255,255,255,0.3);
+        border-color: rgba(255,255,255,0.5);
+        transform: translateY(-2px);
+        color: white;
+    }
+    
+    .search-card {
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        border: none;
+        overflow: hidden;
+        margin-bottom: 2rem;
+        transition: all 0.3s ease;
+    }
+    
+    .search-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 25px 45px rgba(0,0,0,0.15);
+    }
+    
+    .search-header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 1.5rem 2rem;
+        border: none;
+    }
+    
+    .search-title {
+        font-size: 1.25rem;
+        font-weight: 600;
+        margin: 0;
+    }
+    
+    .form-control-modern {
+        border: 2px solid #e1e5e9;
+        border-radius: 12px;
+        padding: 0.75rem 1rem;
+        font-size: 0.95rem;
+        transition: all 0.3s ease;
+    }
+    
+    .form-control-modern:focus {
+        border-color: #667eea;
+        box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+        transform: translateY(-2px);
+    }
+    
+    .btn-search {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        border: none;
+        border-radius: 12px;
+        color: white;
+        font-weight: 600;
+        padding: 0.75rem 1.5rem;
+        transition: all 0.3s ease;
+    }
+    
+    .btn-search:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+        color: white;
+    }
+    
+    .data-card {
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        border: none;
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+    
+    .data-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 25px 45px rgba(0,0,0,0.15);
+    }
+    
+    .data-header {
+        background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+        color: white;
+        padding: 1.5rem 2rem;
+        border: none;
+    }
+    
+    .data-title {
+        font-size: 1.25rem;
+        font-weight: 600;
+        margin: 0;
+    }
+    
+    .table-modern {
+        margin: 0;
+        border: none;
+    }
+    
+    .table-modern thead th {
+        background: linear-gradient(135deg, #f8f9ff 0%, #e8f2ff 100%);
+        border: none;
+        color: #667eea;
+        font-weight: 600;
+        padding: 1.25rem 1rem;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        letter-spacing: 0.5px;
+    }
+    
+    .table-modern tbody tr {
+        border: none;
+        transition: all 0.3s ease;
+    }
+    
+    .table-modern tbody tr:hover {
+        background: linear-gradient(135deg, #f8f9ff 0%, #e8f2ff 100%);
+        transform: scale(1.01);
+    }
+    
+    .table-modern tbody td {
+        border: none;
+        padding: 1.25rem 1rem;
+        vertical-align: middle;
+        font-size: 0.95rem;
+    }
+    
+    .category-id {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 0.85rem;
+        display: inline-block;
+        min-width: 60px;
+        text-align: center;
+    }
+    
+    .category-name {
+        font-weight: 600;
+        color: #2d3436;
+        font-size: 1.1rem;
+    }
+    
+    .product-count {
+        background: linear-gradient(135deg, #00b894 0%, #00cec9 100%);
+        color: white;
+        padding: 0.4rem 0.8rem;
+        border-radius: 15px;
+        font-weight: 600;
+        font-size: 0.85rem;
+        display: inline-block;
+        min-width: 40px;
+        text-align: center;
+    }
+    
+    .action-buttons {
+        display: flex;
+        gap: 0.5rem;
+        justify-content: center;
+    }
+    
+    .btn-action {
+        border-radius: 10px;
+        font-weight: 600;
+        padding: 0.5rem 1rem;
+        font-size: 0.85rem;
+        transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        border: none;
+        text-decoration: none;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .btn-action::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+        transition: left 0.5s;
+    }
+    
+    .btn-action:hover::before {
+        left: 100%;
+    }
+    
+    .btn-action:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    
+    .btn-edit {
+        background: linear-gradient(135deg, #fdcb6e 0%, #e17055 100%);
+        color: white;
+    }
+    
+    .btn-edit:hover {
+        color: white;
+    }
+    
+    .btn-details {
+        background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+        color: white;
+    }
+    
+    .btn-details:hover {
+        color: white;
+    }
+    
+    .btn-delete {
+        background: linear-gradient(135deg, #ff7675 0%, #fd79a8 100%);
+        color: white;
+    }
+    
+    .btn-delete:hover {
+        color: white;
+    }
+    
+    .empty-state {
+        text-align: center;
+        padding: 3rem 2rem;
+        color: #636e72;
+    }
+    
+    .empty-icon {
+        font-size: 4rem;
+        margin-bottom: 1rem;
+        opacity: 0.5;
+    }
+    
+    .floating-add-btn {
+        position: fixed;
+        bottom: 2rem;
+        right: 2rem;
+        width: 60px;
+        height: 60px;
+        background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+        border: none;
+        border-radius: 50%;
+        color: white;
+        font-size: 1.5rem;
+        box-shadow: 0 10px 30px rgba(17, 153, 142, 0.4);
+        transition: all 0.3s ease;
+        z-index: 1000;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .floating-add-btn:hover {
+        transform: scale(1.1) translateY(-2px);
+        box-shadow: 0 15px 40px rgba(17, 153, 142, 0.6);
+        color: white;
+    }
+    
+    @@media (max-width: 768px) {
+        .page-title {
+            font-size: 2rem;
+        }
+        
+        .action-buttons {
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+        
+        .btn-action {
+            width: 100%;
+            text-align: center;
+        }
+        
+        .search-card .card-body {
+            padding: 1rem;
+        }
+        
+        .floating-add-btn {
+            bottom: 1rem;
+            right: 1rem;
+            width: 50px;
+            height: 50px;
+            font-size: 1.25rem;
+        }
+    }
+    
+    /* Animation for page load */
+    .animate-in {
+        opacity: 0;
+        transform: translateY(30px);
+        animation: slideInUp 0.6s ease forwards;
+    }
+    
+    .animate-in:nth-child(1) { animation-delay: 0.1s; }
+    .animate-in:nth-child(2) { animation-delay: 0.2s; }
+    .animate-in:nth-child(3) { animation-delay: 0.3s; }
+    
+    @@keyframes slideInUp {
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+
+<div class="category-page">
+    <div class="container category-container">
+        <!-- Page Header -->
+        <div class="page-header animate-in">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="page-title">
+                        <i class="fas fa-tags me-3"></i>
+                        Quản lý danh mục
+                    </h1>
+                    <p class="page-subtitle mb-0">Quản lý các danh mục sản phẩm trong hệ thống</p>
+                </div>
+                <div class="col-lg-4 text-end">
+                    <a asp-action="Create" class="add-btn">
+                        <i class="fas fa-plus me-2"></i>Thêm danh mục mới
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Search Card -->
+        <div class="search-card animate-in">
+            <div class="search-header">
+                <h5 class="search-title">
+                    <i class="fas fa-search me-2"></i>
+                    Tìm kiếm danh mục
+                </h5>
+            </div>
+            <div class="card-body p-4">
+                <form asp-action="Index" method="get" class="row g-3 align-items-end">
+                    <div class="col-md-4">
+                        <label class="form-label fw-semibold">
+                            <i class="fas fa-filter me-2 text-primary"></i>Tìm theo
+                        </label>
+                        <select name="searchType" class="form-select form-control-modern">
+                            <option value="CategoryName" selected="@(ViewData["SearchType"]?.ToString() == "CategoryName")">Tên danh mục</option>
+                            <option value="CategoryID" selected="@(ViewData["SearchType"]?.ToString() == "CategoryID")">Mã danh mục</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">
+                            <i class="fas fa-keyboard me-2 text-primary"></i>Từ khóa
+                        </label>
+                        <input type="text" name="searchString" value="@ViewData["CurrentFilter"]" 
+                               class="form-control form-control-modern" 
+                               placeholder="Nhập từ khóa tìm kiếm..." />
+                    </div>
+                    <div class="col-md-2">
+                        <button type="submit" class="btn btn-search w-100">
+                            <i class="fas fa-search me-2"></i>Tìm kiếm
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Data Card -->
+        <div class="data-card animate-in">
+            <div class="data-header">
+                <h5 class="data-title">
+                    <i class="fas fa-list me-2"></i>
+                    Danh sách danh mục
+                    <span class="badge bg-light text-dark ms-2">@Model.Count() mục</span>
+                </h5>
+            </div>
+            <div class="card-body p-0">
+                @if (Model.Any())
+                {
+                    <div class="table-responsive">
+                        <table class="table table-modern">
+                            <thead>
+                                <tr>
+                                    <th style="width: 15%;">
+                                        <i class="fas fa-hashtag me-2"></i>Mã danh mục
+                                    </th>
+                                    <th style="width: 40%;">
+                                        <i class="fas fa-tag me-2"></i>Tên danh mục
+                                    </th>
+                                    <th style="width: 20%;" class="text-center">
+                                        <i class="fas fa-box me-2"></i>Số sản phẩm
+                                    </th>
+                                    <th style="width: 25%;" class="text-center">
+                                        <i class="fas fa-cogs me-2"></i>Thao tác
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model)
+                                {
+                                    <tr>
+                                        <td>
+                                            <span class="category-id">
+                                                @Html.DisplayFor(modelItem => item.CategoryID)
+                                            </span>
+                                        </td>
+                                        <td>
+                                            <div class="category-name">
+                                                @Html.DisplayFor(modelItem => item.CategoryName)
+                                            </div>
+                                        </td>
+                                        <td class="text-center">
+                                            <span class="product-count">
+                                                @(item.Products != null ? item.Products.Count : 0)
+                                            </span>
+                                        </td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <a asp-action="Edit" asp-route-id="@item.CategoryID" 
+                                                   class="btn-action btn-edit" title="Chỉnh sửa">
+                                                    <i class="fas fa-edit me-1"></i>Sửa
+                                                </a>
+                                                <a asp-action="Details" asp-route-id="@item.CategoryID" 
+                                                   class="btn-action btn-details" title="Xem chi tiết">
+                                                    <i class="fas fa-eye me-1"></i>Chi tiết
+                                                </a>
+                                                <a asp-action="Delete" asp-route-id="@item.CategoryID" 
+                                                   class="btn-action btn-delete" title="Xóa">
+                                                    <i class="fas fa-trash me-1"></i>Xóa
+                                                </a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                }
+                else
+                {
+                    <div class="empty-state">
+                        <i class="fas fa-tags empty-icon"></i>
+                        <h4>Chưa có danh mục nào</h4>
+                        <p class="text-muted">Hãy thêm danh mục đầu tiên để bắt đầu quản lý sản phẩm</p>
+                        <a asp-action="Create" class="btn btn-search">
+                            <i class="fas fa-plus me-2"></i>Thêm danh mục mới
+                        </a>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Floating Add Button -->
+<a asp-action="Create" class="floating-add-btn" title="Thêm danh mục mới">
+    <i class="fas fa-plus"></i>
+</a>
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add animation classes
+            const animateElements = document.querySelectorAll('.animate-in');
+            animateElements.forEach((el, index) => {
+                el.style.animationDelay = `${index * 0.1}s`;
+            });
+            
+            // Add hover effects to table rows
+            const tableRows = document.querySelectorAll('.table-modern tbody tr');
+            tableRows.forEach(row => {
+                row.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.02)';
+                });
+                
+                row.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1)';
+                });
+            });
+            
+            // Auto-focus search input
+            const searchInput = document.querySelector('input[name="searchString"]');
+            if (searchInput && !searchInput.value) {
+                searchInput.focus();
+            }
+        });
+    </script>
+} 

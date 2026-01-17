@@ -1,0 +1,541 @@
+@model DoAnCoSo.Models.ViewModels.TransactionReportViewModel
+
+@{
+    ViewData["Title"] = "Báo cáo giao dịch";
+}
+
+<style>
+    .transactions-header {
+        background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+        color: white;
+        padding: 2rem 0;
+        margin: -1.5rem -1.5rem 2rem -1.5rem;
+        border-radius: 0 0 20px 20px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .transactions-header::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="transaction-pattern" width="30" height="30" patternUnits="userSpaceOnUse"><rect width="30" height="30" fill="none"/><path d="M5,15 L25,15 M15,5 L15,25 M10,10 L20,20 M20,10 L10,20" stroke="white" stroke-width="0.5" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23transaction-pattern)"/></svg>');
+        opacity: 0.3;
+    }
+
+    .transactions-header .container {
+        position: relative;
+        z-index: 1;
+    }
+
+    .filter-card {
+        background: linear-gradient(135deg, #f0fff4 0%, #c6f6d5 100%);
+        border: none;
+        border-radius: 20px;
+        box-shadow: 0 8px 25px rgba(72, 187, 120, 0.15);
+        margin-bottom: 2rem;
+        overflow: hidden;
+    }
+
+    .filter-card .card-header {
+        background: rgba(255,255,255,0.3);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+        font-weight: 600;
+        padding: 1.25rem 1.5rem;
+    }
+
+    .stats-row .stat-card {
+        border: none;
+        border-radius: 15px;
+        overflow: hidden;
+        transition: all 0.3s ease;
+        position: relative;
+    }
+
+    .stats-row .stat-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    }
+
+    .period-card {
+        background: linear-gradient(135deg, #4299e1 0%, #3182ce 100%);
+    }
+
+    .export-card {
+        background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+    }
+
+    .import-card {
+        background: linear-gradient(135deg, #f56565 0%, #e53e3e 100%);
+    }
+
+    .data-card {
+        background: white;
+        border: none;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .data-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+
+    .data-card .card-header {
+        background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+        color: white;
+        border: none;
+        padding: 1.5rem 2rem;
+        position: relative;
+    }
+
+    .data-card .card-header::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 100px;
+        height: 100%;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" opacity="0.1"><path d="M7 4V2C7 1.45 7.45 1 8 1H16C16.55 1 17 1.45 17 2V4H20C20.55 4 21 4.45 21 5S20.55 6 20 6H19V19C19 20.1 18.1 21 17 21H7C5.9 21 5 20.1 5 19V6H4C3.45 6 3 5.55 3 5S3.45 4 4 4H7ZM9 3V4H15V3H9ZM7 6V19H17V6H7Z"/></svg>') no-repeat center;
+        background-size: 40px;
+    }
+
+    .transactions-table {
+        margin: 0;
+    }
+
+    .transactions-table thead th {
+        background: linear-gradient(45deg, #f8f9fa, #e9ecef);
+        color: #495057;
+        border: none;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        letter-spacing: 0.5px;
+        padding: 1rem 0.75rem;
+    }
+
+    .transactions-table tbody tr {
+        transition: all 0.3s ease;
+        border-bottom: 1px solid #f1f3f4;
+    }
+
+    .transactions-table tbody tr:hover {
+        background: linear-gradient(45deg, #f0fff4, #f0ffff);
+        transform: scale(1.01);
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .transactions-table tbody td {
+        padding: 1rem 0.75rem;
+        vertical-align: middle;
+        border: none;
+    }
+
+    .transaction-badge {
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    .badge-import {
+        background: linear-gradient(45deg, #f56565, #e53e3e);
+        color: white;
+    }
+
+    .badge-export {
+        background: linear-gradient(45deg, #48bb78, #38a169);
+        color: white;
+    }
+
+    .receipt-link {
+        color: #4299e1;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s ease;
+    }
+
+    .receipt-link:hover {
+        color: #3182ce;
+        text-decoration: underline;
+    }
+
+    .product-link {
+        color: #2d3748;
+        text-decoration: none;
+        font-weight: 500;
+        transition: all 0.3s ease;
+    }
+
+    .product-link:hover {
+        color: #1a202c;
+        text-decoration: underline;
+    }
+
+    .filter-input {
+        border-radius: 12px;
+        border: 2px solid transparent;
+        padding: 0.75rem 1rem;
+        transition: all 0.3s ease;
+        background: rgba(255,255,255,0.9);
+    }
+
+    .filter-input:focus {
+        border-color: #48bb78;
+        box-shadow: 0 0 0 3px rgba(72, 187, 120, 0.1);
+        background: white;
+    }
+
+    .filter-btn {
+        background: linear-gradient(45deg, #48bb78, #38a169);
+        border: none;
+        border-radius: 12px;
+        color: white;
+        font-weight: 600;
+        padding: 0.75rem 1.5rem;
+        transition: all 0.3s ease;
+    }
+
+    .filter-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(72, 187, 120, 0.4);
+        color: white;
+    }
+
+    .back-btn {
+        background: linear-gradient(45deg, #718096, #4a5568);
+        border: none;
+        border-radius: 12px;
+        color: white;
+        font-weight: 600;
+        padding: 0.75rem 1.5rem;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .back-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(113, 128, 150, 0.4);
+        color: white;
+    }
+
+    .print-btn {
+        background: linear-gradient(45deg, #2d3748, #1a202c);
+        border: 1px solid rgba(255,255,255,0.2);
+        border-radius: 12px;
+        color: white;
+        font-weight: 600;
+        padding: 0.75rem 1.5rem;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .print-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(45, 55, 72, 0.4);
+        color: white;
+    }
+
+    .no-data-message {
+        text-align: center;
+        padding: 3rem 2rem;
+        background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+        border-radius: 15px;
+        margin: 2rem 0;
+    }
+
+    .no-data-icon {
+        font-size: 3rem;
+        color: #a0aec0;
+        margin-bottom: 1rem;
+    }
+
+    @@keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .transaction-row {
+        animation: fadeInUp 0.6s ease forwards;
+    }
+
+    @@media (max-width: 768px) {
+        .transactions-header {
+            padding: 1.5rem 0;
+            margin: -1rem -1rem 1.5rem -1rem;
+        }
+        
+        .stats-row .col-md-4 {
+            margin-bottom: 1rem;
+        }
+        
+        .filter-card .card-body {
+            padding: 1.5rem;
+        }
+    }
+</style>
+
+<div class="transactions-header">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center">
+            <div>
+                <h1 class="mb-2"><i class="fas fa-exchange-alt me-3"></i>Báo cáo giao dịch</h1>
+                <p class="mb-0 opacity-75">Theo dõi và phân tích các giao dịch nhập xuất kho</p>
+            </div>
+            <div class="d-none d-md-block">
+                <div class="d-flex gap-2">
+                    <a asp-action="Index" class="back-btn">
+                        <i class="fas fa-arrow-left"></i> Quay lại
+                    </a>
+                    <a href="javascript:window.print();" class="print-btn">
+                        <i class="fas fa-print"></i> In báo cáo
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="d-md-none mt-3">
+            <div class="d-flex gap-2">
+                <a asp-action="Index" class="back-btn flex-fill justify-content-center">
+                    <i class="fas fa-arrow-left"></i> Quay lại
+                </a>
+                <a href="javascript:window.print();" class="print-btn flex-fill justify-content-center">
+                    <i class="fas fa-print"></i> In
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="filter-card">
+    <div class="card-header">
+        <i class="fas fa-filter me-2"></i>Bộ lọc giao dịch
+    </div>
+    <div class="card-body">
+        <form asp-action="Transactions" method="get" class="row g-3">
+            <div class="col-md-3">
+                <label asp-for="StartDate" class="form-label fw-semibold">Từ ngày</label>
+                <input asp-for="StartDate" class="form-control filter-input" type="date" />
+            </div>
+            <div class="col-md-3">
+                <label asp-for="EndDate" class="form-label fw-semibold">Đến ngày</label>
+                <input asp-for="EndDate" class="form-control filter-input" type="date" />
+            </div>
+            <div class="col-md-4">
+                <label asp-for="ProductID" class="form-label fw-semibold">Sản phẩm</label>
+                <select asp-for="ProductID" class="form-select filter-input" asp-items="@(new SelectList(Model.Products, "ProductID", "Name"))">
+                    <option value="">🔍 Tất cả sản phẩm</option>
+                </select>
+            </div>
+            <div class="col-md-2 d-flex align-items-end">
+                <button type="submit" class="btn filter-btn w-100">
+                    <i class="fas fa-search me-1"></i> Lọc
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="row mb-4 stats-row">
+    <div class="col-md-4">
+        <div class="card stat-card period-card text-white h-100">
+            <div class="card-body text-center">
+                <i class="fas fa-calendar-alt mb-2" style="font-size: 2rem;"></i>
+                <h6 class="card-title">Khoảng thời gian</h6>
+                <h4 class="mb-2">@Model.StartDate.ToShortDateString() - @Model.EndDate.ToShortDateString()</h4>
+                <p class="card-text mb-0">@(Model.EndDate.Subtract(Model.StartDate).Days + 1) ngày phân tích</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card stat-card export-card text-white h-100">
+            <div class="card-body text-center">
+                <i class="fas fa-arrow-up mb-2" style="font-size: 2rem;"></i>
+                <h6 class="card-title">Tổng xuất kho</h6>
+                <h4 class="mb-2">@Model.TotalExportValue.ToString("C0")</h4>
+                <p class="card-text mb-0">Giá trị hàng xuất</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card stat-card import-card text-white h-100">
+            <div class="card-body text-center">
+                <i class="fas fa-arrow-down mb-2" style="font-size: 2rem;"></i>
+                <h6 class="card-title">Tổng nhập kho</h6>
+                <h4 class="mb-2">@Model.TotalImportValue.ToString("C0")</h4>
+                <p class="card-text mb-0">Giá trị hàng nhập</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="data-card">
+    <div class="card-header d-flex justify-content-between align-items-center">
+        <h5 class="mb-0"><i class="fas fa-list me-2"></i>Chi tiết giao dịch</h5>
+        <span class="badge bg-light text-dark fs-6">@Model.Transactions.Count giao dịch</span>
+    </div>
+    <div class="card-body p-0">
+        @if (Model.Transactions.Any())
+        {
+            <div class="table-responsive">
+                <table class="table transactions-table mb-0">
+                    <thead>
+                        <tr>
+                            <th><i class="fas fa-calendar me-1"></i>Ngày</th>
+                            <th><i class="fas fa-tag me-1"></i>Loại</th>
+                            <th><i class="fas fa-receipt me-1"></i>Mã phiếu</th>
+                            <th><i class="fas fa-box me-1"></i>Sản phẩm</th>
+                            <th><i class="fas fa-barcode me-1"></i>Mã SP</th>
+                            <th><i class="fas fa-sort-numeric-up me-1"></i>Số lượng</th>
+                            <th class="text-end"><i class="fas fa-dollar-sign me-1"></i>Đơn giá</th>
+                            <th class="text-end"><i class="fas fa-calculator me-1"></i>Tổng tiền</th>
+                            <th><i class="fas fa-users me-1"></i>Đối tác</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var transaction in Model.Transactions)
+                        {
+                            <tr class="transaction-row" style="animation-delay: @(Model.Transactions.ToList().IndexOf(transaction) * 0.05)s;">
+                                <td>
+                                    <span class="fw-semibold">@transaction.Date.ToString("dd/MM/yyyy")</span>
+                                </td>
+                                <td>
+                                    @if (transaction.Type == "Import")
+                                    {
+                                        <span class="transaction-badge badge-import">
+                                            <i class="fas fa-arrow-down me-1"></i>Nhập kho
+                                        </span>
+                                    }
+                                    else
+                                    {
+                                        <span class="transaction-badge badge-export">
+                                            <i class="fas fa-arrow-up me-1"></i>Xuất kho
+                                        </span>
+                                    }
+                                </td>
+                                <td>
+                                    @if (transaction.Type == "Import")
+                                    {
+                                        <a asp-controller="ImportReceipt" asp-action="Details" asp-route-id="@transaction.ReceiptID" class="receipt-link">
+                                            <i class="fas fa-file-import me-1"></i>@transaction.ReceiptID
+                                        </a>
+                                    }
+                                    else
+                                    {
+                                        <a asp-controller="ExportReceipt" asp-action="Details" asp-route-id="@transaction.ReceiptID" class="receipt-link">
+                                            <i class="fas fa-file-export me-1"></i>@transaction.ReceiptID
+                                        </a>
+                                    }
+                                </td>
+                                <td>
+                                    <a asp-controller="Product" asp-action="Details" asp-route-id="@transaction.ProductID" class="product-link">
+                                        @transaction.ProductName
+                                    </a>
+                                </td>
+                                <td>
+                                    <code class="text-muted">#@transaction.ProductID</code>
+                                </td>
+                                <td>
+                                    <span class="fw-bold text-primary">@transaction.Quantity</span>
+                                </td>
+                                <td class="text-end">
+                                    <span class="fw-semibold">@transaction.Price.ToString("C")</span>
+                                </td>
+                                <td class="text-end">
+                                    <span class="fw-bold text-success">@transaction.Total.ToString("C")</span>
+                                </td>
+                                <td>
+                                    @if (transaction.Type == "Import")
+                                    {
+                                        <span class="text-muted">
+                                            <i class="fas fa-truck me-1"></i>@transaction.SupplierName
+                                        </span>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-muted">
+                                            <i class="fas fa-user me-1"></i>@transaction.CustomerName
+                                        </span>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                    <tfoot class="table-dark">
+                        <tr>
+                            <th colspan="7" class="text-end">Tổng cộng:</th>
+                            <th class="text-end">
+                                <span class="fs-5 fw-bold">@((Model.TotalExportValue + Model.TotalImportValue).ToString("C"))</span>
+                            </th>
+                            <th></th>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        }
+        else
+        {
+            <div class="no-data-message">
+                <div class="no-data-icon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <h5 class="text-muted">Không tìm thấy giao dịch nào</h5>
+                <p class="text-muted mb-3">Không có giao dịch nào phù hợp với điều kiện lọc của bạn.</p>
+                <p class="text-muted">Hãy thử điều chỉnh khoảng thời gian hoặc bỏ chọn sản phẩm cụ thể.</p>
+            </div>
+        }
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Add loading state to filter button
+        const filterForm = document.querySelector('form[asp-action="Transactions"]');
+        const filterBtn = document.querySelector('.filter-btn');
+        
+        if (filterForm && filterBtn) {
+            filterForm.addEventListener('submit', function() {
+                filterBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-1"></i> Đang lọc...';
+                filterBtn.disabled = true;
+            });
+        }
+        
+        // Animate transaction rows
+        const rows = document.querySelectorAll('.transaction-row');
+        rows.forEach((row, index) => {
+            row.style.animationDelay = `${index * 0.05}s`;
+        });
+        
+        // Add hover effects to stat cards
+        const statCards = document.querySelectorAll('.stat-card');
+        statCards.forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px) scale(1.02)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+    });
+</script> 
